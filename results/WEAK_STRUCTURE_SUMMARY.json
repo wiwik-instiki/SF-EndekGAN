@@ -1,0 +1,11 @@
+{
+  "sources": 296,
+  "palette_slots": 4,
+  "resolution": 128,
+  "mae_median": 0.0401613749563694,
+  "mae_p90": 0.060118112713098526,
+  "mae_max": 0.08191054314374924,
+  "approved_targets": 0,
+  "scope": "weak color regions only; not semantic motifs, not repeat cell annotations",
+  "heldout_processed": 0
+}

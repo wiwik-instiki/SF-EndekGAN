@@ -1,0 +1,104 @@
+[
+  {
+    "prompt": "A flat Indonesian batik textile pattern, red lotus flowers on a black background, repeated symmetrical layout",
+    "resolution": 256,
+    "seed": 42,
+    "steps": 25,
+    "guidance": 7.5,
+    "seconds": 4.351357999956235,
+    "file": "prompt_01_256.png",
+    "sha256": "3b93f26267630963185ee67d8020972faee108a7bca80db725817e4680c9955c",
+    "revision": "987c6051dbd4ff0708ada2b8800b10c3eb019727",
+    "assumed_lora_alpha_over_rank": 1.0,
+    "official_pipeline_reproduced": false,
+    "nsfw_flag": [
+      true
+    ],
+    "semantic_verified": false
+  },
+  {
+    "prompt": "A flat Indonesian batik textile pattern, blue lotus flowers on a black background, repeated symmetrical layout",
+    "resolution": 256,
+    "seed": 42,
+    "steps": 25,
+    "guidance": 7.5,
+    "seconds": 3.14080880000256,
+    "file": "prompt_02_256.png",
+    "sha256": "3b93f26267630963185ee67d8020972faee108a7bca80db725817e4680c9955c",
+    "revision": "987c6051dbd4ff0708ada2b8800b10c3eb019727",
+    "assumed_lora_alpha_over_rank": 1.0,
+    "official_pipeline_reproduced": false,
+    "nsfw_flag": [
+      true
+    ],
+    "semantic_verified": false
+  },
+  {
+    "prompt": "A flat Indonesian batik textile pattern, blue geometric diamonds on a black background, repeated symmetrical layout",
+    "resolution": 256,
+    "seed": 42,
+    "steps": 25,
+    "guidance": 7.5,
+    "seconds": 3.30217649997212,
+    "file": "prompt_03_256.png",
+    "sha256": "3b93f26267630963185ee67d8020972faee108a7bca80db725817e4680c9955c",
+    "revision": "987c6051dbd4ff0708ada2b8800b10c3eb019727",
+    "assumed_lora_alpha_over_rank": 1.0,
+    "official_pipeline_reproduced": false,
+    "nsfw_flag": [
+      true
+    ],
+    "semantic_verified": false
+  },
+  {
+    "prompt": "A flat Indonesian batik textile pattern, red lotus flowers on a black background, repeated symmetrical layout",
+    "resolution": 512,
+    "seed": 42,
+    "steps": 25,
+    "guidance": 7.5,
+    "seconds": 3.4704799000173807,
+    "file": "prompt_01_512.png",
+    "sha256": "75783b8a94ba7c5debbcfec9c60572bd505b51972557c15bea48885b0b1955e0",
+    "revision": "987c6051dbd4ff0708ada2b8800b10c3eb019727",
+    "assumed_lora_alpha_over_rank": 1.0,
+    "official_pipeline_reproduced": false,
+    "nsfw_flag": [
+      false
+    ],
+    "semantic_verified": false
+  },
+  {
+    "prompt": "A flat Indonesian batik textile pattern, blue lotus flowers on a black background, repeated symmetrical layout",
+    "resolution": 512,
+    "seed": 42,
+    "steps": 25,
+    "guidance": 7.5,
+    "seconds": 3.977418900001794,
+    "file": "prompt_02_512.png",
+    "sha256": "7b61ae9f69719cdf396b964638dcdb64f9cf837bbbfb74597f155adcf22e8cd8",
+    "revision": "987c6051dbd4ff0708ada2b8800b10c3eb019727",
+    "assumed_lora_alpha_over_rank": 1.0,
+    "official_pipeline_reproduced": false,
+    "nsfw_flag": [
+      false
+    ],
+    "semantic_verified": false
+  },
+  {
+    "prompt": "A flat Indonesian batik textile pattern, blue geometric diamonds on a black background, repeated symmetrical layout",
+    "resolution": 512,
+    "seed": 42,
+    "steps": 25,
+    "guidance": 7.5,
+    "seconds": 3.7552378999534994,
+    "file": "prompt_03_512.png",
+    "sha256": "691b7e5c1e093c9d2c463296dd03a792f7a9a28692f565514dfbd2c9c05a6ffc",
+    "revision": "987c6051dbd4ff0708ada2b8800b10c3eb019727",
+    "assumed_lora_alpha_over_rank": 1.0,
+    "official_pipeline_reproduced": false,
+    "nsfw_flag": [
+      false
+    ],
+    "semantic_verified": false
+  }
+]

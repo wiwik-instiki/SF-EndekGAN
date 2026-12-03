@@ -1,0 +1,16 @@
+{
+  "status": "SYNTHETIC_SMOKE_PASS",
+  "trainable_refiner_parameters": 57201,
+  "color_edit_texture_invariance": 0.0,
+  "cyclic_translation_equivariance_max_error": 0.0,
+  "output_shape": [
+    1,
+    3,
+    32,
+    32
+  ],
+  "latent_change_mean_abs": 0.0143645154312253,
+  "optimizer_steps": 0,
+  "trained_checkpoint": false,
+  "semantic_validated": false
+}

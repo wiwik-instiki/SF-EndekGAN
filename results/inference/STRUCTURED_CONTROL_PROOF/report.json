@@ -1,0 +1,158 @@
+{
+  "records": [
+    {
+      "prompt": "Motif Endek bunga teratai merah dengan latar hitam, pola berulang simetris",
+      "seed": 42,
+      "spec": {
+        "motif": "lotus",
+        "matched_motif": "bunga teratai",
+        "foreground": [
+          180,
+          34,
+          51
+        ],
+        "background": [
+          24,
+          26,
+          31
+        ],
+        "layout": "grid",
+        "scope": "limited vocabulary; unsupported descriptors not guaranteed"
+      },
+      "image": "prompt_1.png",
+      "sha256": "32ed6d777bdb7270a2b34e6faf7e3025a056773a9a48bb5488c5eba84f9e8ada",
+      "backend": "procedural proof; NOT GAN",
+      "expert_validated": false
+    },
+    {
+      "prompt": "Motif Endek bunga teratai biru dengan latar hitam, pola berulang simetris",
+      "seed": 42,
+      "spec": {
+        "motif": "lotus",
+        "matched_motif": "bunga teratai",
+        "foreground": [
+          31,
+          101,
+          190
+        ],
+        "background": [
+          24,
+          26,
+          31
+        ],
+        "layout": "grid",
+        "scope": "limited vocabulary; unsupported descriptors not guaranteed"
+      },
+      "image": "prompt_2.png",
+      "sha256": "754f536aff7e1ab8f11304d90e42aa19e8e5b7a1c77923d8002c3b5adb522fde",
+      "backend": "procedural proof; NOT GAN",
+      "expert_validated": false
+    },
+    {
+      "prompt": "Motif Endek belah ketupat biru dengan latar hitam, pola berulang simetris",
+      "seed": 42,
+      "spec": {
+        "motif": "diamond",
+        "matched_motif": "belah ketupat",
+        "foreground": [
+          31,
+          101,
+          190
+        ],
+        "background": [
+          24,
+          26,
+          31
+        ],
+        "layout": "grid",
+        "scope": "limited vocabulary; unsupported descriptors not guaranteed"
+      },
+      "image": "prompt_3.png",
+      "sha256": "e06a95c5b187519ec7fdb1699d068d913947c168c18a6c7043cd3bc8493bdb2e",
+      "backend": "procedural proof; NOT GAN",
+      "expert_validated": false
+    },
+    {
+      "prompt": "Motif Endek burung biru dengan latar hitam, pola berulang simetris",
+      "seed": 42,
+      "spec": {
+        "motif": "bird",
+        "matched_motif": "burung",
+        "foreground": [
+          31,
+          101,
+          190
+        ],
+        "background": [
+          24,
+          26,
+          31
+        ],
+        "layout": "grid",
+        "scope": "limited vocabulary; unsupported descriptors not guaranteed"
+      },
+      "image": "prompt_4.png",
+      "sha256": "3de262667a13567c3fec8aafcbe58134046e86a7442080383d33f61be65b6402",
+      "backend": "procedural proof; NOT GAN",
+      "expert_validated": false
+    },
+    {
+      "prompt": "Motif Endek bunga teratai merah dengan latar hitam, pola diagonal",
+      "seed": 42,
+      "spec": {
+        "motif": "lotus",
+        "matched_motif": "bunga teratai",
+        "foreground": [
+          180,
+          34,
+          51
+        ],
+        "background": [
+          24,
+          26,
+          31
+        ],
+        "layout": "staggered",
+        "scope": "limited vocabulary; unsupported descriptors not guaranteed"
+      },
+      "image": "prompt_5.png",
+      "sha256": "042a295339a82f8f2396e712199ccd91550749a5ec00a82eec2f07ced24959fd",
+      "backend": "procedural proof; NOT GAN",
+      "expert_validated": false
+    },
+    {
+      "prompt": "Motif Endek kupu-kupu emas dengan latar hitam, pola berulang simetris",
+      "seed": 42,
+      "spec": {
+        "motif": "butterfly",
+        "matched_motif": "kupu-kupu",
+        "foreground": [
+          216,
+          167,
+          55
+        ],
+        "background": [
+          24,
+          26,
+          31
+        ],
+        "layout": "grid",
+        "scope": "limited vocabulary; unsupported descriptors not guaranteed"
+      },
+      "image": "prompt_6.png",
+      "sha256": "3d7346b60e2e03bf266c978426866c1dbf78fcb81c274ed82d804f6ee324f872",
+      "backend": "procedural proof; NOT GAN",
+      "expert_validated": false
+    }
+  ],
+  "checks": {
+    "color_edit_preserves_geometry": true,
+    "motif_edit_changes_geometry": true,
+    "layout_edit_changes_geometry": true,
+    "repeat_period_64_grid": true,
+    "repeat_seed_reproduces_image": true
+  },
+  "unsupported_inputs_rejected": 2,
+  "training_steps": 0,
+  "semantic_accuracy_claim": false
+}

@@ -1,0 +1,8 @@
+{
+  "training_sources": 296,
+  "screen_positive": 26,
+  "threshold": 0.55,
+  "approved": 0,
+  "heldout_processed": 0,
+  "limitations": "Axis-aligned grayscale correlation peaks only; border, diagonal lattice, harmonics and phase can invalidate candidate. No tile crop is approved."
+}

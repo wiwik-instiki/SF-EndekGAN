@@ -1,0 +1,9 @@
+{
+  "shape": [
+    2,
+    384
+  ],
+  "finite": true,
+  "device": "cpu",
+  "optimization_steps": 0
+}

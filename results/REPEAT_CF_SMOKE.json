@@ -1,0 +1,23 @@
+{
+  "status": "SYNTHETIC_PASS",
+  "shape": [
+    2,
+    3,
+    128,
+    128
+  ],
+  "tile_size": 32,
+  "repeat_grid": [
+    4,
+    4
+  ],
+  "geometry_invariant_under_palette_text": true,
+  "repeat_exact": true,
+  "cf_loss": 0.34781190752983093,
+  "target_term": 0.3242226541042328,
+  "preserve_term": 0.023589245975017548,
+  "palette_gradient_l1": 16.997772961854935,
+  "optimizer_steps": 0,
+  "trained": false,
+  "limitations": "Fixed square 32px repeat prototype; no learned period selection, reviewed slot mapping, seam proof, real-data training or semantic accuracy."
+}

@@ -1,0 +1,28 @@
+{
+  "source_counts": {
+    "train": 296,
+    "validation": 37,
+    "test": 37
+  },
+  "cross_split_phash_candidates": 0,
+  "exact_hash_pairs": 0,
+  "threshold": 8,
+  "training_views": 1280,
+  "augmentation_counts": {
+    "original_resized": 296,
+    "aug01": 296,
+    "aug02": 144,
+    "aug03": 88,
+    "aug04": 88,
+    "aug05": 32,
+    "crop_context448": 256,
+    "crop_texture384": 80
+  },
+  "unverified_prompt_count": 1280,
+  "status": "REVIEW_REQUIRED",
+  "limitations": [
+    "pHash on resized source views; no proof of independence; transformed copies may be missed",
+    "test flags only for split integrity, not model selection",
+    "derivative captions not reviewed individually; exclude all derivatives from first pilot"
+  ]
+}

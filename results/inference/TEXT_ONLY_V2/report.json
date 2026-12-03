@@ -1,0 +1,70 @@
+{
+  "records": [
+    {
+      "model": "V2 no-class (text-only)",
+      "checkpoint": "checkpoint_best_val_KID_transformer_text.pth",
+      "training_seed": 42,
+      "latent_seed": 42,
+      "prompt": "Motif Endek Bali bunga teratai merah dengan latar hitam, pola berulang simetris.",
+      "device": "cuda",
+      "inference_seconds": 0.0829088999889791,
+      "border_gap": 0.07826542109251022,
+      "image": "d8f5284f9c1440a59ea4c862538f1b2e.png",
+      "sha256": "0217c38d48975d20f8882ee9fb67aef54f89c032a5ee54a78f74de0e7b143b47",
+      "semantic_validated": false,
+      "conditioning": "text-only; dummy label ignored by generator",
+      "class_input": null
+    },
+    {
+      "model": "V2 no-class (text-only)",
+      "checkpoint": "checkpoint_best_val_KID_transformer_text.pth",
+      "training_seed": 42,
+      "latent_seed": 42,
+      "prompt": "Motif Endek Bali bunga teratai biru dengan latar hitam, pola berulang simetris.",
+      "device": "cuda",
+      "inference_seconds": 0.13663719990290701,
+      "border_gap": 0.10215482860803604,
+      "image": "91f4ba2151814f92a65d37e68820d2b3.png",
+      "sha256": "96a6124fbeaa9fca35b63e6c43e487e6d75d99094596e190b44b90fc91f2cc06",
+      "semantic_validated": false,
+      "conditioning": "text-only; dummy label ignored by generator",
+      "class_input": null
+    },
+    {
+      "model": "V2 no-class (text-only)",
+      "checkpoint": "checkpoint_best_val_KID_transformer_text.pth",
+      "training_seed": 42,
+      "latent_seed": 42,
+      "prompt": "Motif Endek Bali burung merak biru dengan latar hitam, pola berulang simetris.",
+      "device": "cuda",
+      "inference_seconds": 0.11853550001978874,
+      "border_gap": 0.05020424723625183,
+      "image": "8ddde2020db546d9b67b02381532481f.png",
+      "sha256": "edfecefca4e3d7ac61f72a3181248a84026743cc71311855d4ce6745ca370c52",
+      "semantic_validated": false,
+      "conditioning": "text-only; dummy label ignored by generator",
+      "class_input": null
+    },
+    {
+      "model": "V2 no-class (text-only)",
+      "checkpoint": "checkpoint_best_val_KID_transformer_text.pth",
+      "training_seed": 42,
+      "latent_seed": 42,
+      "prompt": "Motif Endek Bali belah ketupat biru dengan latar hitam, pola berulang simetris.",
+      "device": "cuda",
+      "inference_seconds": 0.13021609978750348,
+      "border_gap": 0.08275632560253143,
+      "image": "add34796adbe40f5b4ae09c6f3945634.png",
+      "sha256": "6276f5e316a1389cc078212ba86db1e8c4e043432ecbda476d8180b01b3f8268",
+      "semantic_validated": false,
+      "conditioning": "text-only; dummy label ignored by generator",
+      "class_input": null
+    }
+  ],
+  "rmse": {
+    "red_vs_blue": 0.09447796642780304,
+    "blue_vs_bird": 0.12227028608322144,
+    "blue_vs_diamond": 0.09736743569374084
+  },
+  "interpretation": "Pixel sensitivity, not semantic accuracy. Pilot diagnostic only."
+}

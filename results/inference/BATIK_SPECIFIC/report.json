@@ -1,0 +1,133 @@
+[
+  {
+    "motif": "Kawung",
+    "seed": 42,
+    "status": "generated",
+    "file": "Kawung_42.png",
+    "metadata": {
+      "model": "RupaGen Recovered (Diffusion, 512px)",
+      "model_revision": "987c6051dbd4ff0708ada2b8800b10c3eb019727",
+      "prompt": "Flat Indonesian batik Kawung textile pattern, repeated four elliptical petals arranged in symmetrical rosettes, cream and dark brown on ivory, traditional fabric swatch, no people",
+      "latent_seed": 42,
+      "training_seed": null,
+      "conditioning": "text-only",
+      "resolution": 512,
+      "assumed_lora_alpha_over_rank": 1.0,
+      "official_pipeline_reproduced": false,
+      "steps": 25,
+      "guidance_scale": 7.5,
+      "device": "cuda",
+      "inference_seconds": 4.679330899845809,
+      "border_gap": 0.25354498624801636,
+      "image": "34bd599f2aee48c784bbc5c779b2f758.png",
+      "sha256": "c8626796c5570246d7cbade9d48dcb74409a9f1d99625cfb9626dd2bf73b3069",
+      "semantic_validated": false
+    }
+  },
+  {
+    "motif": "Kawung",
+    "seed": 123,
+    "status": "generated",
+    "file": "Kawung_123.png",
+    "metadata": {
+      "model": "RupaGen Recovered (Diffusion, 512px)",
+      "model_revision": "987c6051dbd4ff0708ada2b8800b10c3eb019727",
+      "prompt": "Flat Indonesian batik Kawung textile pattern, repeated four elliptical petals arranged in symmetrical rosettes, cream and dark brown on ivory, traditional fabric swatch, no people",
+      "latent_seed": 123,
+      "training_seed": null,
+      "conditioning": "text-only",
+      "resolution": 512,
+      "assumed_lora_alpha_over_rank": 1.0,
+      "official_pipeline_reproduced": false,
+      "steps": 25,
+      "guidance_scale": 7.5,
+      "device": "cuda",
+      "inference_seconds": 4.292274900013581,
+      "border_gap": 0.18453457951545715,
+      "image": "acc98cf59636413d929e9e33851a88b4.png",
+      "sha256": "88d8c7baa60637e9e4227d2d8af3a8a71c82a70411454a7901db6d652127d59e",
+      "semantic_validated": false
+    }
+  },
+  {
+    "motif": "Parang",
+    "seed": 42,
+    "status": "generated",
+    "file": "Parang_42.png",
+    "metadata": {
+      "model": "RupaGen Recovered (Diffusion, 512px)",
+      "model_revision": "987c6051dbd4ff0708ada2b8800b10c3eb019727",
+      "prompt": "Flat Indonesian batik Parang textile pattern, diagonal parallel bands of repeated curved S-shaped ornaments, brown and cream, traditional fabric swatch, no people",
+      "latent_seed": 42,
+      "training_seed": null,
+      "conditioning": "text-only",
+      "resolution": 512,
+      "assumed_lora_alpha_over_rank": 1.0,
+      "official_pipeline_reproduced": false,
+      "steps": 25,
+      "guidance_scale": 7.5,
+      "device": "cuda",
+      "inference_seconds": 4.749956399900839,
+      "border_gap": 0.38957053422927856,
+      "image": "4369a612b5df417f970c34c41545fbfa.png",
+      "sha256": "68d942ad3167d2e078155fe988b6e4281cedd5db4c7009bd25bca0fa8597ee98",
+      "semantic_validated": false
+    }
+  },
+  {
+    "motif": "Parang",
+    "seed": 123,
+    "status": "generated",
+    "file": "Parang_123.png",
+    "metadata": {
+      "model": "RupaGen Recovered (Diffusion, 512px)",
+      "model_revision": "987c6051dbd4ff0708ada2b8800b10c3eb019727",
+      "prompt": "Flat Indonesian batik Parang textile pattern, diagonal parallel bands of repeated curved S-shaped ornaments, brown and cream, traditional fabric swatch, no people",
+      "latent_seed": 123,
+      "training_seed": null,
+      "conditioning": "text-only",
+      "resolution": 512,
+      "assumed_lora_alpha_over_rank": 1.0,
+      "official_pipeline_reproduced": false,
+      "steps": 25,
+      "guidance_scale": 7.5,
+      "device": "cuda",
+      "inference_seconds": 4.339771599974483,
+      "border_gap": 0.24382787942886353,
+      "image": "4377638b92884df5bb4a9780445a4a47.png",
+      "sha256": "15189fd091f8cbd7ce9d261ee67a8b10499fcbde87adb603ea67d9015e5f2687",
+      "semantic_validated": false
+    }
+  },
+  {
+    "motif": "Mega_Mendung",
+    "seed": 42,
+    "status": "failed",
+    "error": "HTTP Error 500: Internal Server Error"
+  },
+  {
+    "motif": "Mega_Mendung",
+    "seed": 123,
+    "status": "generated",
+    "file": "Mega_Mendung_123.png",
+    "metadata": {
+      "model": "RupaGen Recovered (Diffusion, 512px)",
+      "model_revision": "987c6051dbd4ff0708ada2b8800b10c3eb019727",
+      "prompt": "Flat Indonesian batik Mega Mendung textile pattern, repeated layered stylized cloud motifs with blue and white nested contours, dark blue background, traditional fabric swatch, no people",
+      "latent_seed": 123,
+      "training_seed": null,
+      "conditioning": "text-only",
+      "resolution": 512,
+      "assumed_lora_alpha_over_rank": 1.0,
+      "official_pipeline_reproduced": false,
+      "steps": 25,
+      "guidance_scale": 7.5,
+      "device": "cuda",
+      "inference_seconds": 4.027512399945408,
+      "border_gap": 0.3266429603099823,
+      "image": "7a926e8c02924348846c9d145a332ea0.png",
+      "sha256": "5c491761fa9afc048cd0a92e8a0069e9be9cf829bd6e901934da32536c5e82cc",
+      "semantic_validated": false
+    }
+  }
+]

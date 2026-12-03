@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "supported_examples": 3,
+  "unsupported_rejected": 3,
+  "actual_checkpoint_inference": false
+}

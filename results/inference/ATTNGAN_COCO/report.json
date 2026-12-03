@@ -1,0 +1,108 @@
+[
+  {
+    "label": "red_flower",
+    "prompt": "red flowers on black fabric with repeated symmetric patterns",
+    "retained_words": [
+      "red",
+      "flowers",
+      "on",
+      "black",
+      "fabric",
+      "with",
+      "repeated",
+      "patterns"
+    ],
+    "oov": [
+      "symmetric"
+    ],
+    "seed": 42,
+    "resolution": 256,
+    "device": "cpu",
+    "seconds": 0.46731290011666715,
+    "revision": "73270c10303818b4674a0ba0086e4c83096235cb",
+    "provenance": "third-party mirror; hashes verified against mirror",
+    "file": "red_flower.png",
+    "sha256": "9e658fee4658705b28a6d485627131636d34c45bcfa0cd96ce90492678089aa6",
+    "semantic_validated": false
+  },
+  {
+    "label": "blue_flower",
+    "prompt": "blue flowers on black fabric with repeated symmetric patterns",
+    "retained_words": [
+      "blue",
+      "flowers",
+      "on",
+      "black",
+      "fabric",
+      "with",
+      "repeated",
+      "patterns"
+    ],
+    "oov": [
+      "symmetric"
+    ],
+    "seed": 42,
+    "resolution": 256,
+    "device": "cpu",
+    "seconds": 0.3844934001099318,
+    "revision": "73270c10303818b4674a0ba0086e4c83096235cb",
+    "provenance": "third-party mirror; hashes verified against mirror",
+    "file": "blue_flower.png",
+    "sha256": "760e8a5c87c27bd0122f08707676db230498fe408df0c7338cb46a7649f886cb",
+    "semantic_validated": false
+  },
+  {
+    "label": "bird",
+    "prompt": "a blue bird on black fabric with repeated symmetric patterns",
+    "retained_words": [
+      "a",
+      "blue",
+      "bird",
+      "on",
+      "black",
+      "fabric",
+      "with",
+      "repeated",
+      "patterns"
+    ],
+    "oov": [
+      "symmetric"
+    ],
+    "seed": 42,
+    "resolution": 256,
+    "device": "cpu",
+    "seconds": 0.38999109994620085,
+    "revision": "73270c10303818b4674a0ba0086e4c83096235cb",
+    "provenance": "third-party mirror; hashes verified against mirror",
+    "file": "bird.png",
+    "sha256": "cd2aeb46e2d8e802921e574e4f1e6a715839240a7a4dd5221159a187332fd20f",
+    "semantic_validated": false
+  },
+  {
+    "label": "diamond",
+    "prompt": "blue diamond shapes on black fabric with repeated symmetric patterns",
+    "retained_words": [
+      "blue",
+      "diamond",
+      "shapes",
+      "on",
+      "black",
+      "fabric",
+      "with",
+      "repeated",
+      "patterns"
+    ],
+    "oov": [
+      "symmetric"
+    ],
+    "seed": 42,
+    "resolution": 256,
+    "device": "cpu",
+    "seconds": 0.38737220014445484,
+    "revision": "73270c10303818b4674a0ba0086e4c83096235cb",
+    "provenance": "third-party mirror; hashes verified against mirror",
+    "file": "diamond.png",
+    "sha256": "f8f66722aca70c2878dc5f560d25fec971a8111a2701721d1c4510cf0e40463e",
+    "semantic_validated": false
+  }
+]

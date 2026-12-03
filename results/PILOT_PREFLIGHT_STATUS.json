@@ -1,0 +1,14 @@
+{
+  "status": "HOLD",
+  "training_source_rows": 296,
+  "training_quarantine_candidates": 1,
+  "training_candidate_rows": 295,
+  "validation_rows": 37,
+  "test_rows_in_staging": 0,
+  "approved_source_captions": 0,
+  "weak_targets_approved": 0,
+  "validation_prompts_approved": 0,
+  "release_created": false,
+  "kaggle_uploaded": false,
+  "kaggle_submitted": false
+}

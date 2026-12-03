@@ -1,0 +1,27 @@
+{
+  "status": "SHAPE_SMOKE_PASS",
+  "device": "cpu",
+  "image_shape": [
+    2,
+    3,
+    128,
+    128
+  ],
+  "student_shape": [
+    2,
+    128
+  ],
+  "teacher_projection_shape": [
+    2,
+    384
+  ],
+  "trainable_parameters": {
+    "student": 747521,
+    "generator": 3092835,
+    "discriminator": 1804897
+  },
+  "dummy_vocab_size": 4096,
+  "optimizer_steps": 0,
+  "trained_checkpoint": false,
+  "semantic_validated": false
+}

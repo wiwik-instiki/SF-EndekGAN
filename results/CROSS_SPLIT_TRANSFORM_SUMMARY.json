@@ -1,0 +1,7 @@
+{
+  "cross_split_pairs": 23273,
+  "ssim_checked": 100,
+  "flags": 1,
+  "status": "PENDING_ADJUDICATION",
+  "limitations": "SSIM on 96px grayscale, top100 correlation only; crops and other transforms can escape detection. Do not use test images for tuning."
+}

@@ -1,0 +1,28 @@
+{
+  "status": "SYNTHETIC_FORWARD_BACKWARD_PASS",
+  "optimizer_steps": 0,
+  "generated_shape": [
+    2,
+    3,
+    128,
+    128
+  ],
+  "generator_and_encoder_params": 1375188,
+  "discriminator_params": 1804897,
+  "finite_G_gradient_tensors": 84,
+  "finite_D_gradient_tensors": 15,
+  "d_loss": 2.0652379989624023,
+  "g_loss": 2.32658314704895,
+  "terms": {
+    "adv": -0.07892949134111404,
+    "align": 0.7129817008972168,
+    "structure": 1.4151922464370728,
+    "palette": 0.24268828332424164,
+    "kd": 2.0197653770446777,
+    "diversity": 0.0060948762111365795,
+    "reconstruction": 0.2505285143852234
+  },
+  "explicit_palette_override_geometry_invariant": true,
+  "trained_checkpoint": false,
+  "limitations": "Synthetic only; dummy vocabulary, random teacher vectors; no learned attribute accuracy or periodicity demonstrated."
+}
