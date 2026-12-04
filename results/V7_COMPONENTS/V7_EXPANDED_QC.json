@@ -1,0 +1,24 @@
+{
+  "candidates": 65,
+  "sources": 19,
+  "per_class": {
+    "0": {
+      "candidates": 18,
+      "sources": 5
+    },
+    "1": {
+      "candidates": 15,
+      "sources": 7
+    },
+    "2": {
+      "candidates": 20,
+      "sources": 4
+    },
+    "3": {
+      "candidates": 12,
+      "sources": 3
+    }
+  },
+  "source_resolution": 256,
+  "scope": "Weak foreground proposals. No ground truth, no optimizer."
+}

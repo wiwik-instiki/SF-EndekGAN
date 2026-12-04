@@ -1,0 +1,30 @@
+{
+  "status": "SUBMITTED",
+  "kernel": "niluhwiwiksrirahayu/sf-endekgan-v7-components-seed42",
+  "version": 1,
+  "seed": 42,
+  "steps_per_branch": 200,
+  "optimizer": "AdamW",
+  "learning_rate": 0.0003,
+  "branches": [
+    "shape",
+    "layout",
+    "texture"
+  ],
+  "fit_sources": 9,
+  "audit_sources": 4,
+  "fit_targets": 35,
+  "audit_targets": 16,
+  "fit_pairs": 41,
+  "audit_pairs": 18,
+  "gate": "Compare source-macro Dice/IoU with class-mean shape baseline, source-macro center RMSE and local orientation against category-layout mean placement, masked texture MAE against constant palette. Inspect prior shape and nearest-fit similarity. No full GAN without adequate evidence; reconstruction uses real target inputs and does not prove text generation.",
+  "limitations": [
+    "weak masks selected by visual draft, inner-diamond targets",
+    "one internal audit source per class; no official held-out data",
+    "zero bird diagonal audit pairs",
+    "restricted canonical tokens; no distillation or free-text validation",
+    "texture and shape posterior use audit target inputs; no learned texture prior or free generation",
+    "same-source pairs not independent",
+    "no expert evaluation"
+  ]
+}
