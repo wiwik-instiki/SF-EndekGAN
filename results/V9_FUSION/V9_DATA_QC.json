@@ -1,0 +1,17 @@
+{
+  "status": "EXPLORATORY_V9",
+  "new_targets": 13,
+  "new_sources": 4,
+  "fit_targets": 58,
+  "fit_sources": 18,
+  "audit_targets": 16,
+  "audit_sources": 4,
+  "rejected_dhash": 0,
+  "class_fit_sources": {
+    "0": 4,
+    "1": 4,
+    "2": 6,
+    "3": 4
+  },
+  "scope": "Weak visual full-form proposals, including owl ornament and diamond rings. Source distinct by index, dHash screen against audit only; not verified independent designs. V8 audit reused for exploratory decisions. Spatial checkpoint frozen."
+}

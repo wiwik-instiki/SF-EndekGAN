@@ -1,0 +1,47 @@
+{
+  "shape": {
+    "loss": 1.8424303531646729,
+    "gradient_norm": 2.4101149979497527,
+    "params": 861274
+  },
+  "texture": {
+    "loss": 0.15056635439395905,
+    "gradient_norm": 0.00044428120349056775,
+    "params": 264636
+  },
+  "frozen_layout": true,
+  "optimizer_steps": 0,
+  "parent_fusion": {
+    "dice": 0.7990132570266724,
+    "iou": 0.669726550579071,
+    "texture_mae": 0.09822671115398407,
+    "palette_mae": 0.09822671115398407,
+    "prior": {
+      "bunga": {
+        "mean_pairwise_iou": 0.8477840338434491,
+        "mean_nearest_fit_iou": 0.6586355939507484,
+        "empty": 0,
+        "foreground_fraction": 0.334625244140625
+      },
+      "burung": {
+        "mean_pairwise_iou": 0.7428580394812992,
+        "mean_nearest_fit_iou": 0.6910478100180626,
+        "empty": 0,
+        "foreground_fraction": 0.2203369140625
+      },
+      "roset": {
+        "mean_pairwise_iou": 0.6226259267755917,
+        "mean_nearest_fit_iou": 0.5752323418855667,
+        "empty": 0,
+        "foreground_fraction": 0.242889404296875
+      },
+      "belah ketupat": {
+        "mean_pairwise_iou": 0.6607918036835534,
+        "mean_nearest_fit_iou": 0.5577312223613262,
+        "empty": 0,
+        "foreground_fraction": 0.129791259765625
+      }
+    },
+    "cross_category_iou": 0.28980839252471924
+  }
+}

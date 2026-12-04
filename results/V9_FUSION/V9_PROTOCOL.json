@@ -1,0 +1,21 @@
+{
+  "status": "PREPARED_SMOKE_PASS",
+  "kernel": "niluhwiwiksrirahayu/sf-endekgan-v9-fusion-seed42",
+  "shape_parent": "V8 expanded step200",
+  "layout_parent": "V8 matched step200 frozen",
+  "shape_steps": 200,
+  "texture_steps": 200,
+  "seed": 42,
+  "fit_targets": 58,
+  "fit_sources": 18,
+  "audit_targets": 16,
+  "audit_sources": 4,
+  "gate": "Compare prior-only shapes and frozen internal reconstruction, within-class pairwise IoU, cross-class same-latent IoU, nearest-fit IoU, texture MAE vs constant palette. Visual inspection needed. Flat palette retained until texture gate passes. No full GAN or semantic claim.",
+  "limitations": [
+    "Weak targets; source indices/dHash do not establish design independence",
+    "Single seed; same four-source internal audit used repeatedly",
+    "Shape changes bundled with data expansion; no causal ablation",
+    "Two-instance composition only; not learned entire textile lattice",
+    "No expert evaluation; restricted tokens"
+  ]
+}
