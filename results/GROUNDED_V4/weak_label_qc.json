@@ -1,0 +1,10 @@
+{
+  "layout_counts": {
+    "0": 148,
+    "1": 53,
+    "2": 94
+  },
+  "border_proxy_median": 0.359375,
+  "border_proxy_fraction_ge_0_5": 0.07457627118644068,
+  "palette_roles": "slot0 border-dominant proxy, others by area; not semantic ground truth"
+}

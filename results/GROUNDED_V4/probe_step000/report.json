@@ -1,0 +1,578 @@
+[
+  {
+    "index": 0,
+    "seed": 42,
+    "prompt": {
+      "motif": "bunga",
+      "color": "merah",
+      "layout": "baris horizontal",
+      "structure_prompt": "motif: bunga; layout: baris horizontal",
+      "palette_prompt": "warna: merah; latar: hitam"
+    },
+    "file": "00_seed42.png",
+    "region_fractions": [
+      0.184326171875,
+      0.1737060546875,
+      0.56329345703125,
+      0.07867431640625
+    ]
+  },
+  {
+    "index": 1,
+    "seed": 42,
+    "prompt": {
+      "motif": "bunga",
+      "color": "merah",
+      "layout": "kisi diagonal",
+      "structure_prompt": "motif: bunga; layout: kisi diagonal",
+      "palette_prompt": "warna: merah; latar: hitam"
+    },
+    "file": "01_seed42.png",
+    "region_fractions": [
+      0.18798828125,
+      0.17498779296875,
+      0.55828857421875,
+      0.0787353515625
+    ]
+  },
+  {
+    "index": 2,
+    "seed": 42,
+    "prompt": {
+      "motif": "bunga",
+      "color": "biru",
+      "layout": "baris horizontal",
+      "structure_prompt": "motif: bunga; layout: baris horizontal",
+      "palette_prompt": "warna: biru; latar: hitam"
+    },
+    "file": "02_seed42.png",
+    "region_fractions": [
+      0.184326171875,
+      0.1737060546875,
+      0.56329345703125,
+      0.07867431640625
+    ]
+  },
+  {
+    "index": 3,
+    "seed": 42,
+    "prompt": {
+      "motif": "bunga",
+      "color": "biru",
+      "layout": "kisi diagonal",
+      "structure_prompt": "motif: bunga; layout: kisi diagonal",
+      "palette_prompt": "warna: biru; latar: hitam"
+    },
+    "file": "03_seed42.png",
+    "region_fractions": [
+      0.18798828125,
+      0.17498779296875,
+      0.55828857421875,
+      0.0787353515625
+    ]
+  },
+  {
+    "index": 4,
+    "seed": 42,
+    "prompt": {
+      "motif": "burung",
+      "color": "merah",
+      "layout": "baris horizontal",
+      "structure_prompt": "motif: burung; layout: baris horizontal",
+      "palette_prompt": "warna: merah; latar: hitam"
+    },
+    "file": "04_seed42.png",
+    "region_fractions": [
+      0.1845703125,
+      0.18035888671875,
+      0.565673828125,
+      0.06939697265625
+    ]
+  },
+  {
+    "index": 5,
+    "seed": 42,
+    "prompt": {
+      "motif": "burung",
+      "color": "merah",
+      "layout": "kisi diagonal",
+      "structure_prompt": "motif: burung; layout: kisi diagonal",
+      "palette_prompt": "warna: merah; latar: hitam"
+    },
+    "file": "05_seed42.png",
+    "region_fractions": [
+      0.18878173828125,
+      0.16802978515625,
+      0.5721435546875,
+      0.071044921875
+    ]
+  },
+  {
+    "index": 6,
+    "seed": 42,
+    "prompt": {
+      "motif": "burung",
+      "color": "biru",
+      "layout": "baris horizontal",
+      "structure_prompt": "motif: burung; layout: baris horizontal",
+      "palette_prompt": "warna: biru; latar: hitam"
+    },
+    "file": "06_seed42.png",
+    "region_fractions": [
+      0.1845703125,
+      0.18035888671875,
+      0.565673828125,
+      0.06939697265625
+    ]
+  },
+  {
+    "index": 7,
+    "seed": 42,
+    "prompt": {
+      "motif": "burung",
+      "color": "biru",
+      "layout": "kisi diagonal",
+      "structure_prompt": "motif: burung; layout: kisi diagonal",
+      "palette_prompt": "warna: biru; latar: hitam"
+    },
+    "file": "07_seed42.png",
+    "region_fractions": [
+      0.18878173828125,
+      0.16802978515625,
+      0.5721435546875,
+      0.071044921875
+    ]
+  },
+  {
+    "index": 8,
+    "seed": 42,
+    "prompt": {
+      "motif": "belah ketupat",
+      "color": "merah",
+      "layout": "baris horizontal",
+      "structure_prompt": "motif: belah ketupat; layout: baris horizontal",
+      "palette_prompt": "warna: merah; latar: hitam"
+    },
+    "file": "08_seed42.png",
+    "region_fractions": [
+      0.1881103515625,
+      0.17620849609375,
+      0.57281494140625,
+      0.0628662109375
+    ]
+  },
+  {
+    "index": 9,
+    "seed": 42,
+    "prompt": {
+      "motif": "belah ketupat",
+      "color": "merah",
+      "layout": "kisi diagonal",
+      "structure_prompt": "motif: belah ketupat; layout: kisi diagonal",
+      "palette_prompt": "warna: merah; latar: hitam"
+    },
+    "file": "09_seed42.png",
+    "region_fractions": [
+      0.190185546875,
+      0.16900634765625,
+      0.5714111328125,
+      0.06939697265625
+    ]
+  },
+  {
+    "index": 10,
+    "seed": 42,
+    "prompt": {
+      "motif": "belah ketupat",
+      "color": "biru",
+      "layout": "baris horizontal",
+      "structure_prompt": "motif: belah ketupat; layout: baris horizontal",
+      "palette_prompt": "warna: biru; latar: hitam"
+    },
+    "file": "10_seed42.png",
+    "region_fractions": [
+      0.1881103515625,
+      0.17620849609375,
+      0.57281494140625,
+      0.0628662109375
+    ]
+  },
+  {
+    "index": 11,
+    "seed": 42,
+    "prompt": {
+      "motif": "belah ketupat",
+      "color": "biru",
+      "layout": "kisi diagonal",
+      "structure_prompt": "motif: belah ketupat; layout: kisi diagonal",
+      "palette_prompt": "warna: biru; latar: hitam"
+    },
+    "file": "11_seed42.png",
+    "region_fractions": [
+      0.190185546875,
+      0.16900634765625,
+      0.5714111328125,
+      0.06939697265625
+    ]
+  },
+  {
+    "index": 12,
+    "seed": 42,
+    "prompt": {
+      "motif": "roset",
+      "color": "merah",
+      "layout": "baris horizontal",
+      "structure_prompt": "motif: roset; layout: baris horizontal",
+      "palette_prompt": "warna: merah; latar: hitam"
+    },
+    "file": "12_seed42.png",
+    "region_fractions": [
+      0.18341064453125,
+      0.17779541015625,
+      0.5609130859375,
+      0.077880859375
+    ]
+  },
+  {
+    "index": 13,
+    "seed": 42,
+    "prompt": {
+      "motif": "roset",
+      "color": "merah",
+      "layout": "kisi diagonal",
+      "structure_prompt": "motif: roset; layout: kisi diagonal",
+      "palette_prompt": "warna: merah; latar: hitam"
+    },
+    "file": "13_seed42.png",
+    "region_fractions": [
+      0.17901611328125,
+      0.17364501953125,
+      0.57080078125,
+      0.0765380859375
+    ]
+  },
+  {
+    "index": 14,
+    "seed": 42,
+    "prompt": {
+      "motif": "roset",
+      "color": "biru",
+      "layout": "baris horizontal",
+      "structure_prompt": "motif: roset; layout: baris horizontal",
+      "palette_prompt": "warna: biru; latar: hitam"
+    },
+    "file": "14_seed42.png",
+    "region_fractions": [
+      0.18341064453125,
+      0.17779541015625,
+      0.5609130859375,
+      0.077880859375
+    ]
+  },
+  {
+    "index": 15,
+    "seed": 42,
+    "prompt": {
+      "motif": "roset",
+      "color": "biru",
+      "layout": "kisi diagonal",
+      "structure_prompt": "motif: roset; layout: kisi diagonal",
+      "palette_prompt": "warna: biru; latar: hitam"
+    },
+    "file": "15_seed42.png",
+    "region_fractions": [
+      0.17901611328125,
+      0.17364501953125,
+      0.57080078125,
+      0.0765380859375
+    ]
+  },
+  {
+    "index": 0,
+    "seed": 123,
+    "prompt": {
+      "motif": "bunga",
+      "color": "merah",
+      "layout": "baris horizontal",
+      "structure_prompt": "motif: bunga; layout: baris horizontal",
+      "palette_prompt": "warna: merah; latar: hitam"
+    },
+    "file": "00_seed123.png",
+    "region_fractions": [
+      0.180419921875,
+      0.18310546875,
+      0.56353759765625,
+      0.07293701171875
+    ]
+  },
+  {
+    "index": 1,
+    "seed": 123,
+    "prompt": {
+      "motif": "bunga",
+      "color": "merah",
+      "layout": "kisi diagonal",
+      "structure_prompt": "motif: bunga; layout: kisi diagonal",
+      "palette_prompt": "warna: merah; latar: hitam"
+    },
+    "file": "01_seed123.png",
+    "region_fractions": [
+      0.1842041015625,
+      0.17633056640625,
+      0.56939697265625,
+      0.070068359375
+    ]
+  },
+  {
+    "index": 2,
+    "seed": 123,
+    "prompt": {
+      "motif": "bunga",
+      "color": "biru",
+      "layout": "baris horizontal",
+      "structure_prompt": "motif: bunga; layout: baris horizontal",
+      "palette_prompt": "warna: biru; latar: hitam"
+    },
+    "file": "02_seed123.png",
+    "region_fractions": [
+      0.180419921875,
+      0.18310546875,
+      0.56353759765625,
+      0.07293701171875
+    ]
+  },
+  {
+    "index": 3,
+    "seed": 123,
+    "prompt": {
+      "motif": "bunga",
+      "color": "biru",
+      "layout": "kisi diagonal",
+      "structure_prompt": "motif: bunga; layout: kisi diagonal",
+      "palette_prompt": "warna: biru; latar: hitam"
+    },
+    "file": "03_seed123.png",
+    "region_fractions": [
+      0.1842041015625,
+      0.17633056640625,
+      0.56939697265625,
+      0.070068359375
+    ]
+  },
+  {
+    "index": 4,
+    "seed": 123,
+    "prompt": {
+      "motif": "burung",
+      "color": "merah",
+      "layout": "baris horizontal",
+      "structure_prompt": "motif: burung; layout: baris horizontal",
+      "palette_prompt": "warna: merah; latar: hitam"
+    },
+    "file": "04_seed123.png",
+    "region_fractions": [
+      0.18212890625,
+      0.18475341796875,
+      0.5618896484375,
+      0.07122802734375
+    ]
+  },
+  {
+    "index": 5,
+    "seed": 123,
+    "prompt": {
+      "motif": "burung",
+      "color": "merah",
+      "layout": "kisi diagonal",
+      "structure_prompt": "motif: burung; layout: kisi diagonal",
+      "palette_prompt": "warna: merah; latar: hitam"
+    },
+    "file": "05_seed123.png",
+    "region_fractions": [
+      0.181884765625,
+      0.183837890625,
+      0.564697265625,
+      0.069580078125
+    ]
+  },
+  {
+    "index": 6,
+    "seed": 123,
+    "prompt": {
+      "motif": "burung",
+      "color": "biru",
+      "layout": "baris horizontal",
+      "structure_prompt": "motif: burung; layout: baris horizontal",
+      "palette_prompt": "warna: biru; latar: hitam"
+    },
+    "file": "06_seed123.png",
+    "region_fractions": [
+      0.18212890625,
+      0.18475341796875,
+      0.5618896484375,
+      0.07122802734375
+    ]
+  },
+  {
+    "index": 7,
+    "seed": 123,
+    "prompt": {
+      "motif": "burung",
+      "color": "biru",
+      "layout": "kisi diagonal",
+      "structure_prompt": "motif: burung; layout: kisi diagonal",
+      "palette_prompt": "warna: biru; latar: hitam"
+    },
+    "file": "07_seed123.png",
+    "region_fractions": [
+      0.181884765625,
+      0.183837890625,
+      0.564697265625,
+      0.069580078125
+    ]
+  },
+  {
+    "index": 8,
+    "seed": 123,
+    "prompt": {
+      "motif": "belah ketupat",
+      "color": "merah",
+      "layout": "baris horizontal",
+      "structure_prompt": "motif: belah ketupat; layout: baris horizontal",
+      "palette_prompt": "warna: merah; latar: hitam"
+    },
+    "file": "08_seed123.png",
+    "region_fractions": [
+      0.1778564453125,
+      0.18499755859375,
+      0.56634521484375,
+      0.07080078125
+    ]
+  },
+  {
+    "index": 9,
+    "seed": 123,
+    "prompt": {
+      "motif": "belah ketupat",
+      "color": "merah",
+      "layout": "kisi diagonal",
+      "structure_prompt": "motif: belah ketupat; layout: kisi diagonal",
+      "palette_prompt": "warna: merah; latar: hitam"
+    },
+    "file": "09_seed123.png",
+    "region_fractions": [
+      0.1737060546875,
+      0.18475341796875,
+      0.56915283203125,
+      0.0723876953125
+    ]
+  },
+  {
+    "index": 10,
+    "seed": 123,
+    "prompt": {
+      "motif": "belah ketupat",
+      "color": "biru",
+      "layout": "baris horizontal",
+      "structure_prompt": "motif: belah ketupat; layout: baris horizontal",
+      "palette_prompt": "warna: biru; latar: hitam"
+    },
+    "file": "10_seed123.png",
+    "region_fractions": [
+      0.1778564453125,
+      0.18499755859375,
+      0.56634521484375,
+      0.07080078125
+    ]
+  },
+  {
+    "index": 11,
+    "seed": 123,
+    "prompt": {
+      "motif": "belah ketupat",
+      "color": "biru",
+      "layout": "kisi diagonal",
+      "structure_prompt": "motif: belah ketupat; layout: kisi diagonal",
+      "palette_prompt": "warna: biru; latar: hitam"
+    },
+    "file": "11_seed123.png",
+    "region_fractions": [
+      0.1737060546875,
+      0.18475341796875,
+      0.56915283203125,
+      0.0723876953125
+    ]
+  },
+  {
+    "index": 12,
+    "seed": 123,
+    "prompt": {
+      "motif": "roset",
+      "color": "merah",
+      "layout": "baris horizontal",
+      "structure_prompt": "motif: roset; layout: baris horizontal",
+      "palette_prompt": "warna: merah; latar: hitam"
+    },
+    "file": "12_seed123.png",
+    "region_fractions": [
+      0.18194580078125,
+      0.18719482421875,
+      0.56158447265625,
+      0.06927490234375
+    ]
+  },
+  {
+    "index": 13,
+    "seed": 123,
+    "prompt": {
+      "motif": "roset",
+      "color": "merah",
+      "layout": "kisi diagonal",
+      "structure_prompt": "motif: roset; layout: kisi diagonal",
+      "palette_prompt": "warna: merah; latar: hitam"
+    },
+    "file": "13_seed123.png",
+    "region_fractions": [
+      0.18353271484375,
+      0.178955078125,
+      0.5711669921875,
+      0.06634521484375
+    ]
+  },
+  {
+    "index": 14,
+    "seed": 123,
+    "prompt": {
+      "motif": "roset",
+      "color": "biru",
+      "layout": "baris horizontal",
+      "structure_prompt": "motif: roset; layout: baris horizontal",
+      "palette_prompt": "warna: biru; latar: hitam"
+    },
+    "file": "14_seed123.png",
+    "region_fractions": [
+      0.18194580078125,
+      0.18719482421875,
+      0.56158447265625,
+      0.06927490234375
+    ]
+  },
+  {
+    "index": 15,
+    "seed": 123,
+    "prompt": {
+      "motif": "roset",
+      "color": "biru",
+      "layout": "kisi diagonal",
+      "structure_prompt": "motif: roset; layout: kisi diagonal",
+      "palette_prompt": "warna: biru; latar: hitam"
+    },
+    "file": "15_seed123.png",
+    "region_fractions": [
+      0.18353271484375,
+      0.178955078125,
+      0.5711669921875,
+      0.06634521484375
+    ]
+  }
+]

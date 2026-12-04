@@ -1,0 +1,185 @@
+{
+  "status": "NO_GO_UNCHANGED_EXTENSION",
+  "total_images_v4": 96,
+  "total_images_v3": 96,
+  "training_seed": 42,
+  "latent_seeds": [
+    42,
+    123
+  ],
+  "v3": [
+    {
+      "step": 0,
+      "images": 32,
+      "mean_rmse": {
+        "motif": 0.004969571299928551,
+        "color": 0.010223021497949958,
+        "layout": 0.004972365568391979
+      },
+      "pair_counts": {
+        "motif": 48,
+        "color": 16,
+        "layout": 16
+      },
+      "mean_latent_mae": 0.009069569408893585,
+      "red_blue_direction_correct": 16,
+      "mean_red_blue_index_delta": 0.012722593965008855,
+      "red_prompt_red_fraction": 0.0,
+      "blue_prompt_blue_fraction": 0.0,
+      "mean_dark_fraction": 0.0
+    },
+    {
+      "step": 100,
+      "images": 32,
+      "mean_rmse": {
+        "motif": 0.007898044675433388,
+        "color": 0.007480800006305799,
+        "layout": 0.010250552091747522
+      },
+      "pair_counts": {
+        "motif": 48,
+        "color": 16,
+        "layout": 16
+      },
+      "mean_latent_mae": 0.0337466299533844,
+      "red_blue_direction_correct": 16,
+      "mean_red_blue_index_delta": 0.012730331160128117,
+      "red_prompt_red_fraction": 0.4501152038574219,
+      "blue_prompt_blue_fraction": 0.003631591796875,
+      "mean_dark_fraction": 0.0038928985595703125
+    },
+    {
+      "step": 500,
+      "images": 32,
+      "mean_rmse": {
+        "motif": 0.00450390416275089,
+        "color": 0.062485747039318085,
+        "layout": 0.012618550739716738
+      },
+      "pair_counts": {
+        "motif": 48,
+        "color": 16,
+        "layout": 16
+      },
+      "mean_latent_mae": 0.02410084381699562,
+      "red_blue_direction_correct": 16,
+      "mean_red_blue_index_delta": 0.13959825225174427,
+      "red_prompt_red_fraction": 0.9310569763183594,
+      "blue_prompt_blue_fraction": 0.00959014892578125,
+      "mean_dark_fraction": 0.0
+    }
+  ],
+  "v4": [
+    {
+      "step": 0,
+      "images": 32,
+      "mean_rmse": {
+        "motif": 0.15788597520440817,
+        "color": 0.38245916925370693,
+        "layout": 0.1445371899753809
+      },
+      "pair_counts": {
+        "motif": 48,
+        "color": 16,
+        "layout": 16
+      },
+      "mean_latent_mae": 0.12433917820453644,
+      "red_blue_direction_correct": 16,
+      "mean_red_blue_index_delta": 0.8081871867179871,
+      "red_prompt_red_fraction": 0.8167457580566406,
+      "blue_prompt_blue_fraction": 0.8167457580566406,
+      "mean_dark_fraction": 0.18325424194335938,
+      "mean_region_fractions": [
+        0.18325424194335938,
+        0.1786041259765625,
+        0.5664443969726562,
+        0.07169723510742188
+      ],
+      "mean_dominant_region": 0.5664443969726562,
+      "mean_active_regions": 4.0,
+      "region_fraction_equal_color_pairs": true
+    },
+    {
+      "step": 100,
+      "images": 32,
+      "mean_rmse": {
+        "motif": 0.20846796656648317,
+        "color": 0.4030834287405014,
+        "layout": 0.15353383868932724
+      },
+      "pair_counts": {
+        "motif": 48,
+        "color": 16,
+        "layout": 16
+      },
+      "mean_latent_mae": 0.15894050896167755,
+      "red_blue_direction_correct": 16,
+      "mean_red_blue_index_delta": 0.77706228941679,
+      "red_prompt_red_fraction": 0.6697463989257812,
+      "blue_prompt_blue_fraction": 0.6697463989257812,
+      "mean_dark_fraction": 0.33025360107421875,
+      "mean_region_fractions": [
+        0.33025360107421875,
+        0.264984130859375,
+        0.24197769165039062,
+        0.16278457641601562
+      ],
+      "mean_dominant_region": 0.33025360107421875,
+      "mean_active_regions": 4.0,
+      "region_fraction_equal_color_pairs": true
+    },
+    {
+      "step": 500,
+      "images": 32,
+      "mean_rmse": {
+        "motif": 0.242975325944523,
+        "color": 0.4318945109844208,
+        "layout": 0.14039731118828058
+      },
+      "pair_counts": {
+        "motif": 48,
+        "color": 16,
+        "layout": 16
+      },
+      "mean_latent_mae": 0.0350508838891983,
+      "red_blue_direction_correct": 16,
+      "mean_red_blue_index_delta": 0.8853924944996834,
+      "red_prompt_red_fraction": 0.7558364868164062,
+      "blue_prompt_blue_fraction": 0.7558364868164062,
+      "mean_dark_fraction": 0.24416351318359375,
+      "mean_region_fractions": [
+        0.24416351318359375,
+        0.3085746765136719,
+        0.2580375671386719,
+        0.1892242431640625
+      ],
+      "mean_dominant_region": 0.3085746765136719,
+      "mean_active_regions": 4.0,
+      "region_fraction_equal_color_pairs": true
+    }
+  ],
+  "checkpoint_integrity": {
+    "checkpoint_step100.pt": {
+      "bytes": 39445657,
+      "sha256": "8ca60e96d70a597ce0b8ea0230d8edf7d5101ec2842f8e84768f93076190dddd"
+    },
+    "checkpoint_step500.pt": {
+      "bytes": 39445657,
+      "sha256": "66fa512ca1ac86e152c7f640d35baa71acef9d0d3a866d722b7a9661319fae83"
+    }
+  },
+  "training_log_rows": 20,
+  "visual_review": {
+    "step0": "red/blue by deterministic palette before learning; random fine texture",
+    "step100": "category-associated abstract variations; no identifiable requested motifs",
+    "step500": "larger category-associated texture differences; horizontal/diagonal and flower/bird/diamond/rosette not reliably identifiable"
+  },
+  "limitations": [
+    "pixel sensitivity is not semantic accuracy",
+    "V4 explicit palette works at initialization; color gain not learned",
+    "coarse source-category and lexical layout proxies; no independent object classifier or expert scoring",
+    "one training seed, fixed technical probes, no held-out evaluation",
+    "matched steps not matched computation"
+  ],
+  "decision": "Do not extend unchanged V4 to 2000 steps; preserve checkpoint500 as diagnostic only. Prioritize learning coherent motif geometry and independent layout checks."
+}

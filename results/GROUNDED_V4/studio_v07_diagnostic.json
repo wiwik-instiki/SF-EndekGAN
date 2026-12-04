@@ -1,0 +1,32 @@
+{
+  "architecture": "grounded_v4_full",
+  "checkpoint_step": 500,
+  "checkpoint_sha256": "66fa512ca1ac86e152c7f640d35baa71acef9d0d3a866d722b7a9661319fae83",
+  "training_seed": 42,
+  "latent_seed": 42,
+  "device": "cpu",
+  "resolution": 128,
+  "conditioning": {
+    "structure_prompt": "motif: bunga; layout: baris horizontal",
+    "palette_prompt": "warna: biru; latar: hitam",
+    "scope": "restricted text parser; not general language understanding"
+  },
+  "category_proxy": 0,
+  "layout_proxy": 1,
+  "explicit_palette": true,
+  "region_fractions": [
+    0.21026611328125,
+    0.29888916015625,
+    0.27880859375,
+    0.2120361328125
+  ],
+  "inference_seconds": 0.08383369981311262,
+  "semantic_validated": false,
+  "scope": "16 restricted pilot prompts; CPU latent RNG differs from Kaggle CUDA",
+  "model": "SF-EndekGAN V4 step500 (text-only, diagnostic)",
+  "prompt": "Motif Endek bunga biru dengan latar hitam, pola baris horizontal.",
+  "image": "studio_v07_diagnostic.png",
+  "sha256": "bbaaa9f9fa1103a23205ab6b8f506eb752b879cb4a050ff842b883cb4edfcf04",
+  "border_gap": 0.20428410172462463,
+  "pilot_status": "NO_GO_UNCHANGED_EXTENSION; diagnostic only"
+}
