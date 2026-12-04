@@ -1,0 +1,91 @@
+{
+  "status": "COMPLETE_V9_DIAGNOSTIC",
+  "before": {
+    "dice": 0.7990132570266724,
+    "iou": 0.669726550579071,
+    "texture_mae": 0.09822672605514526,
+    "palette_mae": 0.09822671860456467,
+    "prior": {
+      "bunga": {
+        "mean_pairwise_iou": 0.8477840338434491,
+        "mean_nearest_fit_iou": 0.6586355939507484,
+        "empty": 0,
+        "foreground_fraction": 0.334625244140625
+      },
+      "burung": {
+        "mean_pairwise_iou": 0.7428580394812992,
+        "mean_nearest_fit_iou": 0.6910478100180626,
+        "empty": 0,
+        "foreground_fraction": 0.2203369140625
+      },
+      "roset": {
+        "mean_pairwise_iou": 0.6226259267755917,
+        "mean_nearest_fit_iou": 0.5752323418855667,
+        "empty": 0,
+        "foreground_fraction": 0.242889404296875
+      },
+      "belah ketupat": {
+        "mean_pairwise_iou": 0.6607918036835534,
+        "mean_nearest_fit_iou": 0.5577312223613262,
+        "empty": 0,
+        "foreground_fraction": 0.129791259765625
+      }
+    },
+    "cross_category_iou": 0.28980839749177295
+  },
+  "after": {
+    "dice": 0.8280726671218872,
+    "iou": 0.7119345664978027,
+    "texture_mae": 0.09611807018518448,
+    "palette_mae": 0.09822671860456467,
+    "prior": {
+      "bunga": {
+        "mean_pairwise_iou": 0.7850036450794765,
+        "mean_nearest_fit_iou": 0.752889558672905,
+        "empty": 0,
+        "foreground_fraction": 0.336700439453125
+      },
+      "burung": {
+        "mean_pairwise_iou": 0.7099997997283936,
+        "mean_nearest_fit_iou": 0.6837145239114761,
+        "empty": 0,
+        "foreground_fraction": 0.260986328125
+      },
+      "roset": {
+        "mean_pairwise_iou": 0.7090921040092196,
+        "mean_nearest_fit_iou": 0.7004774212837219,
+        "empty": 0,
+        "foreground_fraction": 0.288238525390625
+      },
+      "belah ketupat": {
+        "mean_pairwise_iou": 0.6673592062933105,
+        "mean_nearest_fit_iou": 0.6398287191987038,
+        "empty": 0,
+        "foreground_fraction": 0.20672607421875
+      }
+    },
+    "cross_category_iou": 0.45134762426217395
+  },
+  "steps": 400,
+  "seed": 42,
+  "device": "Tesla T4",
+  "elapsed_seconds": 20.932434451999995,
+  "qc": {
+    "status": "EXPLORATORY_V9",
+    "new_targets": 13,
+    "new_sources": 4,
+    "fit_targets": 58,
+    "fit_sources": 18,
+    "audit_targets": 16,
+    "audit_sources": 4,
+    "rejected_dhash": 0,
+    "class_fit_sources": {
+      "0": 4,
+      "1": 4,
+      "2": 6,
+      "3": 4
+    },
+    "scope": "Weak visual full-form proposals, including owl ornament and diamond rings. Source distinct by index, dHash screen against audit only; not verified independent designs. V8 audit reused for exploratory decisions. Spatial checkpoint frozen."
+  },
+  "scope": "Exploratory parent-vs-candidate; no full GAN, no expert or official heldout. Explicit flat palette fusion; shape fine-tuning bundled with new weak targets. Texture no real crop at generation, real target palette supplied only for audit reconstruction."
+}

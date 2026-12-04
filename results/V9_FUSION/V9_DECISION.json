@@ -1,0 +1,28 @@
+{
+  "status": "NO_GO_FULL_GENERATOR_UNCHANGED",
+  "shape_reconstruction": "PASS_INTERNAL",
+  "shape_prior": "NO_GO_REPLACEMENT_PARENT_DUE_TO_CROSS_CATEGORY_SIMILARITY_AND_INCOMPLETE_FORMS",
+  "spatial": "RETAIN_FROZEN_V8_MATCHED_INTERNAL_PASS",
+  "texture": "PASS_INTERNAL_RECONSTRUCTION_ONLY",
+  "studio": "THREE_DIAGNOSTIC_BACKENDS_HTTP_200",
+  "selected_shape": "V8 expanded",
+  "selected_layout": "V8 matched",
+  "selected_texture": "V9 residual optional diagnostic, flat baseline retained",
+  "findings": {
+    "cross_category_iou_before": 0.28980839749177295,
+    "cross_category_iou_after": 0.45134762426217395,
+    "mean_foreground_before": 0.030040740966796875,
+    "mean_foreground_after": 0.035083770751953125,
+    "texture_mae": 0.09611806273460388,
+    "palette_mae": 0.09822671115398407
+  },
+  "visual_review": "64 prior-only masks and 64 flat palette composites; some bird/rosette forms recognizable, flower and diamond incomplete, category overlap increases, two objects occupy little canvas. No independent semantic assessment.",
+  "limitations": [
+    "One seed, four repeatedly reused internal audit sources, weak masks, no official held-out test",
+    "Shape fine-tune bundled with new targets; no causal ablation",
+    "Texture reconstruction uses audit mask and palette; one Studio probe verifies functional texture synthesis, not realism",
+    "Only two-instance arrangement, no full textile lattice",
+    "No cultural expert evaluation or full GAN"
+  ],
+  "recommendation": "Retain diagnostic parent shape and spatial, compare texture against flat palette, improve complete-object shape separation and actual motif scale/coverage before any full GAN training."
+}
