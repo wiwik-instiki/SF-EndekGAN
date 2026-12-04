@@ -1,0 +1,26 @@
+{
+  "status": "PASS_REAL_DATA_COMPONENT_SMOKE",
+  "shape_loss": 1.3828037977218628,
+  "texture_loss": 0.059545814990997314,
+  "placement_loss": 0.08476954698562622,
+  "gradient_norms": {
+    "shape": 0.2272128793005838,
+    "placement": 0.09080299536925458,
+    "texture": 0.03185334900269106
+  },
+  "parameter_count": 630580,
+  "pair_count": 18,
+  "pair_sources": 3,
+  "horizontal_pairs": 11,
+  "diagonal_pairs": 7,
+  "pair_class_counts": {
+    "0": 14,
+    "1": 0,
+    "2": 0,
+    "3": 4
+  },
+  "palette_structure_exact_invariance": true,
+  "layout_intervention_changes_composite": true,
+  "optimizer_steps": 0,
+  "scope": "Untrained components; renderer panel uses actual weak masks and explicit positions only. Not text-to-image, not learned arrangement, no semantic validation."
+}

@@ -1,0 +1,15 @@
+{
+  "status": "HOLD_GPU",
+  "shape_sources": 8,
+  "weak_masks": 20,
+  "local_relation_sources": 3,
+  "local_relations": 18,
+  "reason": [
+    "shape proposals too sparse and correlated within sources",
+    "rosette has one source, bird and rosette have no eligible horizontal/diagonal local pairs",
+    "weak masks can truncate objects, no verified full-object shape targets",
+    "prototype not trained; category-conditioned rather than complete text-conditioned GAN"
+  ],
+  "next": "Expand high-quality source-distinct shape masks across motif subtypes, visually verify full contours and relation labels, source-group split and audit near-duplicates. Then run separate shape reconstruction/latent sampling and spatial reconstruction on Kaggle GPU before full GAN.",
+  "privacy": "No raw source images, derived silhouettes, private coordinates, renderer panel or weights published."
+}
