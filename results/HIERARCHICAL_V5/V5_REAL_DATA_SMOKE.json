@@ -1,0 +1,30 @@
+{
+  "status": "PASS_REAL_DATA_NO_OPTIMIZATION",
+  "metrics": {
+    "d": 5.980690956115723,
+    "g": 8.048336029052734,
+    "adv": -0.06124425679445267,
+    "semantic": 1.9400200843811035,
+    "kd": 0.987690806388855,
+    "multiscale_rec": 1.4520076513290405,
+    "kl": 0.0003357778477948159,
+    "latent_regression": 0.3831723928451538,
+    "coarse_diversity": 0.0033764690160751343,
+    "area": 0.06724660843610764,
+    "sharp": 0.18188154697418213,
+    "grad": 3.244633674621582
+  },
+  "qc": {
+    "layout_counts": {
+      "0": 148,
+      "1": 53,
+      "2": 94
+    },
+    "border_proxy_median": 0.359375,
+    "border_proxy_fraction_ge_0_5": 0.07457627118644068,
+    "palette_roles": "slot0 border-dominant proxy, others by area; not semantic ground truth"
+  },
+  "params_G": 1644312,
+  "params_D": 1909449,
+  "optimizer_steps": 0
+}
