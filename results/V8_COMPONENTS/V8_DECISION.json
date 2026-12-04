@@ -1,0 +1,24 @@
+{
+  "status": "HOLD_FULL_GENERATOR",
+  "matched": {
+    "shape_reconstruction": "PASS_INTERNAL_BASELINE_BUT_BELOW_V7",
+    "shape_prior": "PARTIAL_CATEGORY_SEPARATION_NOT_SEMANTIC_PASS",
+    "layout": "PASS_INTERNAL_BASELINES",
+    "texture": "NO_GO"
+  },
+  "expanded": {
+    "shape_reconstruction": "PASS_INTERNAL_BASELINE_AND_V7",
+    "shape_prior": "PARTIAL_CATEGORY_SEPARATION_NOT_SEMANTIC_PASS",
+    "layout": "NO_GO_JOINT_GATE_ORIENTATION_PASS_POSITION_FAIL",
+    "texture": "NO_GO"
+  },
+  "visual_review": "64 prior-only masks reviewed: category-associated silhouettes distinguishable, several incomplete or distorted flowers and diamonds, limited within-class variation; not reliable full motif generation.",
+  "limitations": [
+    "single seed; 4 internal audit sources, 18 correlated position pairs; not official held-out or cultural expert evaluation",
+    "weak source masks, source independence unproven",
+    "reconstruction uses target inputs; no texture prior",
+    "matched objective changes bundled; expanded baseline changes with data",
+    "no complete GAN or free-text validation"
+  ],
+  "recommendation": "Retain expanded shape reconstruction and matched layout as diagnostic candidates; improve whole-shape targets and within-category diversity. Use constant palette as texture reconstruction reference, not claim learned texture improvement. No full GAN training until component gates pass."
+}

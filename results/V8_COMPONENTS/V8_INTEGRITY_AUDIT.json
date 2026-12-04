@@ -1,0 +1,200 @@
+{
+  "matched": {
+    "checkpoints": {
+      "shape": {
+        "bytes": 3464715,
+        "sha256": "992097d04841f13c77db119ff9bdf84e50e8fa147a7f92e07c6e05563f81b173",
+        "strict_load_verified": true
+      },
+      "layout": {
+        "bytes": 999413,
+        "sha256": "08f5f75cacf7e955397c5762cc76edc60925f1ac9bee8b6057841ca52d76bd6d",
+        "strict_load_verified": true
+      },
+      "texture": {
+        "bytes": 1423185,
+        "sha256": "0fb3142a918820dd20739507b8ef5675aee005f9fc365e3821edd0f099a97825",
+        "strict_load_verified": true
+      }
+    },
+    "log_rows": 30,
+    "prior_samples": 32,
+    "minimum_cpu_gpu_prior_pixel_agreement": 1.0,
+    "cpu_metrics": {
+      "dice": 0.7703883647918701,
+      "iou": 0.6320245265960693,
+      "mae": 0.09933508932590485,
+      "rmse": 24.00088119506836
+    },
+    "cpu_gpu_absolute_differences": {
+      "dice": 0.0,
+      "iou": 0.0,
+      "mae": 1.4901161193847656e-08,
+      "rmse": 0.0
+    },
+    "metrics": {
+      "shape": {
+        "audit_source_macro_dice": 0.7703883647918701,
+        "baseline_dice": 0.7152289152145386,
+        "audit_source_macro_iou": 0.6320245265960693,
+        "baseline_iou": 0.5602632761001587,
+        "per_class": {
+          "0": 0.8161810040473938,
+          "1": 0.6554816961288452,
+          "2": 0.8300265669822693,
+          "3": 0.7798643708229065
+        },
+        "prior_mean_foreground": 0.195831298828125,
+        "prior_mean_nearest_fit_iou": 0.6439670585095882
+      },
+      "texture": {
+        "audit_source_macro_masked_mae": 0.09933510422706604,
+        "palette_baseline_mae": 0.09822671860456467
+      },
+      "layout": {
+        "audit_source_macro_center_rmse_px": 24.00088119506836,
+        "mean_position_baseline_rmse_px": 24.328479766845703,
+        "local_orientation_accuracy": 0.8888888955116272,
+        "baseline_orientation_accuracy": 0.5555555820465088,
+        "audit_pairs": 18,
+        "audit_sources": 4
+      },
+      "prior": {
+        "per_category": {
+          "bunga": {
+            "samples": 8,
+            "foreground_fraction": 0.35333251953125,
+            "empty_masks": 0,
+            "mean_pairwise_iou": 0.8115550769226891,
+            "mean_nearest_fit_iou": 0.7311136871576309,
+            "max_nearest_fit_iou": 0.7856008410453796
+          },
+          "burung": {
+            "samples": 8,
+            "foreground_fraction": 0.15045166015625,
+            "empty_masks": 0,
+            "mean_pairwise_iou": 0.6516626934920039,
+            "mean_nearest_fit_iou": 0.5367239415645599,
+            "max_nearest_fit_iou": 0.6985645890235901
+          },
+          "roset": {
+            "samples": 8,
+            "foreground_fraction": 0.240234375,
+            "empty_masks": 0,
+            "mean_pairwise_iou": 0.7738730971302304,
+            "mean_nearest_fit_iou": 0.7033639550209045,
+            "max_nearest_fit_iou": 0.7449062466621399
+          },
+          "belah ketupat": {
+            "samples": 8,
+            "foreground_fraction": 0.05572509765625,
+            "empty_masks": 0,
+            "mean_pairwise_iou": 0.5850682631134987,
+            "mean_nearest_fit_iou": 0.6212541572749615,
+            "max_nearest_fit_iou": 0.7634854912757874
+          }
+        },
+        "mean_cross_category_same_latent_iou": 0.2190787143384417
+      }
+    }
+  },
+  "expanded": {
+    "checkpoints": {
+      "shape": {
+        "bytes": 3464715,
+        "sha256": "544c02ff09631f4b2d9e79869b3915528e9c4a924475faff01437240334db679",
+        "strict_load_verified": true
+      },
+      "layout": {
+        "bytes": 999413,
+        "sha256": "5b2773cb7897da51c16bcd326a99d7aa21bcbe482bc9d2ddc8f5703a0b0223f9",
+        "strict_load_verified": true
+      },
+      "texture": {
+        "bytes": 1423185,
+        "sha256": "4fea2f86e98cdc8314ba79bdd816fc85ca127bf16e8bd346d873f839ec79052e",
+        "strict_load_verified": true
+      }
+    },
+    "log_rows": 30,
+    "prior_samples": 32,
+    "minimum_cpu_gpu_prior_pixel_agreement": 1.0,
+    "cpu_metrics": {
+      "dice": 0.7990132570266724,
+      "iou": 0.669726550579071,
+      "mae": 0.10050143301486969,
+      "rmse": 24.566383361816406
+    },
+    "cpu_gpu_absolute_differences": {
+      "dice": 0.0,
+      "iou": 0.0,
+      "mae": 0.0,
+      "rmse": 0.0
+    },
+    "metrics": {
+      "shape": {
+        "audit_source_macro_dice": 0.7990132570266724,
+        "baseline_dice": 0.7661241292953491,
+        "audit_source_macro_iou": 0.669726550579071,
+        "baseline_iou": 0.6266294717788696,
+        "per_class": {
+          "0": 0.7948504090309143,
+          "1": 0.7059253454208374,
+          "2": 0.8416863679885864,
+          "3": 0.8535910844802856
+        },
+        "prior_mean_foreground": 0.22564697265625,
+        "prior_mean_nearest_fit_iou": 0.5887250192463398
+      },
+      "texture": {
+        "audit_source_macro_masked_mae": 0.10050143301486969,
+        "palette_baseline_mae": 0.09822671860456467
+      },
+      "layout": {
+        "audit_source_macro_center_rmse_px": 24.566383361816406,
+        "mean_position_baseline_rmse_px": 23.05313491821289,
+        "local_orientation_accuracy": 1.0,
+        "baseline_orientation_accuracy": 0.5555555820465088,
+        "audit_pairs": 18,
+        "audit_sources": 4
+      },
+      "prior": {
+        "per_category": {
+          "bunga": {
+            "samples": 8,
+            "foreground_fraction": 0.334625244140625,
+            "empty_masks": 0,
+            "mean_pairwise_iou": 0.8477840338434491,
+            "mean_nearest_fit_iou": 0.6586355939507484,
+            "max_nearest_fit_iou": 0.6997503042221069
+          },
+          "burung": {
+            "samples": 8,
+            "foreground_fraction": 0.2203369140625,
+            "empty_masks": 0,
+            "mean_pairwise_iou": 0.7428580394812992,
+            "mean_nearest_fit_iou": 0.6910478100180626,
+            "max_nearest_fit_iou": 0.7620275020599365
+          },
+          "roset": {
+            "samples": 8,
+            "foreground_fraction": 0.242889404296875,
+            "empty_masks": 0,
+            "mean_pairwise_iou": 0.6226259267755917,
+            "mean_nearest_fit_iou": 0.5752323418855667,
+            "max_nearest_fit_iou": 0.6831356883049011
+          },
+          "belah ketupat": {
+            "samples": 8,
+            "foreground_fraction": 0.129791259765625,
+            "empty_masks": 0,
+            "mean_pairwise_iou": 0.6607918036835534,
+            "mean_nearest_fit_iou": 0.5577312223613262,
+            "max_nearest_fit_iou": 0.7964205741882324
+          }
+        },
+        "mean_cross_category_same_latent_iou": 0.28980839749177295
+      }
+    }
+  }
+}

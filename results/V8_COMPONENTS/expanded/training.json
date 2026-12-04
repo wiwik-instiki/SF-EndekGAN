@@ -1,0 +1,152 @@
+[
+  {
+    "branch": "shape",
+    "step": 20,
+    "loss": 3.0096828937530518
+  },
+  {
+    "branch": "shape",
+    "step": 40,
+    "loss": 2.466240167617798
+  },
+  {
+    "branch": "shape",
+    "step": 60,
+    "loss": 2.2135798931121826
+  },
+  {
+    "branch": "shape",
+    "step": 80,
+    "loss": 1.9296472072601318
+  },
+  {
+    "branch": "shape",
+    "step": 100,
+    "loss": 1.708603024482727
+  },
+  {
+    "branch": "shape",
+    "step": 120,
+    "loss": 1.404991626739502
+  },
+  {
+    "branch": "shape",
+    "step": 140,
+    "loss": 1.5150861740112305
+  },
+  {
+    "branch": "shape",
+    "step": 160,
+    "loss": 1.2106082439422607
+  },
+  {
+    "branch": "shape",
+    "step": 180,
+    "loss": 1.323190450668335
+  },
+  {
+    "branch": "shape",
+    "step": 200,
+    "loss": 1.2097007036209106
+  },
+  {
+    "branch": "layout",
+    "step": 20,
+    "loss": 0.12362179160118103
+  },
+  {
+    "branch": "layout",
+    "step": 40,
+    "loss": 0.11146317422389984
+  },
+  {
+    "branch": "layout",
+    "step": 60,
+    "loss": 0.07117385417222977
+  },
+  {
+    "branch": "layout",
+    "step": 80,
+    "loss": 0.06861890107393265
+  },
+  {
+    "branch": "layout",
+    "step": 100,
+    "loss": 0.10117533802986145
+  },
+  {
+    "branch": "layout",
+    "step": 120,
+    "loss": 0.08167066425085068
+  },
+  {
+    "branch": "layout",
+    "step": 140,
+    "loss": 0.05102766305208206
+  },
+  {
+    "branch": "layout",
+    "step": 160,
+    "loss": 0.03738190606236458
+  },
+  {
+    "branch": "layout",
+    "step": 180,
+    "loss": 0.07025647908449173
+  },
+  {
+    "branch": "layout",
+    "step": 200,
+    "loss": 0.05030321702361107
+  },
+  {
+    "branch": "texture",
+    "step": 20,
+    "loss": 0.1142057329416275
+  },
+  {
+    "branch": "texture",
+    "step": 40,
+    "loss": 0.16240549087524414
+  },
+  {
+    "branch": "texture",
+    "step": 60,
+    "loss": 0.11356911063194275
+  },
+  {
+    "branch": "texture",
+    "step": 80,
+    "loss": 0.10938416421413422
+  },
+  {
+    "branch": "texture",
+    "step": 100,
+    "loss": 0.10410372167825699
+  },
+  {
+    "branch": "texture",
+    "step": 120,
+    "loss": 0.13454969227313995
+  },
+  {
+    "branch": "texture",
+    "step": 140,
+    "loss": 0.15858766436576843
+  },
+  {
+    "branch": "texture",
+    "step": 160,
+    "loss": 0.09448707848787308
+  },
+  {
+    "branch": "texture",
+    "step": 180,
+    "loss": 0.12171117216348648
+  },
+  {
+    "branch": "texture",
+    "step": 200,
+    "loss": 0.1278916746377945
+  }
+]

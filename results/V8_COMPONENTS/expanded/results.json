@@ -1,0 +1,96 @@
+{
+  "status": "COMPLETE_COMPONENT_DIAGNOSTIC",
+  "steps_per_branch": 200,
+  "seed": 42,
+  "config": "expanded",
+  "fit_sources": 14,
+  "fit_targets": 45,
+  "fit_pairs": 46,
+  "device": "Tesla T4",
+  "elapsed_seconds": 10.800365112000009,
+  "qc": {
+    "status": "EXPLORATORY_FROZEN_AUDIT",
+    "new_targets": 10,
+    "new_sources": 5,
+    "fit_targets": 45,
+    "fit_sources": 14,
+    "audit_targets": 16,
+    "audit_sources": 4,
+    "new_pairs": 5,
+    "fit_pairs": 46,
+    "audit_pairs": 18,
+    "fit_class_sources": {
+      "0": 3,
+      "1": 3,
+      "2": 5,
+      "3": 3
+    },
+    "scope": "New weak masks reviewed, original V7 audit fixed, no cross-fold dHash alerts <=8 for added sources; near-duplicate independence unproven. No expert labels."
+  },
+  "metrics": {
+    "shape": {
+      "audit_source_macro_dice": 0.7990132570266724,
+      "baseline_dice": 0.7661241292953491,
+      "audit_source_macro_iou": 0.669726550579071,
+      "baseline_iou": 0.6266294717788696,
+      "per_class": {
+        "0": 0.7948504090309143,
+        "1": 0.7059253454208374,
+        "2": 0.8416863679885864,
+        "3": 0.8535910844802856
+      },
+      "prior_mean_foreground": 0.22564697265625,
+      "prior_mean_nearest_fit_iou": 0.5887250192463398
+    },
+    "texture": {
+      "audit_source_macro_masked_mae": 0.10050143301486969,
+      "palette_baseline_mae": 0.09822671860456467
+    },
+    "layout": {
+      "audit_source_macro_center_rmse_px": 24.566383361816406,
+      "mean_position_baseline_rmse_px": 23.05313491821289,
+      "local_orientation_accuracy": 1.0,
+      "baseline_orientation_accuracy": 0.5555555820465088,
+      "audit_pairs": 18,
+      "audit_sources": 4
+    },
+    "prior": {
+      "per_category": {
+        "bunga": {
+          "samples": 8,
+          "foreground_fraction": 0.334625244140625,
+          "empty_masks": 0,
+          "mean_pairwise_iou": 0.8477840338434491,
+          "mean_nearest_fit_iou": 0.6586355939507484,
+          "max_nearest_fit_iou": 0.6997503042221069
+        },
+        "burung": {
+          "samples": 8,
+          "foreground_fraction": 0.2203369140625,
+          "empty_masks": 0,
+          "mean_pairwise_iou": 0.7428580394812992,
+          "mean_nearest_fit_iou": 0.6910478100180626,
+          "max_nearest_fit_iou": 0.7620275020599365
+        },
+        "roset": {
+          "samples": 8,
+          "foreground_fraction": 0.242889404296875,
+          "empty_masks": 0,
+          "mean_pairwise_iou": 0.6226259267755917,
+          "mean_nearest_fit_iou": 0.5752323418855667,
+          "max_nearest_fit_iou": 0.6831356883049011
+        },
+        "belah ketupat": {
+          "samples": 8,
+          "foreground_fraction": 0.129791259765625,
+          "empty_masks": 0,
+          "mean_pairwise_iou": 0.6607918036835534,
+          "mean_nearest_fit_iou": 0.5577312223613262,
+          "max_nearest_fit_iou": 0.7964205741882324
+        }
+      },
+      "mean_cross_category_same_latent_iou": 0.28980839749177295
+    }
+  },
+  "scope": "Exploratory component diagnostic; frozen internal V7 audit. No expert/official test. Shape/texture reconstruction uses target inputs. Prior-only is separate; not full GAN."
+}
