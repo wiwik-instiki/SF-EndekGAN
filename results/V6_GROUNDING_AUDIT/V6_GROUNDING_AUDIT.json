@@ -1,0 +1,64 @@
+{
+  "status": "HOLD_GPU_MOTIF_SUPERVISION_INSUFFICIENT",
+  "component_audit": {
+    "total": 295,
+    "with_candidates": 291,
+    "with_3_candidates": 286,
+    "median_candidates": 19.0,
+    "orientation_counts": {
+      "0": 241,
+      "1": 32,
+      "2": 9,
+      "3": 13
+    },
+    "category_coverage": {
+      "0": 117,
+      "1": 41,
+      "2": 90,
+      "3": 43
+    },
+    "definition": "Connected color-region proposals only; orientation proxy uses similar component centroid displacement. No motif identity or expert annotation."
+  },
+  "repeat_patch_audit": {
+    "total": 295,
+    "with_pairs": 170,
+    "with_3_pairs": 136,
+    "total_pairs": 804,
+    "category_coverage": {
+      "0": 56,
+      "1": 15,
+      "2": 57,
+      "3": 42
+    },
+    "median_ncc": 0.8710596859455109,
+    "scope": "Patch correspondence only; repeat patches may be background or fragments; no motif identity or layout ground truth."
+  },
+  "strict_repeat_pairs": 503,
+  "strict_repeat_sources": 119,
+  "strict_category_sources": {
+    "0": 34,
+    "1": 8,
+    "2": 41,
+    "3": 36
+  },
+  "visual_draft_sources": 12,
+  "visual_draft_boxes": 49,
+  "prototype_smoke": {
+    "status": "PASS_REAL_DATA_GRADIENT_NO_OPTIMIZATION",
+    "anchor_loss": 0.12197758257389069,
+    "repeat_relation_loss": 0.3027629554271698,
+    "gradient_norm": 0.5768958510320811,
+    "anchor_boxes": 17,
+    "repeat_pairs": 13,
+    "optimizer_steps": 0,
+    "scope": "V6 loss prototype only; no trained generator or semantic claim"
+  },
+  "visual_review": "Connected components fragment objects; repeat patches often locate genuine local repeats but include borders/fragments and do not identify whole motifs. Visual-draft bounding boxes inspected on 12 train images, approximate only.",
+  "limitations": [
+    "119 sources have strict repeat pairs, only 8 fauna; no global layout labels from local displacement",
+    "12 AI-reviewed sources insufficient to validate semantic supervision; two bird examples appear visually near-duplicate, independence unverified",
+    "No training, no held-out images, no cultural expert assessment",
+    "Source images, annotated source overlays, box coordinates and pair manifests kept private"
+  ],
+  "next": "Expand appearance-level motif boxes and spatial pairs across distinct train sources, audit exact motif vocabulary and localize repeated elements; only then integrate the candidate loss in a controlled GPU pilot."
+}

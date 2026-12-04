@@ -1,6 +1,6 @@
 {
   ".gitignore": "0de46788bee6bbe92bddeeac7c1e6995c56b8b653da8d5e7d6e2a3e5767623f9",
-  "README.md": "799808e6f774405a78f5d6e0937745fc6f24b99458528f9493d51ed3cddb4820",
+  "README.md": "883962e98d98f553e89f3af9cacb518c773cdec0455155cf9be57842d9019cc9",
   "results/CROSS_SPLIT_TRANSFORM_SUMMARY.json": "7e7ce2ce3cae7754981fdb4d6e0a457c29f0e3f83e6f4755bdb210110b0c2374",
   "results/DATA_INTEGRITY_AUDIT.json": "5ce497566f735edc118e7f5d9bf5b6ab368ab04e8a91da9be6c2649b8e83bce1",
   "results/DUAL_PATH_SMOKE.json": "4c82e0324cf7fcc0d369cf29777c5ea6ecacfec8c1cd8e4c9884828a5486cbd0",
@@ -401,6 +401,9 @@
   "results/TECHNICAL_PILOT_V3/probe_step500/15_seed42.png": "07740cdaa4f2776dbd29dd891b1f829ebfe6b60e7aa4db38a5d2cc144eee1de2",
   "results/TECHNICAL_PILOT_V3/probe_step500/contact_sheet.png": "b8d94ad0a94f02cf91721927d952d1eac748c9b963ffeaab01882cd91d5e667f",
   "results/TECHNICAL_PILOT_V3/probe_step500/report.json": "84cfce550591d9ecd1e5375acd948d7cd2454d196ad976b8623d6620b6f737c6",
+  "results/V6_GROUNDING_AUDIT/V6_GROUNDING_AUDIT.json": "f4be6e5691ee95dc341ecb6d9079fafdb927abc3d4189dc6b391ee6fb937bcc5",
+  "src/audit_v6_grounding.py": "37fb30b40a855cf93e57a9367a312b6b64feaec647ec407763cad79ca8a7600f",
+  "src/audit_v6_repeat_patches.py": "44988b36e54cfbd51bf892a6d5f6fd384fc7e68476cdb50fd5cb3e1ee990b96b",
   "src/bundle_grounded_v4.py": "75afbca9fc874ee4487c458215c21bb764b8582566ce2e575d1b1aa3957de663",
   "src/bundle_hierarchical_v5.py": "495f1e575c1d8f431d4de773b31ab3f676661e8eb93a473f348a4a6c93576810",
   "src/evaluate_grounded_v4.py": "b9e82e952f5c1acf2a0a2e67900b91edede4bc332d20a7355aa0787a10050375",
@@ -424,5 +427,6 @@
   "src/sf_structured_refiner.py": "aa2f9866df6a217ef3816c3fa141be57a0fbbcd78eb85ceb54567cf993df6301",
   "src/sf_v4_runtime.py": "70a11ed2cfd262e011c91dac2503454cbe0460be1e609b009cba40bd07418432",
   "src/sf_v5_runtime.py": "5e1a940d37c630a23ebb1d302c5b4ea8658f358d85eef9e743f55379b24ad4b0",
+  "src/sf_v6_motif_supervision.py": "8079f1f6844ad0ca154ac7901d087d243cd28f586cc7905688434e4ed4430246",
   "src/verify_v5_checkpoints.py": "e9c51757722a75b4deb256ec9fb32366c5b28b26b443db932302a1dd7e7e044e"
 }
