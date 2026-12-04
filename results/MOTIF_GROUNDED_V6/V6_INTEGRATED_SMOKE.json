@@ -1,0 +1,42 @@
+{
+  "status": "PASS_REAL_DATA_NO_OPTIMIZATION",
+  "metrics": {
+    "d": 6.011980056762695,
+    "g": 9.071755409240723,
+    "adv": -0.046771347522735596,
+    "semantic": 1.9554319381713867,
+    "kd": 1.027519702911377,
+    "multiscale_rec": 1.4574140310287476,
+    "kl": 0.0003419816493988037,
+    "latent_regression": 0.3831826448440552,
+    "coarse_diversity": 0.0031676962971687317,
+    "area": 0.08487184345722198,
+    "sharp": 0.18178114295005798,
+    "grad": 3.9470772743225098,
+    "anchor": 0.1099601611495018,
+    "repeat": 0.2780245840549469,
+    "spatial_relation": 0.16343916952610016,
+    "anchor_boxes": 12,
+    "repeat_pairs": 12,
+    "anchor_relations": 6
+  },
+  "qc": {
+    "layout_counts": {
+      "0": 148,
+      "1": 53,
+      "2": 94
+    },
+    "border_proxy_median": 0.359375,
+    "border_proxy_fraction_ge_0_5": 0.07457627118644068,
+    "palette_roles": "slot0 border-dominant proxy, others by area; not semantic ground truth",
+    "anchor_sources": 60,
+    "anchor_boxes": 163,
+    "repeat_sources": 119,
+    "repeat_pairs": 303,
+    "anchor_relations": 75,
+    "supervision_sha256": "06176de3434e8a6220e8813febe796706b5032c93dced1805988f9f2311096ba"
+  },
+  "params_G": 1644312,
+  "params_D": 1909449,
+  "optimizer_steps": 0
+}

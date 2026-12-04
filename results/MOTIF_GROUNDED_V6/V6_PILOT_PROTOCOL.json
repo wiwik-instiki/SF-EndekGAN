@@ -1,0 +1,24 @@
+{
+  "status": "SUBMITTED_RUNNING",
+  "training_seed": 42,
+  "steps": 500,
+  "batch_size": 4,
+  "train_sources": 295,
+  "latent_seeds": [
+    42,
+    123
+  ],
+  "checkpoints": [
+    100,
+    500
+  ],
+  "loss_weights": {
+    "anchor": 2,
+    "repeat": 2,
+    "spatial_relation": 1
+  },
+  "sampler": "V5 balanced category sampler, fresh initialization",
+  "scope": "Exploratory bundled objective comparison, same parameter count and update budget, not matched FLOPs; private supervision; no verified global layout or object masks.",
+  "gate": "Compare all 384 probe images across V3-V6, visual motif recognizability, local structure, color and diversity; verify supervision exposure and checkpoints. No automatic GO based on pixel sensitivity.",
+  "kernel": "niluhwiwiksrirahayu/sf-endekgan-motif-grounded-v6-seed42"
+}

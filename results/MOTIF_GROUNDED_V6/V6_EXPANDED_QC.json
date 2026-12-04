@@ -1,0 +1,23 @@
+{
+  "sources": 60,
+  "category_sources": {
+    "0": 15,
+    "1": 15,
+    "2": 15,
+    "3": 15
+  },
+  "boxes": 163,
+  "exact_image_hashes": 60,
+  "corrected_sources": 9,
+  "relations": 78,
+  "orientation_counts": {
+    "vertical": 6,
+    "horizontal": 51,
+    "diagonal": 18,
+    "ambiguous": 3
+  },
+  "retained_anchor_relations": 75,
+  "strict_repeat_sources": 119,
+  "capped_repeat_pairs": 303,
+  "scope": "Approximate AI visual draft. Exact image uniqueness only, not independently verified source independence. Local displacement is not global layout ground truth. Repeat patches can include partial motifs."
+}
