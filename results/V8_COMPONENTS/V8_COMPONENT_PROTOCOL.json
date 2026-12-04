@@ -1,0 +1,48 @@
+{
+  "status": "SUBMITTED",
+  "kernel": "niluhwiwiksrirahayu/sf-endekgan-v8-components-seed42",
+  "version": 1,
+  "seed": 42,
+  "configs": {
+    "matched": {
+      "fit_sources": 9,
+      "fit_targets": 35,
+      "fit_pairs": 41
+    },
+    "expanded": {
+      "fit_sources": 14,
+      "fit_targets": 45,
+      "fit_pairs": 46
+    }
+  },
+  "audit_sources": 4,
+  "audit_targets": 16,
+  "audit_pairs": 18,
+  "steps_per_branch": 200,
+  "total_optimizer_steps": 1200,
+  "optimizer": "AdamW",
+  "learning_rate": 0.0003,
+  "shape_loss_weights": {
+    "reconstruction": 1,
+    "conditional_kl": 0.1,
+    "prototype_contrast": 0.5,
+    "latent_recovery": 1,
+    "coarse_diversity": 4,
+    "area": 1,
+    "sharpness": 0.1
+  },
+  "shape_diversity_margin": 0.06,
+  "prior_temperature": 0.1,
+  "relative_layout_loss": "position smooth L1 + displacement smooth L1 + .2 orientation penalty",
+  "texture_loss": "masked MAE + .25 each pooled scales 2/4/8 + .25 masked gradient loss",
+  "gate": "Compare V8 matched against V7 same data, V8 expanded against matched. Evaluate posterior reconstruction and separate prior-only samples, within-class and cross-class IoU, nearest fit IoU, inspect actual masks. Layout RMSE and orientation must improve over baseline; texture MAE must improve over constant palette. Full GAN requires adequate evidence, not automatic extension.",
+  "limitations": [
+    "One seed, fixed internal audit from original train data and weak masks",
+    "Five new source images do not prove independent designs; no dHash alerts against audit at threshold 8",
+    "V8 objective changes bundled, not causal ablation",
+    "Prototype contrast uses fit-only pooled masks, not independent semantic scoring",
+    "Texture reconstruction uses real audit inputs, no texture prior",
+    "Bird diagonal audit absent",
+    "Private source images, coordinates, masks, crops and weights excluded"
+  ]
+}

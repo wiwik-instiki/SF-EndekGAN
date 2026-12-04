@@ -1,0 +1,19 @@
+{
+  "status": "EXPLORATORY_FROZEN_AUDIT",
+  "new_targets": 10,
+  "new_sources": 5,
+  "fit_targets": 45,
+  "fit_sources": 14,
+  "audit_targets": 16,
+  "audit_sources": 4,
+  "new_pairs": 5,
+  "fit_pairs": 46,
+  "audit_pairs": 18,
+  "fit_class_sources": {
+    "0": 3,
+    "1": 3,
+    "2": 5,
+    "3": 3
+  },
+  "scope": "New weak masks reviewed, original V7 audit fixed, no cross-fold dHash alerts <=8 for added sources; near-duplicate independence unproven. No expert labels."
+}

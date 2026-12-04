@@ -1,6 +1,6 @@
 {
   ".gitignore": "0de46788bee6bbe92bddeeac7c1e6995c56b8b653da8d5e7d6e2a3e5767623f9",
-  "README.md": "1e92cd8494d46fade4215d35e00596f0b87357f28f36f267689d84c744bbdf63",
+  "README.md": "82dd6586dda128e1fb019802454b0faf4175bb2cf1b73a91b6721f30ee2fc689",
   "results/CROSS_SPLIT_TRANSFORM_SUMMARY.json": "7e7ce2ce3cae7754981fdb4d6e0a457c29f0e3f83e6f4755bdb210110b0c2374",
   "results/DATA_INTEGRITY_AUDIT.json": "5ce497566f735edc118e7f5d9bf5b6ab368ab04e8a91da9be6c2649b8e83bce1",
   "results/DUAL_PATH_SMOKE.json": "4c82e0324cf7fcc0d369cf29777c5ea6ecacfec8c1cd8e4c9884828a5486cbd0",
@@ -532,6 +532,10 @@
   "results/V7_SHAPE_FIRST/V7_COMPONENT_SMOKE.json": "bffa9f044e7dace59456b3f5bc3978246752126b28148c0a1c3635d826bae004",
   "results/V7_SHAPE_FIRST/V7_DECISION.json": "302e9ac103fe113bc8f035db1658fd4653f567563f2ebdbe1141b392b260df8a",
   "results/V7_SHAPE_FIRST/V7_SHAPE_QC.json": "95872953cf72a67fdb1957f508d7da7ca6d8da0d05dcecacb96dad07633ae407",
+  "results/V8_COMPONENTS/V8_COMPONENT_PROTOCOL.json": "026784c4df5e83d8a4b49fe4dec9d5969ffd3d732fa9c4f1428ec18d432eddf3",
+  "results/V8_COMPONENTS/V8_DATA_QC.json": "2d68b49972de7235dab7bcb5ee790fdbd4e5dcf36fb36bbc9c1c4b67f5182331",
+  "results/V8_COMPONENTS/V8_expanded_SMOKE.json": "45464094720a040dbd8573050bfc1664a2a8a4df56988bb7bc723bd176d2613c",
+  "results/V8_COMPONENTS/V8_matched_SMOKE.json": "4fd34f11f5d4b457684a038b8dec6ed8f4eade7ceae32e20ac7e5bf064d20b49",
   "src/audit_v6_grounding.py": "37fb30b40a855cf93e57a9367a312b6b64feaec647ec407763cad79ca8a7600f",
   "src/audit_v6_repeat_patches.py": "44988b36e54cfbd51bf892a6d5f6fd384fc7e68476cdb50fd5cb3e1ee990b96b",
   "src/audit_v7_hires.py": "88198a242c90f1e7d6fe9d57bc76960fe78062e37389e4bf1c9ec122d75f1e02",
@@ -539,6 +543,7 @@
   "src/bundle_grounded_v4.py": "75afbca9fc874ee4487c458215c21bb764b8582566ce2e575d1b1aa3957de663",
   "src/bundle_hierarchical_v5.py": "495f1e575c1d8f431d4de773b31ab3f676661e8eb93a473f348a4a6c93576810",
   "src/bundle_v7_components.py": "c7d9e9670eb9e793ee06fe6bf5ffddc96e17cf967dec3f2e45829f334b5385f9",
+  "src/bundle_v8_components.py": "3138aa1396461da86c535d2a74190e31b1629c12485dcd7db681fcd6f6e642cc",
   "src/evaluate_grounded_v4.py": "b9e82e952f5c1acf2a0a2e67900b91edede4bc332d20a7355aa0787a10050375",
   "src/evaluate_hierarchical_v5.py": "daf34b8ebc3596b4240a850d2d1415241cbe8cfeeca9d76c42d89138fdaff8fc",
   "src/evaluate_motif_grounded_v6.py": "2d77f9fbfde30839216b3ddc640842bfa23ce9570a1dc357f15c8fc67f6e5cde",
@@ -567,6 +572,8 @@
   "src/sf_v5_runtime.py": "5e1a940d37c630a23ebb1d302c5b4ea8658f358d85eef9e743f55379b24ad4b0",
   "src/sf_v6_motif_supervision.py": "8079f1f6844ad0ca154ac7901d087d243cd28f586cc7905688434e4ed4430246",
   "src/sf_v6_runtime.py": "6844f9541e416c3580bfdb6385c5ea1cbb83a69d5b613437870e133b259effe2",
+  "src/sf_v8_components.py": "9c038ec495e445fdf0be24ffc3412ffe0a0883e019a46b4ee2879fa2930c88de",
+  "src/v8_components_bundle.py": "2adf6bd39361c6c72caa6a1688e6ab2d918494dda26594ce87f66a5a9a10d82b",
   "src/verify_v5_checkpoints.py": "e9c51757722a75b4deb256ec9fb32366c5b28b26b443db932302a1dd7e7e044e",
   "src/verify_v6_checkpoints.py": "2c87c13df624d84c1c12fb2df6fb43a5d566cdd6ac9c6795d8b9b6838c074bbc"
 }
