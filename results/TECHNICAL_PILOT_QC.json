@@ -1,0 +1,20 @@
+{
+  "status": "TECHNICAL_QC_PASS",
+  "eligible_training_sources": 295,
+  "quarantined": 1,
+  "failures": 0,
+  "identical_resized_images": 0,
+  "route_candidates": {
+    "128": 293,
+    "64": 2
+  },
+  "repeat_mae_threshold": 0.035,
+  "validation_sources": 37,
+  "heldout_training_entries": 0,
+  "expert_required_before_training": false,
+  "expert_evaluation_final": true,
+  "caption_status": "AI-assisted; not expert certified",
+  "weak_targets": "automatic color regions",
+  "route_status": "heuristic suitability only",
+  "limitations": "Square repeat candidates use arbitrary MAE threshold; no semantic role or phase labels. Pilot requires data provenance, fixed validation prompts, executable runner and private Kaggle staging."
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "motif": "bunga",
+    "color": "merah",
+    "layout": "baris horizontal",
+    "structure_prompt": "motif: bunga; layout: baris horizontal",
+    "palette_prompt": "warna: merah; latar: hitam"
+  },
+  {
+    "motif": "bunga",
+    "color": "merah",
+    "layout": "kisi diagonal",
+    "structure_prompt": "motif: bunga; layout: kisi diagonal",
+    "palette_prompt": "warna: merah; latar: hitam"
+  },
+  {
+    "motif": "bunga",
+    "color": "biru",
+    "layout": "baris horizontal",
+    "structure_prompt": "motif: bunga; layout: baris horizontal",
+    "palette_prompt": "warna: biru; latar: hitam"
+  },
+  {
+    "motif": "bunga",
+    "color": "biru",
+    "layout": "kisi diagonal",
+    "structure_prompt": "motif: bunga; layout: kisi diagonal",
+    "palette_prompt": "warna: biru; latar: hitam"
+  },
+  {
+    "motif": "burung",
+    "color": "merah",
+    "layout": "baris horizontal",
+    "structure_prompt": "motif: burung; layout: baris horizontal",
+    "palette_prompt": "warna: merah; latar: hitam"
+  },
+  {
+    "motif": "burung",
+    "color": "merah",
+    "layout": "kisi diagonal",
+    "structure_prompt": "motif: burung; layout: kisi diagonal",
+    "palette_prompt": "warna: merah; latar: hitam"
+  },
+  {
+    "motif": "burung",
+    "color": "biru",
+    "layout": "baris horizontal",
+    "structure_prompt": "motif: burung; layout: baris horizontal",
+    "palette_prompt": "warna: biru; latar: hitam"
+  },
+  {
+    "motif": "burung",
+    "color": "biru",
+    "layout": "kisi diagonal",
+    "structure_prompt": "motif: burung; layout: kisi diagonal",
+    "palette_prompt": "warna: biru; latar: hitam"
+  },
+  {
+    "motif": "belah ketupat",
+    "color": "merah",
+    "layout": "baris horizontal",
+    "structure_prompt": "motif: belah ketupat; layout: baris horizontal",
+    "palette_prompt": "warna: merah; latar: hitam"
+  },
+  {
+    "motif": "belah ketupat",
+    "color": "merah",
+    "layout": "kisi diagonal",
+    "structure_prompt": "motif: belah ketupat; layout: kisi diagonal",
+    "palette_prompt": "warna: merah; latar: hitam"
+  },
+  {
+    "motif": "belah ketupat",
+    "color": "biru",
+    "layout": "baris horizontal",
+    "structure_prompt": "motif: belah ketupat; layout: baris horizontal",
+    "palette_prompt": "warna: biru; latar: hitam"
+  },
+  {
+    "motif": "belah ketupat",
+    "color": "biru",
+    "layout": "kisi diagonal",
+    "structure_prompt": "motif: belah ketupat; layout: kisi diagonal",
+    "palette_prompt": "warna: biru; latar: hitam"
+  },
+  {
+    "motif": "roset",
+    "color": "merah",
+    "layout": "baris horizontal",
+    "structure_prompt": "motif: roset; layout: baris horizontal",
+    "palette_prompt": "warna: merah; latar: hitam"
+  },
+  {
+    "motif": "roset",
+    "color": "merah",
+    "layout": "kisi diagonal",
+    "structure_prompt": "motif: roset; layout: kisi diagonal",
+    "palette_prompt": "warna: merah; latar: hitam"
+  },
+  {
+    "motif": "roset",
+    "color": "biru",
+    "layout": "baris horizontal",
+    "structure_prompt": "motif: roset; layout: baris horizontal",
+    "palette_prompt": "warna: biru; latar: hitam"
+  },
+  {
+    "motif": "roset",
+    "color": "biru",
+    "layout": "kisi diagonal",
+    "structure_prompt": "motif: roset; layout: kisi diagonal",
+    "palette_prompt": "warna: biru; latar: hitam"
+  }
+]

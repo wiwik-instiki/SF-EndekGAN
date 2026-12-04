@@ -1,0 +1,42 @@
+{
+  "status": "PASS_SYNTHETIC_ONLY",
+  "routes": [
+    128,
+    16,
+    32,
+    64
+  ],
+  "output_shape": [
+    2,
+    3,
+    128,
+    128
+  ],
+  "gradient_l1": {
+    "router": 61.18685293197632,
+    "full_refiner": 0.6609855334972963,
+    "periodic_refiner": 0.6980553595349193,
+    "palette": 26.089548856019974,
+    "encoder": 1188.9933472323464
+  },
+  "losses": {
+    "adv": 0.06549014151096344,
+    "structure": 1.4113167524337769,
+    "palette": 0.24866583943367004,
+    "kd": 1.9792665243148804,
+    "diversity": 0.005982530768960714,
+    "reconstruction": 0.2507232129573822,
+    "routing": 1.558502435684204,
+    "cf_target": 0.32730138301849365,
+    "cf_preserve": 0.01244736835360527
+  },
+  "d_loss": 2.034029960632324,
+  "g_loss": 4.287708759307861,
+  "periodic_repeat_exact": true,
+  "full_image_not_forced_periodic": true,
+  "palette_edit_geometry_preserved": true,
+  "low_confidence_fallback": true,
+  "optimizer_steps": 0,
+  "trained": false,
+  "limitations": "Discrete square periods only; no verified labels or trained routing; synthetic inputs and teacher vectors. Repeated tile does not establish seam quality."
+}

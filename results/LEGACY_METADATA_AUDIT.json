@@ -1,0 +1,14 @@
+{
+  "identity_matches": {
+    "matched_train": 296,
+    "md5_match": 370,
+    "prompt_match": 370,
+    "resolved_by_md5": 1,
+    "matched_validation": 37,
+    "matched_test": 37
+  },
+  "legacy_rows": 370,
+  "training_comparison_rows": 296,
+  "legacy_file_sha256": "2f8c5002e8d81f8a0be2e2ccdd582b4703cc1ab48a61a691f6f5c3270ef314f4",
+  "recommendation": "Use legacy metadata as domain vocabulary/context, AI visual captions as image-specific conditioning. Do not automatically merge cultural, technique or weavability claims into training labels. Expert evaluation on generated outputs."
+}
