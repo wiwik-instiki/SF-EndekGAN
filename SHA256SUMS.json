@@ -1,6 +1,6 @@
 {
   ".gitignore": "0de46788bee6bbe92bddeeac7c1e6995c56b8b653da8d5e7d6e2a3e5767623f9",
-  "README.md": "f8a0b3ff921dd8c7a25e8e213af66ab02b9baf7f581d1f0a39b1bfd20e7a6105",
+  "README.md": "e591de9380bf805f6180454f63de3503c0caca33b05320b18442ceb6cf49d4b0",
   "results/CROSS_SPLIT_TRANSFORM_SUMMARY.json": "7e7ce2ce3cae7754981fdb4d6e0a457c29f0e3f83e6f4755bdb210110b0c2374",
   "results/DATA_INTEGRITY_AUDIT.json": "5ce497566f735edc118e7f5d9bf5b6ab368ab04e8a91da9be6c2649b8e83bce1",
   "results/DUAL_PATH_SMOKE.json": "4c82e0324cf7fcc0d369cf29777c5ea6ecacfec8c1cd8e4c9884828a5486cbd0",
@@ -64,7 +64,7 @@
   "results/inference/TEXT_ONLY_V2/report.json": "85193dc6efa637ba202445ec5fb4177fce586d5ab858a1b5d7c21a14c9c00437",
   "src/evaluate_technical_probes.py": "bc32eda98e6c2393ef205c7b3b8d4b2bd863978927eb09226477f798a484f77e",
   "src/kaggle_pilot.py": "48b58d83164ae299e9c8ab2bb38daaa8cf5043113445c1e6db410eba90b6884d",
-  "src/kaggle_technical_v3.py": "03a19af5158dda81fbdf305af578f76caf27696f9bf952088757a01e6d0208f6",
+  "src/kaggle_technical_v3.py": "75bde055f893640243d26a137be93058d69dad2cda22779dbbced9190edca058",
   "src/prompt_parser.py": "128f5f6c1530779eab041dd08c0601e2eed8cfe9ad5029e9670c3abff44b2306",
   "src/sf_dual_path.py": "935e85753b1cecc686487b8d51dfc09586942c17a2edec62ce474a0210498a76",
   "src/sf_endekgan_candidate.py": "7dba530b9bd4e93b1fd1a7c1c661dfc8dc4220a1be948c7f99d2357559655ec4",

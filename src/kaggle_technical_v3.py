@@ -108,8 +108,8 @@ def main(root,dry=False):
     (out/'provenance.json').write_text(json.dumps(prov,indent=2))
     (out/'vocab.json').write_text(json.dumps(v,ensure_ascii=False))
     (out/'probes.json').write_text(json.dumps(probes,ensure_ascii=False))
-    og=torch.optim.Adam([x for x in G.parameters() if x.requires_grad],lr=1e-4,betas=(0,.99))
-    od=torch.optim.Adam(D.parameters(),lr=2e-4,betas=(0,.99))
+    og=torch.optim.Adam([x for x in G.parameters() if x.requires_grad],lr=1e-4,betas=(0.0,0.99))
+    od=torch.optim.Adam(D.parameters(),lr=2e-4,betas=(0.0,0.99))
     start=time.monotonic();snapshots(G,d,probes,out,0,dev)
     for step in range(1,501):
         idx=[rng.choice(g) for g in groups]

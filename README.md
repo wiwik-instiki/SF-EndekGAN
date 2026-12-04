@@ -26,3 +26,6 @@ This supersedes the earlier expert-approval pretraining gate. Expert evaluation 
 - src/kaggle_technical_v3.py is the exploratory runner; older runners are archived candidates. src/evaluate_technical_probes.py is a diagnostic only, not a held-out or expert score.
 - src/sf_pilot_runtime.py rejects missing checkpoints; it is a local adapter template, not a standalone public application. Raw arrays, photos, credentials and private source metadata excluded.
 - Pilot: https://www.kaggle.com/code/niluhwiwiksrirahayu/sf-endekgan-technical-pilot-v3-seed42 (private).
+
+### Kernel retry (2026-12-04)
+Version 1 exited before optimizer initialization because the Kaggle PyTorch version requires both Adam beta values to be floats. Changed (0,.99) to (0.0,0.99) only. Version 2 submitted; no completed training result yet.
