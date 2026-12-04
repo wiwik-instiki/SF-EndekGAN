@@ -29,3 +29,9 @@ This supersedes the earlier expert-approval pretraining gate. Expert evaluation 
 
 ### Kernel retry (2026-12-04)
 Version 1 exited before optimizer initialization because the Kaggle PyTorch version requires both Adam beta values to be floats. Changed (0,.99) to (0.0,0.99) only. Version 2 submitted; no completed training result yet.
+
+### Completed exploratory pilot V3 (2026-12-04)
+Kaggle kernel version 2 completed on Tesla T4: 500 G and 500 D updates, 53.25 s recorded loop time. Both checkpoints (steps 100 and 500) strictly reloaded. All 96 generated probes, 3 contact sheets, training log (20 entries), diagnostic evaluation and checkpoint hashes archived in results/TECHNICAL_PILOT_V3. Checkpoint weights and source data remain private.
+The 500-step pilot shows stronger pixel sensitivity to color (RMSE 0.06249) but weak motif (0.00450) and layout (0.01262) sensitivity, with near-collapse across prompts. Red-dominant output persists even for blue prompts (blue fraction 0.96%). Latent MAE 0.02410. These are exploratory technical diagnostics, not semantic accuracy or independent test scores.
+Decision: NO-GO for unchanged extension to 2,000 steps. No validated best checkpoint. Step500 exposed in local Studio V0.6 as diagnostic only; actual HTTP POST 200 with strict checkpoint load. Expert review reserved for final generated designs. Proposed next revision: reduce reconstruction-driven collapse, stronger grounded conditional matching, explicit attribute targets, and a matched reconstruction/conditioning pilot. No routing, periodicity, authenticity or novelty superiority claim.
+Run python src/evaluate_pilot_v3.py results/TECHNICAL_PILOT_V3 to reproduce probe diagnostics. The pilot runner requires the private training package.

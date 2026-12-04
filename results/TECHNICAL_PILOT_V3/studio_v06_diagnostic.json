@@ -1,0 +1,22 @@
+{
+  "architecture": "dual_path_v1_full_only",
+  "checkpoint_step": 500,
+  "checkpoint_sha256": "c9e06707300c8a1507872101bdbe0b0761acca4d84d8a6dada10b754201012e2",
+  "training_seed": 42,
+  "latent_seed": 42,
+  "device": "cpu",
+  "resolution": 128,
+  "conditioning": {
+    "structure_prompt": "motif: bunga; layout: baris horizontal",
+    "palette_prompt": "warna: merah; latar: hitam",
+    "scope": "restricted text parser; not general language understanding"
+  },
+  "inference_seconds": 0.2887883000075817,
+  "semantic_validated": false,
+  "model": "SF-EndekGAN Pilot step500 (text-only, diagnostic)",
+  "prompt": "Motif Endek bunga merah dengan latar hitam, pola baris horizontal.",
+  "image": "studio_v06_diagnostic.png",
+  "sha256": "49bf9f9f4a65959c6acb10d95d5c8426ccfd2adc243fbcd22f5d8d6e128a3bd3",
+  "border_gap": 0.09754902124404907,
+  "pilot_status": "NO_GO_EXTENSION; diagnostic only"
+}

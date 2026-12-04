@@ -1,0 +1,10 @@
+{
+  "status": "COMPLETE",
+  "optimizer_steps_G": 500,
+  "optimizer_steps_D": 500,
+  "elapsed_s": 53.251532021,
+  "gpu": "Tesla T4",
+  "semantic_validated": false,
+  "heldout_evaluation": false,
+  "full_image_only": true
+}

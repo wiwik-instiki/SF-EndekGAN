@@ -1,0 +1,12 @@
+{
+  "checkpoint_step100.pt": {
+    "bytes": 37979673,
+    "sha256": "10e5a21f75f00b1d9c1810173aba5dc3f95af5e102a07b2444f5292c4a47252f",
+    "strict_load_verified": true
+  },
+  "checkpoint_step500.pt": {
+    "bytes": 37979737,
+    "sha256": "c9e06707300c8a1507872101bdbe0b0761acca4d84d8a6dada10b754201012e2",
+    "strict_load_verified": true
+  }
+}

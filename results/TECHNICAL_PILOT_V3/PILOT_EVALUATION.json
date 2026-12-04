@@ -1,0 +1,94 @@
+{
+  "status": "NO_GO_EXTENSION",
+  "steps": [
+    0,
+    100,
+    500
+  ],
+  "training_seed": 42,
+  "latent_seeds": [
+    42,
+    123
+  ],
+  "total_generated_images": 96,
+  "training_log_rows": 20,
+  "diagnostics": [
+    {
+      "step": 0,
+      "images": 32,
+      "unique_sha256": 32,
+      "pair_counts": {
+        "motif": 48,
+        "color": 16,
+        "layout": 16
+      },
+      "mean_rmse": {
+        "motif": 0.004969571299928551,
+        "color": 0.010223021497949958,
+        "layout": 0.004972365568391979
+      },
+      "mean_latent_mae": 0.00906956905964762,
+      "red_blue_direction_correct": 16,
+      "color_pairs": 16,
+      "mean_red_blue_index_delta": 0.012722593965008855,
+      "mean_dark_fraction": 0.0,
+      "red_prompt_red_fraction": 0.0,
+      "blue_prompt_blue_fraction": 0.0
+    },
+    {
+      "step": 100,
+      "images": 32,
+      "unique_sha256": 32,
+      "pair_counts": {
+        "motif": 48,
+        "color": 16,
+        "layout": 16
+      },
+      "mean_rmse": {
+        "motif": 0.007898044675433388,
+        "color": 0.007480800006305799,
+        "layout": 0.010250552091747522
+      },
+      "mean_latent_mae": 0.033746627159416676,
+      "red_blue_direction_correct": 16,
+      "color_pairs": 16,
+      "mean_red_blue_index_delta": 0.012730331160128117,
+      "mean_dark_fraction": 0.0038928985595703125,
+      "red_prompt_red_fraction": 0.4501152038574219,
+      "blue_prompt_blue_fraction": 0.003631591796875
+    },
+    {
+      "step": 500,
+      "images": 32,
+      "unique_sha256": 32,
+      "pair_counts": {
+        "motif": 48,
+        "color": 16,
+        "layout": 16
+      },
+      "mean_rmse": {
+        "motif": 0.00450390416275089,
+        "color": 0.062485747039318085,
+        "layout": 0.012618550739716738
+      },
+      "mean_latent_mae": 0.02410084311850369,
+      "red_blue_direction_correct": 16,
+      "color_pairs": 16,
+      "mean_red_blue_index_delta": 0.13959825225174427,
+      "mean_dark_fraction": 0.0,
+      "red_prompt_red_fraction": 0.9310569763183594,
+      "blue_prompt_blue_fraction": 0.00959014892578125
+    }
+  ],
+  "visual_review": {
+    "0": "near uniform gray random initialization",
+    "100": "similar purple/mustard abstract shape across prompts and latent seeds",
+    "500": "similar reddish abstract textile-like texture; weak color shift, no recognizable requested motifs or layouts"
+  },
+  "decision": "Do not extend unchanged training to 2000 steps; near-collapse of motif/layout and latent response. Step500 retained for diagnostic inference only; not validated best model.",
+  "limitations": [
+    "RGB RMSE and latent MAE measure sensitivity, not semantic accuracy",
+    "single training seed, fixed technical probes, no validation or test data",
+    "expert evaluation reserved for final generated outputs"
+  ]
+}
