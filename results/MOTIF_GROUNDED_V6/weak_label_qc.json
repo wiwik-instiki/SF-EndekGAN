@@ -1,0 +1,16 @@
+{
+  "layout_counts": {
+    "0": 148,
+    "1": 53,
+    "2": 94
+  },
+  "border_proxy_median": 0.359375,
+  "border_proxy_fraction_ge_0_5": 0.07457627118644068,
+  "palette_roles": "slot0 border-dominant proxy, others by area; not semantic ground truth",
+  "anchor_sources": 60,
+  "anchor_boxes": 163,
+  "repeat_sources": 119,
+  "repeat_pairs": 303,
+  "anchor_relations": 75,
+  "supervision_sha256": "06176de3434e8a6220e8813febe796706b5032c93dced1805988f9f2311096ba"
+}

@@ -1,0 +1,46 @@
+{
+  "status": "NO_GO_UNCHANGED_EXTENSION",
+  "visual_review": {
+    "step0": "random coarse regions; explicit palette",
+    "step100": "abstract woven texture",
+    "step500": "category-associated textures and seed variation but no reliably recognizable requested flower, bird, diamond or rosette; horizontal versus diagonal not clearly distinguishable"
+  },
+  "metrics_step500": {
+    "step": 500,
+    "images": 32,
+    "pair_counts": {
+      "motif": 48,
+      "color": 16,
+      "layout": 16
+    },
+    "pixel_rmse": {
+      "motif": 0.25698050763458014,
+      "color": 0.43129223957657814,
+      "layout": 0.10475181881338358
+    },
+    "coarse_rgb_rmse": {
+      "motif": 0.12323862034827471,
+      "color": 0.38236340694129467,
+      "layout": 0.02058640867471695
+    },
+    "latent_mae": 0.12731392681598663,
+    "coarse_latent_mae": 0.06475470960140228,
+    "red_fraction": 0.7358474731445312,
+    "blue_fraction": 0.7358474731445312,
+    "dark_fraction": 0.26415252685546875
+  },
+  "relative_to_v5": {
+    "coarse_motif_rmse": -0.020906895042564155,
+    "coarse_layout_rmse": -0.19167223566688174,
+    "coarse_latent_mae": -0.11559744233193614
+  },
+  "limitations": [
+    "one training seed and fixed probes",
+    "AI approximate boxes, local correspondence not global layout truth",
+    "loss exposure does not prove causal improvement",
+    "no held-out or expert evaluation",
+    "no matched FLOPs; bundled objective changes",
+    "palette control deterministic"
+  ],
+  "recommendation": "Do not extend unchanged V6. Audit conditioning and use stronger shape-level representation/verified object-level supervision with a controlled diagnostic before another GAN iteration."
+}

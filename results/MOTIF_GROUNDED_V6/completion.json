@@ -1,0 +1,19 @@
+{
+  "status": "COMPLETE",
+  "optimizer_steps_G": 500,
+  "optimizer_steps_joint_D": 500,
+  "elapsed_s": 76.41073812100001,
+  "gpu": "Tesla T4",
+  "semantic_validated": false,
+  "heldout_evaluation": false,
+  "explicit_palette": true,
+  "full_image_only": true,
+  "exposure": {
+    "anchor_boxes": 1365,
+    "repeat_pairs": 2364,
+    "anchor_relations": 647,
+    "anchor_steps": 344,
+    "repeat_steps": 467
+  },
+  "supervision": "AI visual drafts and local repeat correspondence"
+}

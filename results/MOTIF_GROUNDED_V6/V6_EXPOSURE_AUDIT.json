@@ -1,0 +1,49 @@
+{
+  "exposure": {
+    "anchor_boxes": 1365,
+    "repeat_pairs": 2364,
+    "anchor_relations": 647,
+    "anchor_steps": 344,
+    "repeat_steps": 467
+  },
+  "logged_batches": 20,
+  "loss_diagnostics": {
+    "anchor": {
+      "active_logged_batches": 13,
+      "mean_active_loss": 0.06061291150175608,
+      "first_active": [
+        50,
+        0.07895953953266144
+      ],
+      "last_active": [
+        475,
+        0.04660753160715103
+      ]
+    },
+    "repeat": {
+      "active_logged_batches": 20,
+      "mean_active_loss": 0.17945258244872092,
+      "first_active": [
+        25,
+        0.22028088569641113
+      ],
+      "last_active": [
+        500,
+        0.1781742125749588
+      ]
+    },
+    "spatial_relation": {
+      "active_logged_batches": 10,
+      "mean_active_loss": 0.10571059137582779,
+      "first_active": [
+        50,
+        0.1555773913860321
+      ],
+      "last_active": [
+        475,
+        0.08253513276576996
+      ]
+    }
+  },
+  "scope": "Exposure totals count training uses, not unique objects. Loss statistics are sparse 25-step logged batches, not epoch averages or causal evidence."
+}

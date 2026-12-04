@@ -1,0 +1,18 @@
+{
+  "training_count": 295,
+  "source_counts": {
+    "flora": 118,
+    "fauna": 42,
+    "dekoratif": 90,
+    "geometris": 45
+  },
+  "caption": "AI visual draft; not expert validated",
+  "target": "four area-ranked weak color regions",
+  "synthetic_cf": "explicit slot recoloring; no semantic role labels",
+  "teacher": "archived Endek V2 frozen multilingual MiniLM 384D; precomputed CPU inference",
+  "test_count": 0,
+  "validation_count": 0,
+  "probe_count": 16,
+  "route": "full image only; 2 strict periodic candidates insufficient",
+  "manifest_sha256": "8514a3e3befd9cfae2a0c9bc75bed10bc774b82e7c1337324fa8d1054dbbc15e"
+}
