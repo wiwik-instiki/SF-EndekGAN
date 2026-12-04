@@ -1,0 +1,238 @@
+{
+  "status": "TECHNICAL_DIAGNOSTICS_VISUAL_REVIEW_REQUIRED",
+  "images": 288,
+  "training_seed": 42,
+  "latent_seeds": [
+    42,
+    123
+  ],
+  "versions": {
+    "3": [
+      {
+        "step": 0,
+        "images": 32,
+        "pair_counts": {
+          "motif": 48,
+          "color": 16,
+          "layout": 16
+        },
+        "pixel_rmse": {
+          "motif": 0.004969571299928551,
+          "color": 0.010223021497949958,
+          "layout": 0.004972365568391979
+        },
+        "coarse_rgb_rmse": {
+          "motif": 0.0023634525714442134,
+          "color": 0.010040857596322894,
+          "layout": 0.0023469402294722386
+        },
+        "latent_mae": 0.009069569408893585,
+        "coarse_latent_mae": 0.005949070677161217,
+        "red_fraction": 0.0,
+        "blue_fraction": 0.0,
+        "dark_fraction": 0.0
+      },
+      {
+        "step": 100,
+        "images": 32,
+        "pair_counts": {
+          "motif": 48,
+          "color": 16,
+          "layout": 16
+        },
+        "pixel_rmse": {
+          "motif": 0.007898044675433388,
+          "color": 0.007480800006305799,
+          "layout": 0.010250552091747522
+        },
+        "coarse_rgb_rmse": {
+          "motif": 0.005972493876470253,
+          "color": 0.007078221096890047,
+          "layout": 0.007925140060251579
+        },
+        "latent_mae": 0.0337466299533844,
+        "coarse_latent_mae": 0.028856003656983376,
+        "red_fraction": 0.4501152038574219,
+        "blue_fraction": 0.003631591796875,
+        "dark_fraction": 0.0038928985595703125
+      },
+      {
+        "step": 500,
+        "images": 32,
+        "pair_counts": {
+          "motif": 48,
+          "color": 16,
+          "layout": 16
+        },
+        "pixel_rmse": {
+          "motif": 0.00450390416275089,
+          "color": 0.062485747039318085,
+          "layout": 0.012618550739716738
+        },
+        "coarse_rgb_rmse": {
+          "motif": 0.0024528316619883603,
+          "color": 0.06218537292443216,
+          "layout": 0.008376423182198778
+        },
+        "latent_mae": 0.02410084381699562,
+        "coarse_latent_mae": 0.01632152497768402,
+        "red_fraction": 0.9310569763183594,
+        "blue_fraction": 0.00959014892578125,
+        "dark_fraction": 0.0
+      }
+    ],
+    "4": [
+      {
+        "step": 0,
+        "images": 32,
+        "pair_counts": {
+          "motif": 48,
+          "color": 16,
+          "layout": 16
+        },
+        "pixel_rmse": {
+          "motif": 0.15788597520440817,
+          "color": 0.38245916925370693,
+          "layout": 0.1445371899753809
+        },
+        "coarse_rgb_rmse": {
+          "motif": 0.04803460510447621,
+          "color": 0.3470701165497303,
+          "layout": 0.04273301572538912
+        },
+        "latent_mae": 0.12433917820453644,
+        "coarse_latent_mae": 0.06894585490226746,
+        "red_fraction": 0.8167457580566406,
+        "blue_fraction": 0.8167457580566406,
+        "dark_fraction": 0.18325424194335938
+      },
+      {
+        "step": 100,
+        "images": 32,
+        "pair_counts": {
+          "motif": 48,
+          "color": 16,
+          "layout": 16
+        },
+        "pixel_rmse": {
+          "motif": 0.20846796656648317,
+          "color": 0.4030834287405014,
+          "layout": 0.15353383868932724
+        },
+        "coarse_rgb_rmse": {
+          "motif": 0.07224009465426207,
+          "color": 0.34306659176945686,
+          "layout": 0.03772852895781398
+        },
+        "latent_mae": 0.15894050896167755,
+        "coarse_latent_mae": 0.0728830099105835,
+        "red_fraction": 0.6697463989257812,
+        "blue_fraction": 0.6697463989257812,
+        "dark_fraction": 0.33025360107421875
+      },
+      {
+        "step": 500,
+        "images": 32,
+        "pair_counts": {
+          "motif": 48,
+          "color": 16,
+          "layout": 16
+        },
+        "pixel_rmse": {
+          "motif": 0.242975325944523,
+          "color": 0.4318945109844208,
+          "layout": 0.14039731118828058
+        },
+        "coarse_rgb_rmse": {
+          "motif": 0.10637393997361262,
+          "color": 0.3794843666255474,
+          "layout": 0.03973048483021557
+        },
+        "latent_mae": 0.0350508838891983,
+        "coarse_latent_mae": 0.015001023188233376,
+        "red_fraction": 0.7558364868164062,
+        "blue_fraction": 0.7558364868164062,
+        "dark_fraction": 0.24416351318359375
+      }
+    ],
+    "5": [
+      {
+        "step": 0,
+        "images": 32,
+        "pair_counts": {
+          "motif": 48,
+          "color": 16,
+          "layout": 16
+        },
+        "pixel_rmse": {
+          "motif": 0.1873192780961593,
+          "color": 0.4350908547639847,
+          "layout": 0.13586392253637314
+        },
+        "coarse_rgb_rmse": {
+          "motif": 0.10112194158136845,
+          "color": 0.4148452766239643,
+          "layout": 0.05368248326703906
+        },
+        "latent_mae": 0.16532248258590698,
+        "coarse_latent_mae": 0.13878580927848816,
+        "red_fraction": 0.8090476989746094,
+        "blue_fraction": 0.8090476989746094,
+        "dark_fraction": 0.19095230102539062
+      },
+      {
+        "step": 100,
+        "images": 32,
+        "pair_counts": {
+          "motif": 48,
+          "color": 16,
+          "layout": 16
+        },
+        "pixel_rmse": {
+          "motif": 0.2032283420364062,
+          "color": 0.40335429832339287,
+          "layout": 0.1419764654710889
+        },
+        "coarse_rgb_rmse": {
+          "motif": 0.07845633725325267,
+          "color": 0.35107644461095333,
+          "layout": 0.032736452762037516
+        },
+        "latent_mae": 0.16165541112422943,
+        "coarse_latent_mae": 0.08744765818119049,
+        "red_fraction": 0.7009124755859375,
+        "blue_fraction": 0.7009124755859375,
+        "dark_fraction": 0.2990875244140625
+      },
+      {
+        "step": 500,
+        "images": 32,
+        "pair_counts": {
+          "motif": 48,
+          "color": 16,
+          "layout": 16
+        },
+        "pixel_rmse": {
+          "motif": 0.24803302437067032,
+          "color": 0.4400797616690397,
+          "layout": 0.11328711872920394
+        },
+        "coarse_rgb_rmse": {
+          "motif": 0.12587017488355437,
+          "color": 0.3955397382378578,
+          "layout": 0.025467897532507777
+        },
+        "latent_mae": 0.13066604733467102,
+        "coarse_latent_mae": 0.07321859151124954,
+        "red_fraction": 0.7560806274414062,
+        "blue_fraction": 0.7560806274414062,
+        "dark_fraction": 0.24391937255859375
+      }
+    ]
+  },
+  "limitations": [
+    "Coarse RGB sensitivity is not shape or layout accuracy. Explicit palette differs from V3.",
+    "Fixed probes, no independent training replicates or held-out evaluation.",
+    "Visual review of V5 and semantic decision are separate; no automatic GO."
+  ]
+}

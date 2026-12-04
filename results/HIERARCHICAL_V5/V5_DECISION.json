@@ -1,0 +1,44 @@
+{
+  "status": "NO_GO_UNCHANGED_EXTENSION",
+  "kaggle_version": 1,
+  "retry_version2": "CANCELLED",
+  "visual_review": {
+    "step0": "random coarse patches, explicit palette",
+    "step100": "abstract woven texture without reliable motifs",
+    "step500": "larger seed-dependent variations and category-associated texture; no reliably recognizable flower/bird/diamond/rosette or horizontal/diagonal arrangement"
+  },
+  "metrics_step500": {
+    "step": 500,
+    "images": 32,
+    "pair_counts": {
+      "motif": 48,
+      "color": 16,
+      "layout": 16
+    },
+    "pixel_rmse": {
+      "motif": 0.24803302437067032,
+      "color": 0.4400797616690397,
+      "layout": 0.11328711872920394
+    },
+    "coarse_rgb_rmse": {
+      "motif": 0.12587017488355437,
+      "color": 0.3955397382378578,
+      "layout": 0.025467897532507777
+    },
+    "latent_mae": 0.13066604733467102,
+    "coarse_latent_mae": 0.07321859151124954,
+    "red_fraction": 0.7560806274414062,
+    "blue_fraction": 0.7560806274414062,
+    "dark_fraction": 0.24391937255859375
+  },
+  "latent_mae_drop_100_to_500": 0.19170013285694232,
+  "limitations": [
+    "technical visual inspection, not independent cultural expert scoring",
+    "palette is deterministic, no learned color understanding",
+    "coarse RGB sensitivity is not semantic correctness",
+    "single training seed, 16 fixed prompts, two latent seeds",
+    "no held-out evaluation; weak color masks and category/layout proxies",
+    "bundled changes, unmatched computation"
+  ],
+  "recommendation": "Retain V5 checkpoint and diversity mechanism; do not extend unchanged to 2000 steps. Improve actual motif-level grounding and spatial supervision before further GPU training."
+}
