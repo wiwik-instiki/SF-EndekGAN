@@ -1,0 +1,104 @@
+{
+  "status": "COMPLETE_COMPONENT_DIAGNOSTIC",
+  "steps_per_branch": 200,
+  "seed": 42,
+  "device": "Tesla T4",
+  "elapsed_seconds": 14.030175564999979,
+  "qc": {
+    "status": "EXPLORATORY_COMPONENT_DIAGNOSTIC_ONLY",
+    "targets": 51,
+    "sources": 13,
+    "fit_sources": 9,
+    "audit_sources": 4,
+    "fit_targets": 35,
+    "audit_targets": 16,
+    "per_class": {
+      "0": {
+        "fit_sources": 2,
+        "audit_sources": 1
+      },
+      "1": {
+        "fit_sources": 2,
+        "audit_sources": 1
+      },
+      "2": {
+        "fit_sources": 3,
+        "audit_sources": 1
+      },
+      "3": {
+        "fit_sources": 2,
+        "audit_sources": 1
+      }
+    },
+    "pairs": 59,
+    "pair_coverage": {
+      "0": {
+        "0": {
+          "0": 3,
+          "1": 1
+        },
+        "1": {
+          "0": 2,
+          "1": 4
+        },
+        "2": {
+          "0": 5,
+          "1": 16
+        },
+        "3": {
+          "0": 7,
+          "1": 3
+        }
+      },
+      "1": {
+        "0": {
+          "0": 2,
+          "1": 2
+        },
+        "1": {
+          "0": 3,
+          "1": 0
+        },
+        "2": {
+          "0": 1,
+          "1": 6
+        },
+        "3": {
+          "0": 2,
+          "1": 2
+        }
+      }
+    },
+    "cross_fold_dhash_alerts": 0,
+    "scope": "Approximate visually selected weak masks; inner-diamond forms included; fit/audit subsets of original train pool, not official heldout. dHash not proof of independence. No expert labels."
+  },
+  "metrics": {
+    "shape": {
+      "audit_source_macro_dice": 0.7813317775726318,
+      "baseline_dice": 0.7152289152145386,
+      "audit_source_macro_iou": 0.6465506553649902,
+      "baseline_iou": 0.5602632761001587,
+      "per_class": {
+        "0": 0.8363239765167236,
+        "1": 0.6740910410881042,
+        "2": 0.8360248804092407,
+        "3": 0.7788873910903931
+      },
+      "prior_mean_foreground": 0.178863525390625,
+      "prior_mean_nearest_fit_iou": 0.6416003480553627
+    },
+    "texture": {
+      "audit_source_macro_masked_mae": 0.1007179468870163,
+      "palette_baseline_mae": 0.09822671860456467
+    },
+    "layout": {
+      "audit_source_macro_center_rmse_px": 24.711942672729492,
+      "mean_position_baseline_rmse_px": 24.328479766845703,
+      "local_orientation_accuracy": 0.5555555820465088,
+      "baseline_orientation_accuracy": 0.5555555820465088,
+      "audit_pairs": 18,
+      "audit_sources": 4
+    }
+  },
+  "scope": "Conditional reconstruction diagnostic only; internal source-disjoint audit, weak targets, restricted tokens; not full GAN or general text understanding."
+}

@@ -1,0 +1,9 @@
+﻿{
+    "scope":  "Internal weak-target audit, one seed, four sources; no semantic success",
+    "layout":  "NO-GO; RMSE worse and orientation unchanged",
+    "shape":  "NO-GO for generation; posterior reconstruction improves but prior silhouettes converge across categories",
+    "baseline_note":  "Use matched GPU/CPU verifier baseline; preliminary NumPy baseline differed slightly at threshold ties",
+    "visual_review":  "32 prior-only masks visually similar across classes, bird silhouette not recovered; texture details blurred",
+    "texture":  "NO-GO; masked MAE worse and visual detail lost",
+    "generator":  "HOLD"
+}

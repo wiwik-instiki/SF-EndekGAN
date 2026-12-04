@@ -1,0 +1,17 @@
+{
+  "shape": {
+    "bytes": 3308153,
+    "sha256": "456bb5eddc18d65e544c7741ec555b3d1a313bae073de52ecc6add3588aef411",
+    "strict_load_verified": true
+  },
+  "layout": {
+    "bytes": 999413,
+    "sha256": "87991686de0a1e62a3dfbf84b5dea1fece21481ad0db679003077ea7145e2935",
+    "strict_load_verified": true
+  },
+  "texture": {
+    "bytes": 1423121,
+    "sha256": "3037613bff09032267496e07bb0221724fc061a947e69082d8f6805ed2cef5b9",
+    "strict_load_verified": true
+  }
+}

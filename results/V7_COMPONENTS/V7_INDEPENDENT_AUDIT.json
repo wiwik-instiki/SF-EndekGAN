@@ -1,0 +1,59 @@
+{
+  "shape": {
+    "dice": 0.7813317775726318,
+    "baseline_dice": 0.7152289152145386,
+    "iou": 0.6465506553649902,
+    "baseline_iou": 0.5602632761001587
+  },
+  "texture": {
+    "mae": 0.1007179319858551,
+    "baseline_mae": 0.09822671115398407
+  },
+  "layout": {
+    "rmse_px": 24.71194839477539,
+    "baseline_rmse_px": 24.328479766845703,
+    "orientation_accuracy": 0.5555555820465088,
+    "baseline_accuracy": 0.5555555820465088
+  },
+  "prior": {
+    "bunga": {
+      "samples": 8,
+      "foreground_fraction": 0.204132080078125,
+      "empty_masks": 0,
+      "mean_pairwise_iou": 0.848014235496521,
+      "mean_nearest_fit_iou": 0.7000936195254326,
+      "max_nearest_fit_iou": 0.7220930457115173
+    },
+    "burung": {
+      "samples": 8,
+      "foreground_fraction": 0.182220458984375,
+      "empty_masks": 0,
+      "mean_pairwise_iou": 0.8471573718956539,
+      "mean_nearest_fit_iou": 0.6211556866765022,
+      "max_nearest_fit_iou": 0.6562203168869019
+    },
+    "roset": {
+      "samples": 8,
+      "foreground_fraction": 0.18560791015625,
+      "empty_masks": 0,
+      "mean_pairwise_iou": 0.8371989684445518,
+      "mean_nearest_fit_iou": 0.6734452545642853,
+      "max_nearest_fit_iou": 0.7583547830581665
+    },
+    "belah ketupat": {
+      "samples": 8,
+      "foreground_fraction": 0.168975830078125,
+      "empty_masks": 0,
+      "mean_pairwise_iou": 0.8560372016259602,
+      "mean_nearest_fit_iou": 0.5736138485372066,
+      "max_nearest_fit_iou": 0.6410256624221802
+    }
+  },
+  "cpu_gpu_abs_differences": [
+    0.0,
+    0.0,
+    1.4901161193847656e-08,
+    5.7220458984375e-06
+  ],
+  "scope": "Internal source audit, weak masks; source-macro reconstruction and prior diagnostics only, no semantic accuracy or independent held-out test. Prior samples use CPU RNG."
+}
