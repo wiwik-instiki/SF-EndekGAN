@@ -1,0 +1,173 @@
+{
+  "status": "PASS_REAL_DATA",
+  "optimizer_steps": 0,
+  "grad": 1.9616503188683243,
+  "metrics": {
+    "dice": 0.7990132570266724,
+    "iou": 0.669726550579071,
+    "cross_category_iou": 0.28980839252471924,
+    "within_category_iou": {
+      "bunga": 0.8477840338434491,
+      "burung": 0.7428580394812992,
+      "roset": 0.6226259267755917,
+      "belah ketupat": 0.6607918036835534
+    },
+    "foreground_by_class": {
+      "bunga": 0.334625244140625,
+      "burung": 0.2203369140625,
+      "roset": 0.242889404296875,
+      "belah ketupat": 0.129791259765625
+    },
+    "geometry": [
+      {
+        "proxy": "geometry_proxy_1",
+        "seed": 0,
+        "color": "red",
+        "coverage": 0.24810791015625,
+        "two_instance_coverage": 0.01312255859375,
+        "overlap_proxy": 0.0,
+        "candidate_instances": 35,
+        "repeat_alpha_mae": [
+          1.110440805973667e-07,
+          1.899873467436919e-07
+        ],
+        "repeat_rgb_mae": [
+          3.581207153047217e-08,
+          6.057049262153669e-08
+        ],
+        "edge_gap": 0.009488183073699474
+      },
+      {
+        "proxy": "geometry_proxy_1",
+        "seed": 0,
+        "color": "blue",
+        "coverage": 0.24810791015625,
+        "two_instance_coverage": 0.01312255859375,
+        "overlap_proxy": 0.0,
+        "candidate_instances": 35,
+        "repeat_alpha_mae": [
+          1.110440805973667e-07,
+          1.899873467436919e-07
+        ],
+        "repeat_rgb_mae": [
+          4.138767550898592e-08,
+          6.965194643271388e-08
+        ],
+        "edge_gap": 0.011035307310521603
+      },
+      {
+        "proxy": "geometry_proxy_1",
+        "seed": 1,
+        "color": "red",
+        "coverage": 0.27801513671875,
+        "two_instance_coverage": 0.01336669921875,
+        "overlap_proxy": 0.0,
+        "candidate_instances": 35,
+        "repeat_alpha_mae": [
+          8.126941963837453e-08,
+          1.762959840334588e-07
+        ],
+        "repeat_rgb_mae": [
+          2.856161529507517e-08,
+          5.794698054728542e-08
+        ],
+        "edge_gap": 0.001035131048411131
+      },
+      {
+        "proxy": "geometry_proxy_1",
+        "seed": 1,
+        "color": "blue",
+        "coverage": 0.27801513671875,
+        "two_instance_coverage": 0.01336669921875,
+        "overlap_proxy": 0.0,
+        "candidate_instances": 35,
+        "repeat_alpha_mae": [
+          8.126941963837453e-08,
+          1.762959840334588e-07
+        ],
+        "repeat_rgb_mae": [
+          3.2847996322971085e-08,
+          6.68275035309307e-08
+        ],
+        "edge_gap": 0.0012307771248742938
+      },
+      {
+        "proxy": "geometry_proxy_2",
+        "seed": 0,
+        "color": "red",
+        "coverage": 0.17681884765625,
+        "two_instance_coverage": 0.01312255859375,
+        "overlap_proxy": 0.0,
+        "candidate_instances": 17,
+        "repeat_alpha_mae": [
+          8.204849422099869e-08,
+          1.3351804284411628e-07
+        ],
+        "repeat_rgb_mae": [
+          2.6531179031508145e-08,
+          4.276004261782873e-08
+        ],
+        "edge_gap": 0.014337592758238316
+      },
+      {
+        "proxy": "geometry_proxy_2",
+        "seed": 0,
+        "color": "blue",
+        "coverage": 0.17681884765625,
+        "two_instance_coverage": 0.01312255859375,
+        "overlap_proxy": 0.0,
+        "candidate_instances": 17,
+        "repeat_alpha_mae": [
+          8.204849422099869e-08,
+          1.3351804284411628e-07
+        ],
+        "repeat_rgb_mae": [
+          3.058659459043156e-08,
+          4.907483841520843e-08
+        ],
+        "edge_gap": 0.01636524498462677
+      },
+      {
+        "proxy": "geometry_proxy_2",
+        "seed": 1,
+        "color": "red",
+        "coverage": 0.192626953125,
+        "two_instance_coverage": 0.01336669921875,
+        "overlap_proxy": 0.0,
+        "candidate_instances": 17,
+        "repeat_alpha_mae": [
+          7.418342562459657e-08,
+          1.1650116960026935e-07
+        ],
+        "repeat_rgb_mae": [
+          2.5345118004338474e-08,
+          3.899626932479805e-08
+        ],
+        "edge_gap": 0.027172550559043884
+      },
+      {
+        "proxy": "geometry_proxy_2",
+        "seed": 1,
+        "color": "blue",
+        "coverage": 0.192626953125,
+        "two_instance_coverage": 0.01336669921875,
+        "overlap_proxy": 0.0,
+        "candidate_instances": 17,
+        "repeat_alpha_mae": [
+          7.418342562459657e-08,
+          1.1650116960026935e-07
+        ],
+        "repeat_rgb_mae": [
+          2.9009429525217456e-08,
+          4.4827917378142956e-08
+        ],
+        "edge_gap": 0.03136836737394333
+      }
+    ],
+    "abstain_categories": [
+      "bunga",
+      "burung",
+      "roset"
+    ]
+  }
+}

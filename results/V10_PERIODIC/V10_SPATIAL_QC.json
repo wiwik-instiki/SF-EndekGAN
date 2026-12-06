@@ -1,0 +1,70 @@
+{
+  "scanned": 295,
+  "one_or_more_shifts": 53,
+  "two_vector_sources": 31,
+  "fit_scale_targets": 58,
+  "fit_scale_sources": 18,
+  "audit_scale_targets": 16,
+  "by_category": {
+    "0": 1,
+    "1": 0,
+    "2": 2,
+    "3": 27
+  },
+  "scale_px": {
+    "0": [
+      32.95535714285714,
+      31.625
+    ],
+    "1": [
+      42.08035714285714,
+      33.28125
+    ],
+    "2": [
+      21.718750000000004,
+      22.111607142857146
+    ],
+    "3": [
+      17.651785714285715,
+      25.107142857142858
+    ]
+  },
+  "scope": "Whole-image high-pass overlap correlation proxies; not verified primitive repeat cells or motif identity. Category sizes from approximate weak targets. No optimization.",
+  "render_proxies": [
+    {
+      "id": "geometry_proxy_1",
+      "basis": [
+        [
+          27,
+          0
+        ],
+        [
+          27,
+          -38
+        ]
+      ],
+      "correlation": [
+        0.8980033544024347,
+        0.9611390129223891
+      ]
+    },
+    {
+      "id": "geometry_proxy_2",
+      "basis": [
+        [
+          37,
+          0
+        ],
+        [
+          19,
+          44
+        ]
+      ],
+      "correlation": [
+        0.9190534347520418,
+        0.8892886882078325
+      ]
+    }
+  ],
+  "render_scope": "Two inspected geometry-only proxies, explicit rendering, not learned lattice. Other categories abstain."
+}
