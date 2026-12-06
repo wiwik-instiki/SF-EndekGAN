@@ -1,0 +1,23 @@
+{
+  "parent": {
+    "prior_count": 32,
+    "render_count": 8,
+    "min_prior_agreement": 1.0,
+    "min_render_agreement": 1.0,
+    "dice": 0.7990132570266724,
+    "iou": 0.669726550579071
+  },
+  "candidate": {
+    "prior_count": 32,
+    "render_count": 8,
+    "min_prior_agreement": 1.0,
+    "min_render_agreement": 1.0,
+    "dice": 0.8105692863464355,
+    "iou": 0.6875734329223633
+  },
+  "checkpoint": {
+    "sha256": "fac528cc3e5104ba00fe644458a422f76be19bad2401315c1ddde2c6f14f3f39",
+    "bytes": 3464971,
+    "strict_load": true
+  }
+}

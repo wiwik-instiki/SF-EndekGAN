@@ -1,0 +1,386 @@
+{
+  "status": "COMPLETE_V10_DIAGNOSTIC",
+  "steps": 200,
+  "seed": 42,
+  "gpu": "Tesla T4",
+  "elapsed": 9.32723441500002,
+  "before": {
+    "dice": 0.7990132570266724,
+    "iou": 0.669726550579071,
+    "cross_category_iou": 0.28980839749177295,
+    "within_category_iou": {
+      "bunga": 0.8477840338434491,
+      "burung": 0.7428580394812992,
+      "roset": 0.6226259267755917,
+      "belah ketupat": 0.6607918036835534
+    },
+    "foreground_by_class": {
+      "bunga": 0.334625244140625,
+      "burung": 0.2203369140625,
+      "roset": 0.242889404296875,
+      "belah ketupat": 0.129791259765625
+    },
+    "geometry": [
+      {
+        "proxy": "geometry_proxy_1",
+        "seed": 0,
+        "color": "red",
+        "coverage": 0.24810791015625,
+        "two_instance_coverage": 0.01312255859375,
+        "overlap_proxy": 0.0,
+        "candidate_instances": 35,
+        "repeat_alpha_mae": [
+          6.838305210976614e-08,
+          1.1238328312401791e-07
+        ],
+        "repeat_rgb_mae": [
+          2.1859978716065598e-08,
+          3.621543953613582e-08
+        ],
+        "edge_gap": 0.00948823057115078
+      },
+      {
+        "proxy": "geometry_proxy_1",
+        "seed": 0,
+        "color": "blue",
+        "coverage": 0.24810791015625,
+        "two_instance_coverage": 0.01312255859375,
+        "overlap_proxy": 0.0,
+        "candidate_instances": 35,
+        "repeat_alpha_mae": [
+          6.838305210976614e-08,
+          1.1238328312401791e-07
+        ],
+        "repeat_rgb_mae": [
+          2.526948605918733e-08,
+          4.1513782633728624e-08
+        ],
+        "edge_gap": 0.01103536318987608
+      },
+      {
+        "proxy": "geometry_proxy_1",
+        "seed": 1,
+        "color": "red",
+        "coverage": 0.27801513671875,
+        "two_instance_coverage": 0.01336669921875,
+        "overlap_proxy": 0.0,
+        "candidate_instances": 35,
+        "repeat_alpha_mae": [
+          5.014388193558261e-08,
+          1.2242885816249327e-07
+        ],
+        "repeat_rgb_mae": [
+          1.7045239886215313e-08,
+          3.9728917045067647e-08
+        ],
+        "edge_gap": 0.0010351300006732345
+      },
+      {
+        "proxy": "geometry_proxy_1",
+        "seed": 1,
+        "color": "blue",
+        "coverage": 0.27801513671875,
+        "two_instance_coverage": 0.01336669921875,
+        "overlap_proxy": 0.0,
+        "candidate_instances": 35,
+        "repeat_alpha_mae": [
+          5.014388193558261e-08,
+          1.2242885816249327e-07
+        ],
+        "repeat_rgb_mae": [
+          1.9563946906941965e-08,
+          4.60435032323403e-08
+        ],
+        "edge_gap": 0.0012307758443057537
+      },
+      {
+        "proxy": "geometry_proxy_2",
+        "seed": 0,
+        "color": "red",
+        "coverage": 0.17681884765625,
+        "two_instance_coverage": 0.01312255859375,
+        "overlap_proxy": 0.0,
+        "candidate_instances": 17,
+        "repeat_alpha_mae": [
+          5.980933082128104e-08,
+          7.386132949704916e-08
+        ],
+        "repeat_rgb_mae": [
+          1.9513691995598492e-08,
+          2.4050045510648488e-08
+        ],
+        "edge_gap": 0.014337606728076935
+      },
+      {
+        "proxy": "geometry_proxy_2",
+        "seed": 0,
+        "color": "blue",
+        "coverage": 0.17681884765625,
+        "two_instance_coverage": 0.01312255859375,
+        "overlap_proxy": 0.0,
+        "candidate_instances": 17,
+        "repeat_alpha_mae": [
+          5.980933082128104e-08,
+          7.386132949704916e-08
+        ],
+        "repeat_rgb_mae": [
+          2.2432249835446783e-08,
+          2.7625540965914297e-08
+        ],
+        "edge_gap": 0.016365263611078262
+      },
+      {
+        "proxy": "geometry_proxy_2",
+        "seed": 1,
+        "color": "red",
+        "coverage": 0.192626953125,
+        "two_instance_coverage": 0.01336669921875,
+        "overlap_proxy": 0.0,
+        "candidate_instances": 17,
+        "repeat_alpha_mae": [
+          6.701940691300479e-08,
+          9.36839725795835e-08
+        ],
+        "repeat_rgb_mae": [
+          2.279624133905145e-08,
+          3.097986933653374e-08
+        ],
+        "edge_gap": 0.027172528207302094
+      },
+      {
+        "proxy": "geometry_proxy_2",
+        "seed": 1,
+        "color": "blue",
+        "coverage": 0.192626953125,
+        "two_instance_coverage": 0.01336669921875,
+        "overlap_proxy": 0.0,
+        "candidate_instances": 17,
+        "repeat_alpha_mae": [
+          6.701940691300479e-08,
+          9.36839725795835e-08
+        ],
+        "repeat_rgb_mae": [
+          2.601877113761475e-08,
+          3.553516947363278e-08
+        ],
+        "edge_gap": 0.03136833757162094
+      }
+    ],
+    "abstain_categories": [
+      "bunga",
+      "burung",
+      "roset"
+    ]
+  },
+  "after": {
+    "dice": 0.8105692863464355,
+    "iou": 0.6875734329223633,
+    "cross_category_iou": 0.15776625275611877,
+    "within_category_iou": {
+      "bunga": 0.7777884070362363,
+      "burung": 0.7657259340797152,
+      "roset": 0.668410871710096,
+      "belah ketupat": 0.732420910681997
+    },
+    "foreground_by_class": {
+      "bunga": 0.287872314453125,
+      "burung": 0.22552490234375,
+      "roset": 0.210052490234375,
+      "belah ketupat": 0.177703857421875
+    },
+    "geometry": [
+      {
+        "proxy": "geometry_proxy_1",
+        "seed": 0,
+        "color": "red",
+        "coverage": 0.17926025390625,
+        "two_instance_coverage": 0.0177001953125,
+        "overlap_proxy": 0.0,
+        "candidate_instances": 35,
+        "repeat_alpha_mae": [
+          7.212678099222103e-08,
+          2.44339702248908e-07
+        ],
+        "repeat_rgb_mae": [
+          2.3922389402741828e-08,
+          7.639372512358023e-08
+        ],
+        "edge_gap": 0.007867656648159027
+      },
+      {
+        "proxy": "geometry_proxy_1",
+        "seed": 0,
+        "color": "blue",
+        "coverage": 0.17926025390625,
+        "two_instance_coverage": 0.0177001953125,
+        "overlap_proxy": 0.0,
+        "candidate_instances": 35,
+        "repeat_alpha_mae": [
+          7.212678099222103e-08,
+          2.44339702248908e-07
+        ],
+        "repeat_rgb_mae": [
+          2.7566640525833463e-08,
+          8.832676456904665e-08
+        ],
+        "edge_gap": 0.009503195062279701
+      },
+      {
+        "proxy": "geometry_proxy_1",
+        "seed": 1,
+        "color": "red",
+        "coverage": 0.18170166015625,
+        "two_instance_coverage": 0.01654052734375,
+        "overlap_proxy": 0.0,
+        "candidate_instances": 35,
+        "repeat_alpha_mae": [
+          1.0230255753640449e-07,
+          1.3570712553701014e-07
+        ],
+        "repeat_rgb_mae": [
+          3.236336354461855e-08,
+          4.3838760177550284e-08
+        ],
+        "edge_gap": 0.0
+      },
+      {
+        "proxy": "geometry_proxy_1",
+        "seed": 1,
+        "color": "blue",
+        "coverage": 0.18170166015625,
+        "two_instance_coverage": 0.01654052734375,
+        "overlap_proxy": 0.0,
+        "candidate_instances": 35,
+        "repeat_alpha_mae": [
+          1.0230255753640449e-07,
+          1.3570712553701014e-07
+        ],
+        "repeat_rgb_mae": [
+          3.7128348395754074e-08,
+          5.025327354246656e-08
+        ],
+        "edge_gap": 0.0
+      },
+      {
+        "proxy": "geometry_proxy_2",
+        "seed": 0,
+        "color": "red",
+        "coverage": 0.130615234375,
+        "two_instance_coverage": 0.0177001953125,
+        "overlap_proxy": 0.0,
+        "candidate_instances": 13,
+        "repeat_alpha_mae": [
+          2.753030514668353e-08,
+          1.1971707181146485e-07
+        ],
+        "repeat_rgb_mae": [
+          8.942764750941024e-09,
+          3.8609879737805386e-08
+        ],
+        "edge_gap": 0.0108229024335742
+      },
+      {
+        "proxy": "geometry_proxy_2",
+        "seed": 0,
+        "color": "blue",
+        "coverage": 0.130615234375,
+        "two_instance_coverage": 0.0177001953125,
+        "overlap_proxy": 0.0,
+        "candidate_instances": 13,
+        "repeat_alpha_mae": [
+          2.753030514668353e-08,
+          1.1971707181146485e-07
+        ],
+        "repeat_rgb_mae": [
+          1.0293734753474837e-08,
+          4.4387729047912217e-08
+        ],
+        "edge_gap": 0.012992138974368572
+      },
+      {
+        "proxy": "geometry_proxy_2",
+        "seed": 1,
+        "color": "red",
+        "coverage": 0.1322021484375,
+        "two_instance_coverage": 0.01654052734375,
+        "overlap_proxy": 0.0,
+        "candidate_instances": 13,
+        "repeat_alpha_mae": [
+          1.0424160734601173e-07,
+          1.218002267933116e-07
+        ],
+        "repeat_rgb_mae": [
+          3.277260418599326e-08,
+          3.924096603213911e-08
+        ],
+        "edge_gap": 0.005859605502337217
+      },
+      {
+        "proxy": "geometry_proxy_2",
+        "seed": 1,
+        "color": "blue",
+        "coverage": 0.1322021484375,
+        "two_instance_coverage": 0.01654052734375,
+        "overlap_proxy": 0.0,
+        "candidate_instances": 13,
+        "repeat_alpha_mae": [
+          1.0424160734601173e-07,
+          1.218002267933116e-07
+        ],
+        "repeat_rgb_mae": [
+          3.775923573812179e-08,
+          4.508993711738185e-08
+        ],
+        "edge_gap": 0.007000712212175131
+      }
+    ],
+    "abstain_categories": [
+      "bunga",
+      "burung",
+      "roset"
+    ]
+  },
+  "logs": [
+    {
+      "step": 20,
+      "loss": 2.0448429584503174
+    },
+    {
+      "step": 40,
+      "loss": 2.0690650939941406
+    },
+    {
+      "step": 60,
+      "loss": 2.041133403778076
+    },
+    {
+      "step": 80,
+      "loss": 1.8344486951828003
+    },
+    {
+      "step": 100,
+      "loss": 1.8946038484573364
+    },
+    {
+      "step": 120,
+      "loss": 1.7332172393798828
+    },
+    {
+      "step": 140,
+      "loss": 1.6633691787719727
+    },
+    {
+      "step": 160,
+      "loss": 1.9014848470687866
+    },
+    {
+      "step": 180,
+      "loss": 1.5362145900726318
+    },
+    {
+      "step": 200,
+      "loss": 1.6841245889663696
+    }
+  ],
+  "scope": "One seed, reused internal weak-mask audit, explicit geometry proxy only; no learned lattice or full GAN. No cultural expert evaluation."
+}

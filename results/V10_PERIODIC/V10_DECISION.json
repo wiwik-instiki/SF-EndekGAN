@@ -1,0 +1,23 @@
+{
+  "status": "COMPLETE_VALIDATED_NO_GO_FULL_TRAINING",
+  "successful_version": 1,
+  "version_2": "cancelled",
+  "resubmission": "not_needed",
+  "shape_reconstruction": "PASS_INTERNAL",
+  "cross_category_separation": "PASS_PROXY_ONLY",
+  "shape_identity": "NO_GO",
+  "diversity": "PARTIAL_FLOWER_ONLY",
+  "periodic_rendering": "PASS_EXPLICIT_GEOMETRY_ONLY",
+  "coverage": "LOWER_THAN_PARENT_PERIODIC",
+  "texture": "V9_FROZEN",
+  "studio": "retain V1.0 diagnostics; do not promote V10",
+  "visual_review": "V10 flower remains curved fragment, bird and rosette fragment, diamond remains irregular vertically elongated shape; repeat rendering repeats wrong object. No reliable semantic identity.",
+  "coverage_before": 0.2238922119140625,
+  "coverage_after": 0.15594482421875,
+  "limitations": [
+    "single seed and repeatedly reused internal audit; weak masks; only two explicit geometry bases; no learned lattice, independent semantic test or expert evaluation",
+    "cross-category IoU can improve through fragmentation; not a semantic metric",
+    "edge gap measures one boundary direction, not proof of seamless textile"
+  ],
+  "next": "Do not extend V10. Improve whole-object supervision and topology/connectedness, assess identity before periodic rendering; establish independent evaluation before larger training."
+}
