@@ -1,0 +1,35 @@
+{
+  "fit_targets": 42,
+  "probe_targets": 7,
+  "fit_sources": 15,
+  "probe_sources": 4,
+  "by_category": {
+    "bunga": {
+      "fit_targets": 10,
+      "fit_sources": 4,
+      "probe_targets": 2,
+      "probe_sources": 1
+    },
+    "burung": {
+      "fit_targets": 5,
+      "fit_sources": 3,
+      "probe_targets": 1,
+      "probe_sources": 1
+    },
+    "roset": {
+      "fit_targets": 16,
+      "fit_sources": 4,
+      "probe_targets": 2,
+      "probe_sources": 1
+    },
+    "belah ketupat": {
+      "fit_targets": 11,
+      "fit_sources": 4,
+      "probe_targets": 2,
+      "probe_sources": 1
+    }
+  },
+  "rejected_visual": 7,
+  "min_dhash_distance_to_prior_component_sources_and_fit": 15,
+  "scope": "AI visual weak outer-envelope annotations; source 63 reclassified by rosette morphology. External contours only, internal ink holes excluded; not cultural ground truth. Newly selected source-disjoint probe frozen before V11, absent V8-V10 component targets; original train-pool images only, not official independent test. Source design independence not proven."
+}

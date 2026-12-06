@@ -1,0 +1,15 @@
+{
+  "status": "PREPARED_SMOKE_PASS",
+  "kernel": "niluhwiwiksrirahayu/sf-endekgan-v11-envelope-seed42",
+  "seed": 42,
+  "init": "V8 Expanded shape step200",
+  "control_steps": 200,
+  "topology_steps": 200,
+  "only_difference": "1.0 soft geodesic disconnect + 0.10 digital Euler loss",
+  "fit_targets": 42,
+  "fit_sources": 15,
+  "probe_targets": 7,
+  "probe_sources": 4,
+  "gate": "Compare topology against matched control on all 32 prior masks: greater strict envelope pass count, no decrease in macro mean prior IoU to new probe targets, inspect semantic identity per class. Diversity and area must be reported; a higher connectivity score alone cannot establish semantic quality. No periodic rendering or full generator until visual identity gate passes.",
+  "scope": "Outer silhouette only, not preservation of decorative ink holes; weak AI visual labels, one seed and four original training-pool probe sources excluded from prior component targets. No cultural or official independent test."
+}
