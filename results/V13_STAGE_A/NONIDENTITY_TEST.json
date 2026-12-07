@@ -1,0 +1,9 @@
+{
+  "inverse_max": 2.55351295663786e-15,
+  "logdet_cycle_max": 2.6645352591003757e-15,
+  "analytic_autograd_det_max_abs": 4.884981308350689e-15,
+  "min_det": 0.63958582329974,
+  "sampled_points": 4096,
+  "nonidentity": true,
+  "optimizer_steps": 0
+}

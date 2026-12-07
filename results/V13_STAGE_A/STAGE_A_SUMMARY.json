@@ -1,0 +1,235 @@
+{
+  "status": "STAGE_A_COMPLETE",
+  "seed": 42,
+  "gpu": "Tesla T4",
+  "optimizer_steps": 1400,
+  "targets": 51,
+  "fit_only": true,
+  "scope": "oracle reconstruction, not conditional generation or independent test",
+  "baseline": {
+    "mean_iou": 0.611904933756473,
+    "source_macro_iou": 0.598413328876098,
+    "class_macro_iou": {
+      "0": 0.5826151669025421,
+      "1": 0.5039079785346985,
+      "2": 0.6018098564942678,
+      "3": 0.6895788758993149
+    },
+    "topology64": 51,
+    "topology128": 51,
+    "border64": 0,
+    "max_inverse": 0.0,
+    "max_logdet_cycle": 0.0,
+    "det_min": 1.0,
+    "det_max": 1.0
+  },
+  "final": {
+    "mean_iou": 0.9320668192470775,
+    "source_macro_iou": 0.9447305837273599,
+    "class_macro_iou": {
+      "0": 0.9627094450924133,
+      "1": 0.9346809337536494,
+      "2": 0.9192320680618286,
+      "3": 0.9566941857337952
+    },
+    "topology64": 42,
+    "topology128": 44,
+    "border64": 10,
+    "max_inverse": 0.00022745132446289062,
+    "max_logdet_cycle": 0.0002351999282836914,
+    "det_min": 0.06671926379203796,
+    "det_max": 6.421286582946777
+  },
+  "fp64": {
+    "mean_iou": 0.9320668192470775,
+    "source_macro_iou": 0.9447305837273599,
+    "class_macro_iou": {
+      "0": 0.9627094450924133,
+      "1": 0.9346809337536494,
+      "2": 0.9192320680618286,
+      "3": 0.9566941857337952
+    },
+    "topology64": 42,
+    "topology128": 44,
+    "border64": 10,
+    "max_inverse": 2.1149748619109232e-13,
+    "max_logdet_cycle": 1.8912649224489542e-13,
+    "det_min": 0.06671926975500564,
+    "det_max": 6.421285490789318
+  },
+  "fp32_numeric_failures": 3,
+  "logs": [
+    {
+      "batch_size": 8,
+      "step": 50,
+      "loss": 0.25578945875167847,
+      "gradient_norm": 0.04159482568502426
+    },
+    {
+      "batch_size": 8,
+      "step": 100,
+      "loss": 0.1915816366672516,
+      "gradient_norm": 0.06980106979608536
+    },
+    {
+      "batch_size": 8,
+      "step": 150,
+      "loss": 0.15879905223846436,
+      "gradient_norm": 0.12442658096551895
+    },
+    {
+      "batch_size": 8,
+      "step": 200,
+      "loss": 0.14125221967697144,
+      "gradient_norm": 0.06560001522302628
+    },
+    {
+      "batch_size": 8,
+      "step": 50,
+      "loss": 0.3539280593395233,
+      "gradient_norm": 0.03605274111032486
+    },
+    {
+      "batch_size": 8,
+      "step": 100,
+      "loss": 0.3015560507774353,
+      "gradient_norm": 0.019721778109669685
+    },
+    {
+      "batch_size": 8,
+      "step": 150,
+      "loss": 0.24120619893074036,
+      "gradient_norm": 0.052752185612916946
+    },
+    {
+      "batch_size": 8,
+      "step": 200,
+      "loss": 0.20328140258789062,
+      "gradient_norm": 0.08092358708381653
+    },
+    {
+      "batch_size": 7,
+      "step": 50,
+      "loss": 0.3361947238445282,
+      "gradient_norm": 0.03222982957959175
+    },
+    {
+      "batch_size": 7,
+      "step": 100,
+      "loss": 0.26737138628959656,
+      "gradient_norm": 0.01333727315068245
+    },
+    {
+      "batch_size": 7,
+      "step": 150,
+      "loss": 0.22027170658111572,
+      "gradient_norm": 0.1873244196176529
+    },
+    {
+      "batch_size": 7,
+      "step": 200,
+      "loss": 0.1907258778810501,
+      "gradient_norm": 0.10854840278625488
+    },
+    {
+      "batch_size": 7,
+      "step": 50,
+      "loss": 0.21981360018253326,
+      "gradient_norm": 0.045205023139715195
+    },
+    {
+      "batch_size": 7,
+      "step": 100,
+      "loss": 0.16698986291885376,
+      "gradient_norm": 0.0108163021504879
+    },
+    {
+      "batch_size": 7,
+      "step": 150,
+      "loss": 0.14764845371246338,
+      "gradient_norm": 0.15768417716026306
+    },
+    {
+      "batch_size": 7,
+      "step": 200,
+      "loss": 0.13402538001537323,
+      "gradient_norm": 0.07190284132957458
+    },
+    {
+      "batch_size": 7,
+      "step": 50,
+      "loss": 0.16579754650592804,
+      "gradient_norm": 0.0467149056494236
+    },
+    {
+      "batch_size": 7,
+      "step": 100,
+      "loss": 0.1300363838672638,
+      "gradient_norm": 0.011625366285443306
+    },
+    {
+      "batch_size": 7,
+      "step": 150,
+      "loss": 0.102769635617733,
+      "gradient_norm": 0.10323969274759293
+    },
+    {
+      "batch_size": 7,
+      "step": 200,
+      "loss": 0.09014073014259338,
+      "gradient_norm": 0.42567574977874756
+    },
+    {
+      "batch_size": 7,
+      "step": 50,
+      "loss": 0.21029506623744965,
+      "gradient_norm": 0.04598760977387428
+    },
+    {
+      "batch_size": 7,
+      "step": 100,
+      "loss": 0.15694816410541534,
+      "gradient_norm": 0.01567654125392437
+    },
+    {
+      "batch_size": 7,
+      "step": 150,
+      "loss": 0.11632774025201797,
+      "gradient_norm": 0.024635324254631996
+    },
+    {
+      "batch_size": 7,
+      "step": 200,
+      "loss": 0.09500081837177277,
+      "gradient_norm": 0.18586668372154236
+    },
+    {
+      "batch_size": 7,
+      "step": 50,
+      "loss": 0.2020776867866516,
+      "gradient_norm": 0.048836663365364075
+    },
+    {
+      "batch_size": 7,
+      "step": 100,
+      "loss": 0.15031401813030243,
+      "gradient_norm": 0.014023782685399055
+    },
+    {
+      "batch_size": 7,
+      "step": 150,
+      "loss": 0.11337706446647644,
+      "gradient_norm": 0.06769363582134247
+    },
+    {
+      "batch_size": 7,
+      "step": 200,
+      "loss": 0.09465168416500092,
+      "gradient_norm": 0.1065361425280571
+    }
+  ],
+  "elapsed": 17.74065578400007,
+  "decision": "NO-GO Stage B; high fit-only capacity but digital topology and field-of-view failures; FP64 numerical audit passes, FP32 does not",
+  "archive_sha256": "42ef6fcd5fb2094bfdaee4f0c64535528745341adfa8fd709d0e48309a33694a",
+  "audit_limit": "aggregate and log checks, no saved per-instance weights or masks, no independent inference replication"
+}

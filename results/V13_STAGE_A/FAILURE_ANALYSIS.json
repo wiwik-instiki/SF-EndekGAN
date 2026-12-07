@@ -1,0 +1,30 @@
+{
+  "first_attempt": {
+    "optimizer_steps": 800,
+    "completed_rows_before_failure": 23,
+    "batch_index_within_group": 6,
+    "fp32": {
+      "iou": 0.9743788838386536,
+      "inverse_max": 0.00003999471664428711,
+      "logdet_cycle_max": 0.00011184811592102051,
+      "det_min": 0.12421538680791855,
+      "det_max": 6.421286582946777,
+      "digital64": {
+        "components": 1,
+        "holes": 0
+      },
+      "digital128": {
+        "components": 7,
+        "holes": 0
+      }
+    },
+    "same_batch_fp64": {
+      "max_inverse": 1.1046719095020308e-13,
+      "max_logdet_cycle": 1.8912649224489542e-13
+    }
+  },
+  "diagnosis": "FP32 cycle residual above original tolerance; separate digital topology violation. FP64 audit covers failed batch; no guarantee of digital connectivity.",
+  "revision": "Keep architecture, data, seed, training precision, optimizer and objective unchanged. Report all finite-sample numerical violations instead of aborting on first, audit trained weights in both FP32 and FP64. Preserve original 1e-4 numeric thresholds, all original engineering gates. Repeat all 7 groups independently; no reuse of interrupted weights.",
+  "original_sha256": "f1377d07ef93132c11bf2c17276858d272c8e1770d5f2331ac54ee7d82c97256",
+  "revision_sha256": "f39fe410cdfdfeef9b91430a43559a12e50fd3564f65168260b73db12de983fd"
+}

@@ -1,0 +1,25 @@
+{
+    "stage":  "A",
+    "scope":  "fit-only per-instance oracle reconstruction, not T2I",
+    "source":  "V12 private fit split, 51 masks from 20 sources; 15 legacy/probe targets excluded",
+    "seed":  42,
+    "architecture":  "8 alternating smooth affine couplings; 17 Gaussian basis functions plus bias; neutral disk radius .55",
+    "budget":  "7 groups (max 8 masks) x 200 updates = 1400 optimizer updates; no training on laptop",
+    "gates":  {
+                  "inverse_max":  0.0001,
+                  "source_macro_iou_min":  0.85,
+                  "digital_topology128_min":  51,
+                  "digital_topology64_min":  49,
+                  "border_touch64_max":  0,
+                  "min_class_source_macro_iou":  0.75
+              },
+    "gate_status":  "engineering thresholds frozen before GPU, not literature benchmarks",
+    "references":  [
+                       "https://research.google/pubs/density-estimation-using-real-nvp/",
+                       "https://proceedings.mlr.press/v97/behrmann19a.html",
+                       "https://doi.org/10.1109/CVPR52688.2022.02018",
+                       "https://proceedings.mlr.press/v102/kervadec19a.html",
+                       "https://proceedings.mlr.press/v202/stucki23a.html"
+                   ],
+    "bundle_sha256":  "f1377d07ef93132c11bf2c17276858d272c8e1770d5f2331ac54ee7d82c97256"
+}

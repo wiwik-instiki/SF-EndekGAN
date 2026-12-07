@@ -100,3 +100,6 @@ V11 reduced fragmented outer envelopes but flower and rosette remained visually 
 GPU outputs recovered and integrity verified; visual review and decision required.
 
 **V12 outcome:** Interactive Tesla T4, 400 updates in 40.55 s, 99 original outputs recovered; 2 new checkpoints strict-loaded, 20 logs finite, 96 masks reproduced exactly. V11/control/morph prior macro IoU .660748/.660244/.669109, topology 24/26/15 of 32, descriptor matches 18/17/29 of 32. Morphology improves descriptor agreement but fails topology preservation and visual identity. NO-GO as replacement; V11 retained, full training and renderer HOLD. See results/V12_MORPH/V12_DECISION.json. Batch versions 1-3 cancelled; actual results from interactive GPU, not batch version 3.
+
+## V13 Stage A (2026-12-07)
+Fit-only oracle reconstruction on 51 targets from 20 sources, 1400 GPU updates in 17.74 s. Source macro IoU .944731; topology 42/51 at 64 and 44/51 at 128; 10 border touches. FP32 max inverse .00022745 versus FP64 2.11e-13. Stage B HOLD: continuous invertibility does not guarantee digital topology or field-of-view preservation. See results/V13_STAGE_A. No private targets, per-instance parameters or source IDs published.
