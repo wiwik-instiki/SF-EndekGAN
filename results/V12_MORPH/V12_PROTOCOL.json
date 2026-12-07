@@ -1,6 +1,6 @@
 {
   "status": "PREPARED_SMOKE_PASS",
-  "kernel": "niluhwiwiksrirahayu/sf-endekgan-v12-morph-seed42",
+  "kernel": "niluhwiwiksrirahayu/sf-endekgan-v12-morphology-seed42",
   "seed": 42,
   "init": "V11 topology step200",
   "control_steps": 200,
