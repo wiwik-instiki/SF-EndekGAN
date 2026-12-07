@@ -1,0 +1,88 @@
+{
+  "status": "COMPLETE_VALIDATED_PARTIAL_GO",
+  "successful_version": 2,
+  "version_1": "cancelled",
+  "optimizer_steps": 400,
+  "seed": 42,
+  "checkpoint_count": 2,
+  "training_log_count": 20,
+  "prior_mask_count": 128,
+  "min_cpu_gpu_mask_agreement": 1.0,
+  "matched_control": {
+    "probe_posterior_dice": 0.8904287219047546,
+    "probe_posterior_iou": 0.8043761253356934,
+    "prior_envelope_pass": 16,
+    "prior_probe_macro_iou": 0.6945278942584991,
+    "prior_probe_best_of8_macro_iou": 0.7399450689554214,
+    "nearest_probe_class_matches": 3,
+    "cross_category_iou": 0.5342756857474645
+  },
+  "matched_topology": {
+    "probe_posterior_dice": 0.8939083218574524,
+    "probe_posterior_iou": 0.8096304535865784,
+    "prior_envelope_pass": 24,
+    "prior_probe_macro_iou": 0.706973597407341,
+    "prior_probe_best_of8_macro_iou": 0.750374972820282,
+    "nearest_probe_class_matches": 3,
+    "cross_category_iou": 0.5545744448900223
+  },
+  "matched_delta": {
+    "probe_posterior_dice": 0.003479599952697754,
+    "probe_posterior_iou": 0.00525432825088501,
+    "prior_envelope_pass": 8,
+    "prior_probe_macro_iou": 0.012445703148841858,
+    "prior_probe_best_of8_macro_iou": 0.010429903864860535,
+    "nearest_probe_class_matches": 0,
+    "cross_category_iou": 0.020298759142557743
+  },
+  "per_category": {
+    "bunga": {
+      "control_pass": 3,
+      "topology_pass": 6,
+      "control_prior_iou": 0.7177838087081909,
+      "topology_prior_iou": 0.7288426160812378,
+      "control_within_category_iou": 0.8628869525023869,
+      "topology_within_category_iou": 0.8737377715962273
+    },
+    "burung": {
+      "control_pass": 1,
+      "topology_pass": 6,
+      "control_prior_iou": 0.6203227043151855,
+      "topology_prior_iou": 0.6598694920539856,
+      "control_within_category_iou": 0.8255900144577026,
+      "topology_within_category_iou": 0.8211142782654081
+    },
+    "roset": {
+      "control_pass": 7,
+      "topology_pass": 5,
+      "control_prior_iou": 0.719719409942627,
+      "topology_prior_iou": 0.7233647704124451,
+      "control_within_category_iou": 0.8481807559728622,
+      "topology_within_category_iou": 0.8499546476772853
+    },
+    "belah ketupat": {
+      "control_pass": 5,
+      "topology_pass": 7,
+      "control_prior_iou": 0.7202856540679932,
+      "topology_prior_iou": 0.7158175110816956,
+      "control_within_category_iou": 0.8632602031741824,
+      "topology_within_category_iou": 0.8637375661305019
+    }
+  },
+  "quantitative_gate": "PASS: more strict-envelope passes and higher mean prior-to-probe IoU than matched control",
+  "visual_gate": "NO_GO for global semantic identity",
+  "visual_review": {
+    "bunga": "Filled rounded masses; petals are not distinct.",
+    "burung": "Body and tail are more recognizable, but feet/appendages remain irregular or disconnected in some samples.",
+    "roset": "Rounded irregular masses; radial structure not clearly differentiated from flowers; nearest probe class is diamond.",
+    "belah ketupat": "Recognizable diamond outer silhouette; internal decorative structure is outside the envelope task."
+  },
+  "decision": "Retain topology as an experimental component only; NO-GO promotion to full generator or periodic renderer, HOLD full training, preserve Studio V1.0; no further optimizer updates authorized in this validation.",
+  "limitations": [
+    "One training seed and only four source-disjoint new probe images (7 weak annotations) drawn from the original train pool, not an official independent test.",
+    "The strict topology target is a single filled outer envelope, not internal decorative topology or cultural authenticity.",
+    "Cross-category IoU increases; lower fragmentation alone is insufficient to establish class identity.",
+    "Eight generated latents per class are not independent source images; no significance claim."
+  ],
+  "next_recommendation": "V12: distinguish flower and rosette using outer-contour landmarks/radial signatures and class-specific shape supervision, diversify bird poses, use a new frozen source-level evaluation and matched ablation; avoid more V11 steps."
+}

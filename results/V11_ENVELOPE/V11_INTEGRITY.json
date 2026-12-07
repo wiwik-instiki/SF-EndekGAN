@@ -1,0 +1,62 @@
+{
+  "v8": {
+    "checkpoint_sha256": "544c02ff09631f4b2d9e79869b3915528e9c4a924475faff01437240334db679",
+    "checkpoint_bytes": 3464715,
+    "strict_load": true,
+    "prior_count": 32,
+    "min_prior_pixel_agreement": 1.0,
+    "metrics": {
+      "probe_posterior_dice": 0.8647852540016174,
+      "prior_envelope_pass": 1,
+      "prior_probe_macro_iou": 0.510282002389431,
+      "prior_probe_best_of8_macro_iou": 0.5780497267842293,
+      "nearest_probe_class_matches": 2,
+      "cross_category_iou": 0.28980839252471924
+    }
+  },
+  "v10": {
+    "checkpoint_sha256": "fac528cc3e5104ba00fe644458a422f76be19bad2401315c1ddde2c6f14f3f39",
+    "checkpoint_bytes": 3464971,
+    "strict_load": true,
+    "prior_count": 32,
+    "min_prior_pixel_agreement": 1.0,
+    "metrics": {
+      "probe_posterior_dice": 0.8607875108718872,
+      "prior_envelope_pass": 1,
+      "prior_probe_macro_iou": 0.37892410159111023,
+      "prior_probe_best_of8_macro_iou": 0.4492102488875389,
+      "nearest_probe_class_matches": 3,
+      "cross_category_iou": 0.15776625523964563
+    }
+  },
+  "control": {
+    "checkpoint_sha256": "091d04a539f7f7473f0a9c4c987ab6de2977e54cf7be99cfbc2800a403c80298",
+    "checkpoint_bytes": 3464879,
+    "strict_load": true,
+    "prior_count": 32,
+    "min_prior_pixel_agreement": 1.0,
+    "metrics": {
+      "probe_posterior_dice": 0.8904287219047546,
+      "prior_envelope_pass": 16,
+      "prior_probe_macro_iou": 0.6945278942584991,
+      "prior_probe_best_of8_macro_iou": 0.7399450689554214,
+      "nearest_probe_class_matches": 3,
+      "cross_category_iou": 0.5342757056156794
+    }
+  },
+  "topology": {
+    "checkpoint_sha256": "29dd662f9914aa5d0f1c9a69e04e2d2d69ed496bf611f46208e0c8236b8cc348",
+    "checkpoint_bytes": 3464929,
+    "strict_load": true,
+    "prior_count": 32,
+    "min_prior_pixel_agreement": 1.0,
+    "metrics": {
+      "probe_posterior_dice": 0.8939083218574524,
+      "prior_envelope_pass": 24,
+      "prior_probe_macro_iou": 0.7069735825061798,
+      "prior_probe_best_of8_macro_iou": 0.750374972820282,
+      "nearest_probe_class_matches": 3,
+      "cross_category_iou": 0.5545744548241297
+    }
+  }
+}

@@ -1,0 +1,515 @@
+{
+  "status": "COMPLETE_V11_DIAGNOSTIC",
+  "optimizer_steps": 400,
+  "seed": 42,
+  "results": {
+    "v8": {
+      "bunga": {
+        "envelope_pass": 1,
+        "mean_components": 1.875,
+        "mean_holes": 1.875,
+        "largest_fraction": 0.9961122877158892,
+        "mean_area": 0.334625244140625,
+        "probe_best_of8_iou": 0.5446556806564331,
+        "probe_all_iou": 0.5150884389877319,
+        "probe_category_scores": [
+          0.5150884389877319,
+          0.32123151421546936,
+          0.39361798763275146,
+          0.4493476152420044
+        ],
+        "nearest_probe_class": "bunga",
+        "within_category_iou": 0.8477840338434491
+      },
+      "burung": {
+        "envelope_pass": 0,
+        "mean_components": 3.375,
+        "mean_holes": 1.5,
+        "largest_fraction": 0.8969477348784801,
+        "mean_area": 0.2203369140625,
+        "probe_best_of8_iou": 0.7090239524841309,
+        "probe_all_iou": 0.6430712938308716,
+        "probe_category_scores": [
+          0.39202940464019775,
+          0.6430712938308716,
+          0.376677006483078,
+          0.38121214509010315
+        ],
+        "nearest_probe_class": "burung",
+        "within_category_iou": 0.7428580394812992
+      },
+      "roset": {
+        "envelope_pass": 0,
+        "mean_components": 1.875,
+        "mean_holes": 3.25,
+        "largest_fraction": 0.9466253380581175,
+        "mean_area": 0.242889404296875,
+        "probe_best_of8_iou": 0.6392845511436462,
+        "probe_all_iou": 0.5554749965667725,
+        "probe_category_scores": [
+          0.4824365973472595,
+          0.3416854739189148,
+          0.5554749965667725,
+          0.5685057640075684
+        ],
+        "nearest_probe_class": "belah ketupat",
+        "within_category_iou": 0.6226259267755917
+      },
+      "belah ketupat": {
+        "envelope_pass": 0,
+        "mean_components": 1.375,
+        "mean_holes": 1.625,
+        "largest_fraction": 0.9405247599346205,
+        "mean_area": 0.129791259765625,
+        "probe_best_of8_iou": 0.4192347228527069,
+        "probe_all_iou": 0.32749319076538086,
+        "probe_category_scores": [
+          0.24606925249099731,
+          0.2741268277168274,
+          0.3406633138656616,
+          0.32749316096305847
+        ],
+        "nearest_probe_class": "roset",
+        "within_category_iou": 0.6607918036835534
+      },
+      "summary": {
+        "probe_posterior_dice": 0.8647852540016174,
+        "probe_posterior_iou": 0.7618762850761414,
+        "prior_envelope_pass": 1,
+        "prior_probe_macro_iou": 0.5102819800376892,
+        "prior_probe_best_of8_macro_iou": 0.5780497267842293,
+        "nearest_probe_class_matches": 2,
+        "cross_category_iou": 0.28980839749177295
+      }
+    },
+    "v10": {
+      "bunga": {
+        "envelope_pass": 1,
+        "mean_components": 1.75,
+        "mean_holes": 2.375,
+        "largest_fraction": 0.9528091082462674,
+        "mean_area": 0.287872314453125,
+        "probe_best_of8_iou": 0.40834999084472656,
+        "probe_all_iou": 0.35523125529289246,
+        "probe_category_scores": [
+          0.35523125529289246,
+          0.1801755428314209,
+          0.19805389642715454,
+          0.26148274540901184
+        ],
+        "nearest_probe_class": "bunga",
+        "within_category_iou": 0.7777884070362363
+      },
+      "burung": {
+        "envelope_pass": 0,
+        "mean_components": 3.75,
+        "mean_holes": 2.125,
+        "largest_fraction": 0.7558269601173595,
+        "mean_area": 0.22552490234375,
+        "probe_best_of8_iou": 0.5429338216781616,
+        "probe_all_iou": 0.470412015914917,
+        "probe_category_scores": [
+          0.33782723546028137,
+          0.470412015914917,
+          0.312147855758667,
+          0.2922344207763672
+        ],
+        "nearest_probe_class": "burung",
+        "within_category_iou": 0.7657259340797152
+      },
+      "roset": {
+        "envelope_pass": 0,
+        "mean_components": 8.625,
+        "mean_holes": 3.5,
+        "largest_fraction": 0.666335762362241,
+        "mean_area": 0.210052490234375,
+        "probe_best_of8_iou": 0.4014666676521301,
+        "probe_all_iou": 0.32556939125061035,
+        "probe_category_scores": [
+          0.34416693449020386,
+          0.13925325870513916,
+          0.32556939125061035,
+          0.3574177324771881
+        ],
+        "nearest_probe_class": "belah ketupat",
+        "within_category_iou": 0.668410871710096
+      },
+      "belah ketupat": {
+        "envelope_pass": 0,
+        "mean_components": 2.75,
+        "mean_holes": 1.75,
+        "largest_fraction": 0.8505025370846169,
+        "mean_area": 0.177703857421875,
+        "probe_best_of8_iou": 0.44409051537513733,
+        "probe_all_iou": 0.3644838035106659,
+        "probe_category_scores": [
+          0.30733218789100647,
+          0.1978607177734375,
+          0.34166085720062256,
+          0.3644838035106659
+        ],
+        "nearest_probe_class": "belah ketupat",
+        "within_category_iou": 0.732420910681997
+      },
+      "summary": {
+        "probe_posterior_dice": 0.8607875108718872,
+        "probe_posterior_iou": 0.7565114498138428,
+        "prior_envelope_pass": 1,
+        "prior_probe_macro_iou": 0.3789241164922714,
+        "prior_probe_best_of8_macro_iou": 0.4492102488875389,
+        "nearest_probe_class_matches": 3,
+        "cross_category_iou": 0.15776625275611877
+      }
+    },
+    "control": {
+      "bunga": {
+        "envelope_pass": 3,
+        "mean_components": 1.125,
+        "mean_holes": 1.25,
+        "largest_fraction": 0.9999302455357143,
+        "mean_area": 0.416290283203125,
+        "probe_best_of8_iou": 0.7548633813858032,
+        "probe_all_iou": 0.7177838087081909,
+        "probe_category_scores": [
+          0.7177838087081909,
+          0.43936920166015625,
+          0.5858722925186157,
+          0.6443822383880615
+        ],
+        "nearest_probe_class": "bunga",
+        "within_category_iou": 0.8628869525023869
+      },
+      "burung": {
+        "envelope_pass": 1,
+        "mean_components": 2.0,
+        "mean_holes": 0.25,
+        "largest_fraction": 0.9311821593367928,
+        "mean_area": 0.241119384765625,
+        "probe_best_of8_iou": 0.6576923131942749,
+        "probe_all_iou": 0.6203227043151855,
+        "probe_category_scores": [
+          0.4410855174064636,
+          0.6203227043151855,
+          0.41808223724365234,
+          0.4244420528411865
+        ],
+        "nearest_probe_class": "burung",
+        "within_category_iou": 0.8255900144577026
+      },
+      "roset": {
+        "envelope_pass": 7,
+        "mean_components": 1.0,
+        "mean_holes": 0.25,
+        "largest_fraction": 1.0,
+        "mean_area": 0.34588623046875,
+        "probe_best_of8_iou": 0.7476395964622498,
+        "probe_all_iou": 0.719719409942627,
+        "probe_category_scores": [
+          0.6952614188194275,
+          0.41641363501548767,
+          0.719719409942627,
+          0.7843446731567383
+        ],
+        "nearest_probe_class": "belah ketupat",
+        "within_category_iou": 0.8481807559728622
+      },
+      "belah ketupat": {
+        "envelope_pass": 5,
+        "mean_components": 1.125,
+        "mean_holes": 0.375,
+        "largest_fraction": 0.9998832866479925,
+        "mean_area": 0.258392333984375,
+        "probe_best_of8_iou": 0.7995849847793579,
+        "probe_all_iou": 0.7202856540679932,
+        "probe_category_scores": [
+          0.539186418056488,
+          0.4308573007583618,
+          0.6856858134269714,
+          0.7202856540679932
+        ],
+        "nearest_probe_class": "belah ketupat",
+        "within_category_iou": 0.8632602031741824
+      },
+      "summary": {
+        "probe_posterior_dice": 0.8904287219047546,
+        "probe_posterior_iou": 0.8043761253356934,
+        "prior_envelope_pass": 16,
+        "prior_probe_macro_iou": 0.6945278942584991,
+        "prior_probe_best_of8_macro_iou": 0.7399450689554214,
+        "nearest_probe_class_matches": 3,
+        "cross_category_iou": 0.5342756857474645
+      }
+    },
+    "topology": {
+      "bunga": {
+        "envelope_pass": 6,
+        "mean_components": 1.125,
+        "mean_holes": 0.25,
+        "largest_fraction": 0.9998470948012232,
+        "mean_area": 0.4119873046875,
+        "probe_best_of8_iou": 0.7602978944778442,
+        "probe_all_iou": 0.7288426160812378,
+        "probe_category_scores": [
+          0.7288426160812378,
+          0.44178488850593567,
+          0.6055163145065308,
+          0.6674915552139282
+        ],
+        "nearest_probe_class": "bunga",
+        "within_category_iou": 0.8737377715962273
+      },
+      "burung": {
+        "envelope_pass": 6,
+        "mean_components": 1.25,
+        "mean_holes": 0.125,
+        "largest_fraction": 0.9992655699177438,
+        "mean_area": 0.242034912109375,
+        "probe_best_of8_iou": 0.6953511238098145,
+        "probe_all_iou": 0.6598694920539856,
+        "probe_category_scores": [
+          0.4558568000793457,
+          0.6598694920539856,
+          0.44224441051483154,
+          0.45605331659317017
+        ],
+        "nearest_probe_class": "burung",
+        "within_category_iou": 0.8211142782654081
+      },
+      "roset": {
+        "envelope_pass": 5,
+        "mean_components": 1.25,
+        "mean_holes": 0.125,
+        "largest_fraction": 0.9998279256079843,
+        "mean_area": 0.344879150390625,
+        "probe_best_of8_iou": 0.750278115272522,
+        "probe_all_iou": 0.7233647704124451,
+        "probe_category_scores": [
+          0.6973077654838562,
+          0.41429364681243896,
+          0.7233647704124451,
+          0.7908425331115723
+        ],
+        "nearest_probe_class": "belah ketupat",
+        "within_category_iou": 0.8499546476772853
+      },
+      "belah ketupat": {
+        "envelope_pass": 7,
+        "mean_components": 1.0,
+        "mean_holes": 0.125,
+        "largest_fraction": 1.0,
+        "mean_area": 0.25665283203125,
+        "probe_best_of8_iou": 0.7955727577209473,
+        "probe_all_iou": 0.7158175110816956,
+        "probe_category_scores": [
+          0.5355663299560547,
+          0.43058502674102783,
+          0.6850967407226562,
+          0.7158175110816956
+        ],
+        "nearest_probe_class": "belah ketupat",
+        "within_category_iou": 0.8637375661305019
+      },
+      "summary": {
+        "probe_posterior_dice": 0.8939083218574524,
+        "probe_posterior_iou": 0.8096304535865784,
+        "prior_envelope_pass": 24,
+        "prior_probe_macro_iou": 0.706973597407341,
+        "prior_probe_best_of8_macro_iou": 0.750374972820282,
+        "nearest_probe_class_matches": 3,
+        "cross_category_iou": 0.5545744448900223
+      }
+    }
+  },
+  "logs": {
+    "control": [
+      {
+        "step": 20,
+        "loss": 1.3118571043014526,
+        "base": 1.3118571043014526,
+        "connectivity": 0.004242872353643179,
+        "euler": 0.18741929531097412
+      },
+      {
+        "step": 40,
+        "loss": 1.1412067413330078,
+        "base": 1.1412067413330078,
+        "connectivity": 0.003245663596317172,
+        "euler": 0.13422928750514984
+      },
+      {
+        "step": 60,
+        "loss": 1.158280372619629,
+        "base": 1.158280372619629,
+        "connectivity": 0.0039131599478423595,
+        "euler": 0.09585371613502502
+      },
+      {
+        "step": 80,
+        "loss": 1.1143287420272827,
+        "base": 1.1143287420272827,
+        "connectivity": 0.0047453963197767735,
+        "euler": 0.10732682049274445
+      },
+      {
+        "step": 100,
+        "loss": 1.0889750719070435,
+        "base": 1.0889750719070435,
+        "connectivity": 0.003514305455610156,
+        "euler": 0.10272671282291412
+      },
+      {
+        "step": 120,
+        "loss": 1.0362184047698975,
+        "base": 1.0362184047698975,
+        "connectivity": 0.009386241436004639,
+        "euler": 0.09675472229719162
+      },
+      {
+        "step": 140,
+        "loss": 1.011417269706726,
+        "base": 1.011417269706726,
+        "connectivity": 0.006391272880136967,
+        "euler": 0.2090892791748047
+      },
+      {
+        "step": 160,
+        "loss": 1.0673351287841797,
+        "base": 1.0673351287841797,
+        "connectivity": 0.007572049740701914,
+        "euler": 0.14042635262012482
+      },
+      {
+        "step": 180,
+        "loss": 0.9502138495445251,
+        "base": 0.9502138495445251,
+        "connectivity": 0.012401626445353031,
+        "euler": 0.11711630970239639
+      },
+      {
+        "step": 200,
+        "loss": 0.9934042692184448,
+        "base": 0.9934042692184448,
+        "connectivity": 0.0013825217029079795,
+        "euler": 0.03843621537089348
+      }
+    ],
+    "topology": [
+      {
+        "step": 20,
+        "loss": 1.3614133596420288,
+        "base": 1.3457411527633667,
+        "connectivity": 0.0004086426051799208,
+        "euler": 0.15263542532920837
+      },
+      {
+        "step": 40,
+        "loss": 1.1608721017837524,
+        "base": 1.1592328548431396,
+        "connectivity": 3.2027095585362986e-05,
+        "euler": 0.01607189141213894
+      },
+      {
+        "step": 60,
+        "loss": 1.1740758419036865,
+        "base": 1.167281150817871,
+        "connectivity": 0.000177139911102131,
+        "euler": 0.06617552042007446
+      },
+      {
+        "step": 80,
+        "loss": 1.1324385404586792,
+        "base": 1.1293983459472656,
+        "connectivity": 6.66534760966897e-05,
+        "euler": 0.029735315591096878
+      },
+      {
+        "step": 100,
+        "loss": 1.1004689931869507,
+        "base": 1.099825143814087,
+        "connectivity": 3.0783812690060586e-05,
+        "euler": 0.006130760069936514
+      },
+      {
+        "step": 120,
+        "loss": 1.0420925617218018,
+        "base": 1.0398412942886353,
+        "connectivity": 0.0002010881289606914,
+        "euler": 0.02050171047449112
+      },
+      {
+        "step": 140,
+        "loss": 1.0272349119186401,
+        "base": 1.0218538045883179,
+        "connectivity": 0.0016312490915879607,
+        "euler": 0.03749801591038704
+      },
+      {
+        "step": 160,
+        "loss": 1.084471583366394,
+        "base": 1.0810778141021729,
+        "connectivity": 0.0005154302343726158,
+        "euler": 0.028783103451132774
+      },
+      {
+        "step": 180,
+        "loss": 0.9722567200660706,
+        "base": 0.9719923138618469,
+        "connectivity": 1.3664673133462202e-05,
+        "euler": 0.0025074442382901907
+      },
+      {
+        "step": 200,
+        "loss": 1.003451943397522,
+        "base": 1.0026111602783203,
+        "connectivity": 2.6318673462810693e-06,
+        "euler": 0.008381313644349575
+      }
+    ]
+  },
+  "qc": {
+    "fit_targets": 42,
+    "probe_targets": 7,
+    "fit_sources": 15,
+    "probe_sources": 4,
+    "by_category": {
+      "bunga": {
+        "fit_targets": 10,
+        "fit_sources": 4,
+        "probe_targets": 2,
+        "probe_sources": 1
+      },
+      "burung": {
+        "fit_targets": 5,
+        "fit_sources": 3,
+        "probe_targets": 1,
+        "probe_sources": 1
+      },
+      "roset": {
+        "fit_targets": 16,
+        "fit_sources": 4,
+        "probe_targets": 2,
+        "probe_sources": 1
+      },
+      "belah ketupat": {
+        "fit_targets": 11,
+        "fit_sources": 4,
+        "probe_targets": 2,
+        "probe_sources": 1
+      }
+    },
+    "rejected_visual": 7,
+    "min_dhash_distance_to_prior_component_sources_and_fit": 15,
+    "scope": "AI visual weak outer-envelope annotations; source 63 reclassified by rosette morphology. External contours only, internal ink holes excluded; not cultural ground truth. Newly selected source-disjoint probe frozen before V11, absent V8-V10 component targets; original train-pool images only, not official independent test. Source design independence not proven."
+  },
+  "topology_unit": {
+    "connected": [
+      0.0,
+      0.0
+    ],
+    "disconnected": [
+      0.5,
+      0.5
+    ]
+  },
+  "scope": "External envelope only; same V8 init, source-balanced fit, 200 steps each, only topology loss differs. Seven new probe targets from four original training-pool sources; not an official independent test. Nearest probe class is silhouette similarity proxy; no cultural or semantic validation. No periodic rendering until identity verified."
+}
