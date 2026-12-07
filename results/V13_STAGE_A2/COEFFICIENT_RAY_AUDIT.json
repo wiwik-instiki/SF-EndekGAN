@@ -1,0 +1,72 @@
+{
+  "scope": "post-hoc fit-only deterministic coefficient scaling; no optimization, not a trained alternative, not a certified bound; 64 grid and 1024 contour points",
+  "targets": 51,
+  "sources": 20,
+  "results": [
+    {
+      "alpha": 0.0,
+      "source_macro_iou": 0.5984133292939873,
+      "min_class_iou": 0.5039079810050007,
+      "topology64": 51,
+      "topology128": 51,
+      "border64": 0,
+      "max_inside": 1.0,
+      "median_p99_inside": 1.0,
+      "max_contour": 1.0,
+      "min_singular_inside": 1.0,
+      "contour_max_abs": 0.55
+    },
+    {
+      "alpha": 0.25,
+      "source_macro_iou": 0.7176073629569791,
+      "min_class_iou": 0.5951058369140578,
+      "topology64": 51,
+      "topology128": 51,
+      "border64": 0,
+      "max_inside": 4.8296265757898365,
+      "median_p99_inside": 2.9392820022710966,
+      "max_contour": 5.013377226382828,
+      "min_singular_inside": 0.42332871804437805,
+      "contour_max_abs": 0.8027149508132781
+    },
+    {
+      "alpha": 0.5,
+      "source_macro_iou": 0.7852858078534781,
+      "min_class_iou": 0.6896863560250535,
+      "topology64": 51,
+      "topology128": 51,
+      "border64": 0,
+      "max_inside": 14.414687189231838,
+      "median_p99_inside": 5.909061592516159,
+      "max_contour": 15.121884336856313,
+      "min_singular_inside": 0.23135262232361517,
+      "contour_max_abs": 0.9836412520375472
+    },
+    {
+      "alpha": 0.75,
+      "source_macro_iou": 0.8524296538479946,
+      "min_class_iou": 0.801952145813486,
+      "topology64": 51,
+      "topology128": 51,
+      "border64": 0,
+      "max_inside": 28.446841048367045,
+      "median_p99_inside": 7.779389806234062,
+      "max_contour": 19.224458266113608,
+      "min_singular_inside": 0.16536444176626836,
+      "contour_max_abs": 0.9373695905196647
+    },
+    {
+      "alpha": 1.0,
+      "source_macro_iou": 0.9260875466294731,
+      "min_class_iou": 0.8866681621045667,
+      "topology64": 51,
+      "topology128": 51,
+      "border64": 0,
+      "max_inside": 68.63615170362414,
+      "median_p99_inside": 8.61030592187842,
+      "max_contour": 11.017580896727733,
+      "min_singular_inside": 0.10216973017564114,
+      "contour_max_abs": 0.856974121690595
+    }
+  ]
+}

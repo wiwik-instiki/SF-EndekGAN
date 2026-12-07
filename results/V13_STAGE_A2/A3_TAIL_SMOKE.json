@@ -1,0 +1,15 @@
+{
+  "status": "SMOKE_PASS",
+  "optimizer_steps": 0,
+  "synthetic": true,
+  "results": {
+    "identity": {
+      "loss": 0.0,
+      "grad_norm": 0.0
+    },
+    "nonidentity": {
+      "loss": 14.338846638040614,
+      "grad_norm": 25.772797249050242
+    }
+  }
+}
