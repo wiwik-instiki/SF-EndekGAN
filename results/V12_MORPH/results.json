@@ -1,0 +1,603 @@
+{
+  "status": "COMPLETE_V12_DIAGNOSTIC",
+  "gpu": "Tesla T4",
+  "elapsed": 40.54809157,
+  "morph_loo": {
+    "source_count": 20,
+    "correct": 11,
+    "confusion": [
+      [
+        4,
+        0,
+        2,
+        0
+      ],
+      [
+        2,
+        1,
+        1,
+        0
+      ],
+      [
+        3,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        4
+      ]
+    ],
+    "macro_recall": 0.5291666666666667,
+    "scope": "Fit-only leave-one-source-out diagnostic; not independent classification accuracy."
+  },
+  "optimizer_steps": 400,
+  "seed": 42,
+  "results": {
+    "v11": {
+      "bunga": {
+        "envelope_pass": 6,
+        "mean_components": 1.125,
+        "mean_holes": 0.25,
+        "largest_fraction": 0.9998470948012232,
+        "mean_area": 0.4119873046875,
+        "probe_best_of8_iou": 0.7593371272087097,
+        "probe_all_iou": 0.7187013626098633,
+        "probe_category_scores": [
+          0.7187013626098633,
+          0.3243839144706726,
+          0.6436502933502197,
+          0.4298020005226135
+        ],
+        "nearest_probe_class": "bunga",
+        "fit_descriptor_match": 4,
+        "within_category_iou": 0.8737377715962273
+      },
+      "burung": {
+        "envelope_pass": 6,
+        "mean_components": 1.25,
+        "mean_holes": 0.125,
+        "largest_fraction": 0.9992655699177438,
+        "mean_area": 0.242034912109375,
+        "probe_best_of8_iou": 0.4141775965690613,
+        "probe_all_iou": 0.36067694425582886,
+        "probe_category_scores": [
+          0.4955722391605377,
+          0.36067694425582886,
+          0.4794375002384186,
+          0.46147793531417847
+        ],
+        "nearest_probe_class": "bunga",
+        "fit_descriptor_match": 6,
+        "within_category_iou": 0.8211142782654081
+      },
+      "roset": {
+        "envelope_pass": 5,
+        "mean_components": 1.25,
+        "mean_holes": 0.125,
+        "largest_fraction": 0.9998279256079843,
+        "mean_area": 0.344879150390625,
+        "probe_best_of8_iou": 0.7629338502883911,
+        "probe_all_iou": 0.7392341494560242,
+        "probe_category_scores": [
+          0.7312179803848267,
+          0.42967304587364197,
+          0.7392341494560242,
+          0.5618088245391846
+        ],
+        "nearest_probe_class": "roset",
+        "fit_descriptor_match": 0,
+        "within_category_iou": 0.8499546476772853
+      },
+      "belah ketupat": {
+        "envelope_pass": 7,
+        "mean_components": 1.0,
+        "mean_holes": 0.125,
+        "largest_fraction": 1.0,
+        "mean_area": 0.25665283203125,
+        "probe_best_of8_iou": 0.8877550959587097,
+        "probe_all_iou": 0.8243780136108398,
+        "probe_category_scores": [
+          0.6062816977500916,
+          0.6638569235801697,
+          0.7146975994110107,
+          0.8243780136108398
+        ],
+        "nearest_probe_class": "belah ketupat",
+        "fit_descriptor_match": 8,
+        "within_category_iou": 0.8637375661305019
+      },
+      "summary": {
+        "flower_rosette_margin": 0.04153361916542053,
+        "fit_descriptor_matches": 18,
+        "probe_posterior_dice": 0.8666694164276123,
+        "probe_posterior_iou": 0.7718310356140137,
+        "prior_envelope_pass": 24,
+        "prior_probe_macro_iou": 0.660747617483139,
+        "prior_probe_best_of8_macro_iou": 0.706050917506218,
+        "nearest_probe_class_matches": 3,
+        "cross_category_iou": 0.5545744448900223
+      }
+    },
+    "control": {
+      "bunga": {
+        "envelope_pass": 8,
+        "mean_components": 1.0,
+        "mean_holes": 0.0,
+        "largest_fraction": 1.0,
+        "mean_area": 0.39398193359375,
+        "probe_best_of8_iou": 0.7851817607879639,
+        "probe_all_iou": 0.7448544502258301,
+        "probe_category_scores": [
+          0.7448545098304749,
+          0.3565780818462372,
+          0.6873224973678589,
+          0.4714850187301636
+        ],
+        "nearest_probe_class": "bunga",
+        "fit_descriptor_match": 2,
+        "within_category_iou": 0.8589251573596682
+      },
+      "burung": {
+        "envelope_pass": 5,
+        "mean_components": 1.75,
+        "mean_holes": 0.5,
+        "largest_fraction": 0.9952957441086496,
+        "mean_area": 0.214202880859375,
+        "probe_best_of8_iou": 0.4207189679145813,
+        "probe_all_iou": 0.369940847158432,
+        "probe_category_scores": [
+          0.46431872248649597,
+          0.369940847158432,
+          0.4437275230884552,
+          0.4506932497024536
+        ],
+        "nearest_probe_class": "bunga",
+        "fit_descriptor_match": 6,
+        "within_category_iou": 0.7816742019993919
+      },
+      "roset": {
+        "envelope_pass": 7,
+        "mean_components": 1.0,
+        "mean_holes": 0.125,
+        "largest_fraction": 1.0,
+        "mean_area": 0.3616943359375,
+        "probe_best_of8_iou": 0.7584415674209595,
+        "probe_all_iou": 0.7167209386825562,
+        "probe_category_scores": [
+          0.7386738657951355,
+          0.40280723571777344,
+          0.7167209386825562,
+          0.525993824005127
+        ],
+        "nearest_probe_class": "bunga",
+        "fit_descriptor_match": 2,
+        "within_category_iou": 0.8385934957436153
+      },
+      "belah ketupat": {
+        "envelope_pass": 6,
+        "mean_components": 1.0,
+        "mean_holes": 0.375,
+        "largest_fraction": 1.0,
+        "mean_area": 0.261016845703125,
+        "probe_best_of8_iou": 0.8840284943580627,
+        "probe_all_iou": 0.8094578385353088,
+        "probe_category_scores": [
+          0.616905927658081,
+          0.6544042825698853,
+          0.7229282855987549,
+          0.8094578385353088
+        ],
+        "nearest_probe_class": "belah ketupat",
+        "fit_descriptor_match": 7,
+        "within_category_iou": 0.8476148119994572
+      },
+      "summary": {
+        "flower_rosette_margin": 0.01778954267501831,
+        "fit_descriptor_matches": 17,
+        "probe_posterior_dice": 0.8853762745857239,
+        "probe_posterior_iou": 0.798815906047821,
+        "prior_envelope_pass": 26,
+        "prior_probe_macro_iou": 0.6602435186505318,
+        "prior_probe_best_of8_macro_iou": 0.7120926976203918,
+        "nearest_probe_class_matches": 2,
+        "cross_category_iou": 0.5598342219988505
+      }
+    },
+    "morph": {
+      "bunga": {
+        "envelope_pass": 1,
+        "mean_components": 1.625,
+        "mean_holes": 1.25,
+        "largest_fraction": 0.9996107152718207,
+        "mean_area": 0.399017333984375,
+        "probe_best_of8_iou": 0.7722407579421997,
+        "probe_all_iou": 0.7404528856277466,
+        "probe_category_scores": [
+          0.7404529452323914,
+          0.35660380125045776,
+          0.6870212554931641,
+          0.4710221290588379
+        ],
+        "nearest_probe_class": "bunga",
+        "fit_descriptor_match": 8,
+        "within_category_iou": 0.8871940693684987
+      },
+      "burung": {
+        "envelope_pass": 5,
+        "mean_components": 1.625,
+        "mean_holes": 0.125,
+        "largest_fraction": 0.9962806265582045,
+        "mean_area": 0.231231689453125,
+        "probe_best_of8_iou": 0.39929479360580444,
+        "probe_all_iou": 0.3633812963962555,
+        "probe_category_scores": [
+          0.4852864146232605,
+          0.3633813261985779,
+          0.4678063988685608,
+          0.4527537524700165
+        ],
+        "nearest_probe_class": "bunga",
+        "fit_descriptor_match": 8,
+        "within_category_iou": 0.8586869942290443
+      },
+      "roset": {
+        "envelope_pass": 4,
+        "mean_components": 1.375,
+        "mean_holes": 0.375,
+        "largest_fraction": 0.9996651497806477,
+        "mean_area": 0.36187744140625,
+        "probe_best_of8_iou": 0.7704811692237854,
+        "probe_all_iou": 0.7456833124160767,
+        "probe_category_scores": [
+          0.7453577518463135,
+          0.41828542947769165,
+          0.7456833124160767,
+          0.5473307371139526
+        ],
+        "nearest_probe_class": "roset",
+        "fit_descriptor_match": 5,
+        "within_category_iou": 0.8798329468284335
+      },
+      "belah ketupat": {
+        "envelope_pass": 5,
+        "mean_components": 1.125,
+        "mean_holes": 0.25,
+        "largest_fraction": 0.9997556207233627,
+        "mean_area": 0.25494384765625,
+        "probe_best_of8_iou": 0.8961973190307617,
+        "probe_all_iou": 0.8269195556640625,
+        "probe_category_scores": [
+          0.6169775724411011,
+          0.6421812772750854,
+          0.7217690348625183,
+          0.8269195556640625
+        ],
+        "nearest_probe_class": "belah ketupat",
+        "fit_descriptor_match": 8,
+        "within_category_iou": 0.876105615070888
+      },
+      "summary": {
+        "flower_rosette_margin": 0.02687862515449524,
+        "fit_descriptor_matches": 29,
+        "probe_posterior_dice": 0.8753829002380371,
+        "probe_posterior_iou": 0.783934473991394,
+        "prior_envelope_pass": 15,
+        "prior_probe_macro_iou": 0.6691092625260353,
+        "prior_probe_best_of8_macro_iou": 0.7095535099506378,
+        "nearest_probe_class_matches": 3,
+        "cross_category_iou": 0.5728528797626495
+      }
+    }
+  },
+  "logs": {
+    "control": [
+      {
+        "step": 20,
+        "loss": 1.1865900754928589,
+        "base": 1.1864261627197266,
+        "connectivity": 5.4477877711178735e-05,
+        "euler": 0.0010940456995740533,
+        "morphology": 0.7452280521392822,
+        "morph_rec": 0.3555464744567871,
+        "morph_prior": 0.26045477390289307,
+        "morph_margin": 0.12922681868076324
+      },
+      {
+        "step": 40,
+        "loss": 1.1356945037841797,
+        "base": 1.1339612007141113,
+        "connectivity": 0.0002746635291259736,
+        "euler": 0.0145868556573987,
+        "morphology": 0.5943608283996582,
+        "morph_rec": 0.2737046480178833,
+        "morph_prior": 0.22959095239639282,
+        "morph_margin": 0.09106522053480148
+      },
+      {
+        "step": 60,
+        "loss": 1.2071759700775146,
+        "base": 1.2065225839614868,
+        "connectivity": 0.0005168945644982159,
+        "euler": 0.0013645639410242438,
+        "morphology": 0.7296987175941467,
+        "morph_rec": 0.4136861264705658,
+        "morph_prior": 0.24166610836982727,
+        "morph_margin": 0.07434648275375366
+      },
+      {
+        "step": 80,
+        "loss": 1.1575007438659668,
+        "base": 1.1565083265304565,
+        "connectivity": 1.2019972928101197e-05,
+        "euler": 0.009804247878491879,
+        "morphology": 0.6981845498085022,
+        "morph_rec": 0.36964523792266846,
+        "morph_prior": 0.236426442861557,
+        "morph_margin": 0.09211283922195435
+      },
+      {
+        "step": 100,
+        "loss": 1.1428847312927246,
+        "base": 1.140830397605896,
+        "connectivity": 0.0016320992726832628,
+        "euler": 0.004221869632601738,
+        "morphology": 0.6512266993522644,
+        "morph_rec": 0.3541979193687439,
+        "morph_prior": 0.20537684857845306,
+        "morph_margin": 0.09165193885564804
+      },
+      {
+        "step": 120,
+        "loss": 1.0203657150268555,
+        "base": 1.017104983329773,
+        "connectivity": 0.00021607024245895445,
+        "euler": 0.030445529147982597,
+        "morphology": 0.6016210317611694,
+        "morph_rec": 0.27014586329460144,
+        "morph_prior": 0.259640097618103,
+        "morph_margin": 0.07183504104614258
+      },
+      {
+        "step": 140,
+        "loss": 1.114063024520874,
+        "base": 1.1082857847213745,
+        "connectivity": 0.002833944745361805,
+        "euler": 0.02943297289311886,
+        "morphology": 0.6286348104476929,
+        "morph_rec": 0.296865850687027,
+        "morph_prior": 0.23675744235515594,
+        "morph_margin": 0.09501156210899353
+      },
+      {
+        "step": 160,
+        "loss": 0.9416968822479248,
+        "base": 0.9321064949035645,
+        "connectivity": 0.00015127168444450945,
+        "euler": 0.09439092129468918,
+        "morphology": 0.4648934602737427,
+        "morph_rec": 0.1574845314025879,
+        "morph_prior": 0.23306813836097717,
+        "morph_margin": 0.0743408054113388
+      },
+      {
+        "step": 180,
+        "loss": 1.2529793977737427,
+        "base": 1.2457815408706665,
+        "connectivity": 0.0014826036058366299,
+        "euler": 0.0571528784930706,
+        "morphology": 0.8107525110244751,
+        "morph_rec": 0.46658334136009216,
+        "morph_prior": 0.2493218183517456,
+        "morph_margin": 0.09484735131263733
+      },
+      {
+        "step": 200,
+        "loss": 0.9919052720069885,
+        "base": 0.9912614226341248,
+        "connectivity": 5.3220359404804185e-05,
+        "euler": 0.005906191188842058,
+        "morphology": 0.6250094771385193,
+        "morph_rec": 0.2822372317314148,
+        "morph_prior": 0.25038662552833557,
+        "morph_margin": 0.09238559007644653
+      }
+    ],
+    "morph": [
+      {
+        "step": 20,
+        "loss": 1.5029900074005127,
+        "base": 1.2002586126327515,
+        "connectivity": 0.001335607492364943,
+        "euler": 0.02824949100613594,
+        "morphology": 0.597141683101654,
+        "morph_rec": 0.31612345576286316,
+        "morph_prior": 0.20648857951164246,
+        "morph_margin": 0.07452965527772903
+      },
+      {
+        "step": 40,
+        "loss": 1.495641827583313,
+        "base": 1.227195382118225,
+        "connectivity": 0.00013455080625135452,
+        "euler": 0.020057788118720055,
+        "morphology": 0.532612144947052,
+        "morph_rec": 0.3303395211696625,
+        "morph_prior": 0.14852973818778992,
+        "morph_margin": 0.0537429079413414
+      },
+      {
+        "step": 60,
+        "loss": 1.5081921815872192,
+        "base": 1.2252354621887207,
+        "connectivity": 0.0006222572992555797,
+        "euler": 0.04373306781053543,
+        "morphology": 0.5559222102165222,
+        "morph_rec": 0.36330199241638184,
+        "morph_prior": 0.16580946743488312,
+        "morph_margin": 0.026810770854353905
+      },
+      {
+        "step": 80,
+        "loss": 1.3873172998428345,
+        "base": 1.1877055168151855,
+        "connectivity": 0.00018668720440473408,
+        "euler": 0.0065436288714408875,
+        "morphology": 0.39754149317741394,
+        "morph_rec": 0.26476481556892395,
+        "morph_prior": 0.10048390924930573,
+        "morph_margin": 0.032292746007442474
+      },
+      {
+        "step": 100,
+        "loss": 1.4089545011520386,
+        "base": 1.201952576637268,
+        "connectivity": 2.2662748961010948e-05,
+        "euler": 0.0013749952195212245,
+        "morphology": 0.4136837124824524,
+        "morph_rec": 0.3390049934387207,
+        "morph_prior": 0.07206645607948303,
+        "morph_margin": 0.0026122499257326126
+      },
+      {
+        "step": 120,
+        "loss": 1.1918801069259644,
+        "base": 1.0594160556793213,
+        "connectivity": 0.0002752350992523134,
+        "euler": 0.006028616335242987,
+        "morphology": 0.26317188143730164,
+        "morph_rec": 0.11612537503242493,
+        "morph_prior": 0.13404777646064758,
+        "morph_margin": 0.012998716905713081
+      },
+      {
+        "step": 140,
+        "loss": 1.382785439491272,
+        "base": 1.2142701148986816,
+        "connectivity": 0.000607832451350987,
+        "euler": 0.010964978486299515,
+        "morphology": 0.3336220681667328,
+        "morph_rec": 0.20902419090270996,
+        "morph_prior": 0.08920269459486008,
+        "morph_margin": 0.03539517521858215
+      },
+      {
+        "step": 160,
+        "loss": 1.079630732536316,
+        "base": 0.9805734753608704,
+        "connectivity": 0.0007808773661963642,
+        "euler": 0.028153954073786736,
+        "morphology": 0.19092200696468353,
+        "morph_rec": 0.09309503436088562,
+        "morph_prior": 0.08287154138088226,
+        "morph_margin": 0.0149554293602705
+      },
+      {
+        "step": 180,
+        "loss": 1.4585367441177368,
+        "base": 1.2893712520599365,
+        "connectivity": 0.00025672439369373024,
+        "euler": 0.025023896247148514,
+        "morphology": 0.332812637090683,
+        "morph_rec": 0.2390333116054535,
+        "morph_prior": 0.08349636942148209,
+        "morph_margin": 0.010282961651682854
+      },
+      {
+        "step": 200,
+        "loss": 1.2026307582855225,
+        "base": 1.067888617515564,
+        "connectivity": 2.0891921792554058e-07,
+        "euler": 0.005129057448357344,
+        "morphology": 0.2684578597545624,
+        "morph_rec": 0.16407236456871033,
+        "morph_prior": 0.08385201543569565,
+        "morph_margin": 0.02053346484899521
+      }
+    ]
+  },
+  "qc": {
+    "fit_targets": 51,
+    "fit_sources": 20,
+    "legacy_probe_targets": 7,
+    "legacy_probe_sources": 4,
+    "new_probe_targets": 8,
+    "new_probe_sources": 4,
+    "new_candidates": 19,
+    "new_rejected": 2,
+    "min_dhash_distance": 20,
+    "by_category": {
+      "bunga": {
+        "0": {
+          "targets": 14,
+          "sources": 6
+        },
+        "1": {
+          "targets": 2,
+          "sources": 1
+        },
+        "2": {
+          "targets": 2,
+          "sources": 1
+        }
+      },
+      "burung": {
+        "0": {
+          "targets": 6,
+          "sources": 4
+        },
+        "1": {
+          "targets": 1,
+          "sources": 1
+        },
+        "2": {
+          "targets": 2,
+          "sources": 1
+        }
+      },
+      "roset": {
+        "0": {
+          "targets": 18,
+          "sources": 5
+        },
+        "1": {
+          "targets": 2,
+          "sources": 1
+        },
+        "2": {
+          "targets": 2,
+          "sources": 1
+        }
+      },
+      "belah ketupat": {
+        "0": {
+          "targets": 13,
+          "sources": 5
+        },
+        "1": {
+          "targets": 2,
+          "sources": 1
+        },
+        "2": {
+          "targets": 2,
+          "sources": 1
+        }
+      }
+    },
+    "scope": "Weak AI outer-contour polygon approximations, not fine landmarks or cultural labels. New source-level probe from original train pool excluded from V8-V11 component supervision; design independence not established. Legacy V11 probe remains excluded from training. Frozen before V12 optimization."
+  },
+  "topology_unit": {
+    "connected": [
+      0.0,
+      0.0
+    ],
+    "disconnected": [
+      0.5,
+      0.5
+    ]
+  },
+  "scope": "External envelope only; both arms start from same V11 topology weights and retain topology loss, source-balanced fit, 200 steps each; only addition .5 morphology loss. Eight new weak probe targets from four original training-pool sources; not official independent test. Seven legacy probes excluded from fit. Descriptor LOO is fit-only; nearest probe class is silhouette similarity proxy, not semantic or cultural accuracy. No periodic renderer."
+}

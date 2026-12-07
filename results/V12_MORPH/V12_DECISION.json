@@ -1,0 +1,16 @@
+{
+    "date":  "2026-12-07",
+    "execution":  "Kaggle interactive Tesla T4, draft run 379223931; batch versions 1-3 cancelled; verified original bundle SHA256",
+    "optimizer_steps":  400,
+    "archive_sha256":  "1c180a901637912a2331f9514acbd195726f521276c3900699faf549973a2156",
+    "integrity":  "PASS",
+    "scientific_gate":  "FAIL",
+    "morphology_gate":  "NO-GO",
+    "control_topology":  26,
+    "morphology_topology":  15,
+    "control_descriptor":  17,
+    "morphology_descriptor":  29,
+    "visual_review":  "Flower and rosette remain rounded ambiguous silhouettes; bird recognizable in part but detached small foot fragments persist; diamond distinguishable. No cultural expert evaluation.",
+    "decision":  "Retain V11 as research parent; retain V12 as negative diagnostic, not replacement. HOLD full GAN, renderer and Studio changes.",
+    "next":  "V13 constrained morphology: topology-first gradient conflict audit and gated morphology update, matched control, same private source-disjoint diagnostic, seed42. New training requires prepared verified protocol."
+}
