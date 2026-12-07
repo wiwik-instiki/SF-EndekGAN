@@ -1,0 +1,58 @@
+{
+  "status": "PASS_REPRODUCTION",
+  "groups": 7,
+  "rows": 51,
+  "logs": 28,
+  "checkpoint_sha256": {
+    "group_00.pt": "9396d4c22745042c187cf0336eac099db382e453460a77bf7fefb7623a8fde1b",
+    "group_01.pt": "969209d1214f0eb664bb8b49f84427c6608536e93a8c198dc43294f5a58733f0",
+    "group_02.pt": "0db3bc37c0ee0dd1476c2fb82a60954f151733a72592f1bd32e24647d4c47afa",
+    "group_03.pt": "d4eb728374f51ae071d52112c564092c8b9b3ed574eff07cc7a6c638f59bcb54",
+    "group_04.pt": "b2da6f7896cef7053ecab8e0183ea6c90aa2b574c5d913a0bd3b7d1cc3de6bf6",
+    "group_05.pt": "98d8e6f672373c9e7dab9ef1c0217fc8c404ec8f357f4b7db47b8110f6fbe77b",
+    "group_06.pt": "24db6de4ba355e649b30fb9a2fa1ee9ca7ccccc9408204e06633f99a38c9268e"
+  },
+  "fp64_topology_exact_matches": 51,
+  "fp64_max_iou_difference": 0.0,
+  "cpu_fp32": {
+    "mean_iou": 0.9080961697241839,
+    "source_macro_iou": 0.926087544510762,
+    "class_macro_iou": {
+      "0": 0.9482324206166798,
+      "1": 0.9036316772301992,
+      "2": 0.8866681611537933,
+      "3": 0.9568977703650792
+    },
+    "topology64": 51,
+    "topology128": 51,
+    "border64": 0,
+    "max_inverse": 2.384185791015625e-06,
+    "max_logdet_cycle": 3.0994415283203125e-06
+  },
+  "cpu_fp64": {
+    "mean_iou": 0.9080961697241839,
+    "source_macro_iou": 0.926087544510762,
+    "class_macro_iou": {
+      "0": 0.9482324206166798,
+      "1": 0.9036316772301992,
+      "2": 0.8866681611537933,
+      "3": 0.9568977703650792
+    },
+    "topology64": 51,
+    "topology128": 51,
+    "border64": 0,
+    "max_inverse": 8.104628079763643e-15,
+    "max_logdet_cycle": 5.329070518200751e-15
+  },
+  "gates": {
+    "source_macro_iou": true,
+    "min_class": true,
+    "topology64": true,
+    "topology128": true,
+    "border64": true,
+    "fp32_inverse": true,
+    "fp32_logdet": true
+  },
+  "stage_b": "GO_FOR_DESIGN_ONLY",
+  "scope": "fit-only oracle reconstruction; no text conditioning or independent test"
+}

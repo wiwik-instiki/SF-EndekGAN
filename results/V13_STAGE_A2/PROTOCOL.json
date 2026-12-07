@@ -1,0 +1,24 @@
+{
+  "stage": "A2",
+  "architecture": "same 8 alternating affine coupling blocks as Stage A",
+  "data": "51 fit-only filled outer envelopes / 20 sources, all 51 connected no holes and no border touches; 15 probe/legacy targets excluded",
+  "seed": 42,
+  "steps": 1400,
+  "groups": 7,
+  "lr": 0.018,
+  "objective": "Stage A base +20 sampled contour margin squared max excess +2 mean outer two pixel border probability +.01 mean squared excess of ||J||_F^2/detJ over 3+1/3 +.015 mean soft Euler loss at 64 and 128",
+  "contour_margin": 0.94,
+  "condition_threshold": 3,
+  "soft_euler_sharpness": 4,
+  "thresholds": {
+    "source_macro_iou_min": 0.85,
+    "min_class_source_macro_iou": 0.75,
+    "topology64_min": 49,
+    "topology128_min": 51,
+    "border64_max": 0,
+    "inverse_max": 0.0001,
+    "logdet_cycle_max": 0.0001
+  },
+  "notes": "Same original gates, FP32 and FP64 both reported, no postprocessing. Sampled contour penalty and soft Euler are not guarantees. Historical A comparison, combined regularizers not isolated ablations. Private coefficients retained for inference reproduction. Not T2I.",
+  "bundle_sha256": "74c9a8a96cbe328c7ef1672d036c4cd257b55ca7919455183ec49beb13ef8f12"
+}

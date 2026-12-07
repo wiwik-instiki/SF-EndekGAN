@@ -103,3 +103,6 @@ GPU outputs recovered and integrity verified; visual review and decision require
 
 ## V13 Stage A (2026-12-07)
 Fit-only oracle reconstruction on 51 targets from 20 sources, 1400 GPU updates in 17.74 s. Source macro IoU .944731; topology 42/51 at 64 and 44/51 at 128; 10 border touches. FP32 max inverse .00022745 versus FP64 2.11e-13. Stage B HOLD: continuous invertibility does not guarantee digital topology or field-of-view preservation. See results/V13_STAGE_A. No private targets, per-instance parameters or source IDs published.
+
+## V13 Stage A2 (2026-12-07)
+Matched fit-only 1400 GPU updates, Tesla T4, 79.16 s. Source macro IoU .926088, 51/51 topology at 64 and 128, zero border touches, FP32 max inverse 3.30e-5. All original engineering gates pass; 7 private checkpoints reproduced 51/51 FP64 topology and per-target IoU exactly on CPU. Post-hoc 408/408 subpixel shifted raster checks pass, but sampled Jacobian conditioning remains high (max within disk 67.76, contour 11.02, outside disk 112441.29 on dense grid). Stage B HOLD pending explicit stability/generalization review. Not a conditional generator or independent test. No private data or per-instance weights published. See results/V13_STAGE_A2.

@@ -1,0 +1,26 @@
+{
+  "decision": "Stage A2 original engineering gates PASS; Stage B HOLD for explicit review of local distortion and generalization design. Post-hoc subpixel stability passes, but sampled condition remains high.",
+  "original_gates": {
+    "source_macro_iou": true,
+    "min_class": true,
+    "topology64": true,
+    "topology128": true,
+    "border64": true,
+    "fp32_inverse": true,
+    "fp32_logdet": true
+  },
+  "posthoc": {
+    "scope": "post-hoc sensitivity audit on same fit-only shapes; not a preregistered gate or independent validation",
+    "targets": 51,
+    "max_inside": 67.75945625762246,
+    "max_outside": 112441.28939608489,
+    "max_contour": 11.017580896727733,
+    "median_p99_inside": 8.663365894109615,
+    "inside_over3": 51,
+    "min_inside_singular": 0.10309502552408487,
+    "max_contour_abs": 0.856974121690595,
+    "phase_pass": 408,
+    "phase_total": 408,
+    "all_phase_shapes": 51
+  }
+}
