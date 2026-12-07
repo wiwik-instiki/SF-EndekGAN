@@ -1,0 +1,157 @@
+{
+  "a2": {
+    "summary": {
+      "status": "STAGE_A2_COMPLETE",
+      "seed": 42,
+      "gpu": "Tesla T4",
+      "optimizer_steps": 1400,
+      "targets": 51,
+      "fit_only": true,
+      "scope": "oracle reconstruction, not conditional generation",
+      "jacobian_test_max_abs": 1.3322676295501878e-15,
+      "final": {
+        "mean_iou": 0.9080961697241839,
+        "source_macro_iou": 0.926087544510762,
+        "class_macro_iou": {
+          "0": 0.9482324206166798,
+          "1": 0.9036316772301992,
+          "2": 0.8866681611537933,
+          "3": 0.9568977703650792
+        },
+        "topology64": 51,
+        "topology128": 51,
+        "border64": 0,
+        "max_inverse": 3.3020973205566406e-05,
+        "max_logdet_cycle": 4.172325134277344e-06,
+        "det_min": 0.08087113499641418,
+        "det_max": 8.367838859558105
+      },
+      "fp64": {
+        "mean_iou": 0.9080961697241839,
+        "source_macro_iou": 0.926087544510762,
+        "class_macro_iou": {
+          "0": 0.9482324206166798,
+          "1": 0.9036316772301992,
+          "2": 0.8866681611537933,
+          "3": 0.9568977703650792
+        },
+        "topology64": 51,
+        "topology128": 51,
+        "border64": 0,
+        "max_inverse": 5.6621374255882984e-14,
+        "max_logdet_cycle": 7.549516567451064e-15,
+        "det_min": 0.08087112635551368,
+        "det_max": 8.367838425140718
+      },
+      "fp32_numeric_failures": 0,
+      "max_sampled_condition": 293.1119384765625,
+      "elapsed": 73.38775397999962
+    },
+    "gates": {
+      "source_iou": true,
+      "class_iou": true,
+      "topology64": true,
+      "topology128": true,
+      "border64": true,
+      "inverse": true,
+      "logdet": true
+    },
+    "dense": {
+      "inside_max": 67.75945625762256,
+      "inside_p99": 8.663365894109607,
+      "inside_min_singular": 0.10309502552408518,
+      "inside_max_singular": 7.011136051802004,
+      "outside_max": 112441.28939329185,
+      "outside_p99": 8.906404254391918,
+      "outside_min_singular": 0.0021272849109071974,
+      "outside_max_singular": 239.19465828929927,
+      "contour_max": 11.017580896727745,
+      "contour_p99": 7.455478871646412,
+      "contour_min_singular": 0.21395015616918606,
+      "contour_max_singular": 4.428429901471654,
+      "contour_max_abs": 0.8569741216905952,
+      "phase_pass": 408,
+      "phase_total": 408,
+      "all_phase_shapes": 51
+    }
+  },
+  "a3": {
+    "summary": {
+      "status": "STAGE_A2_COMPLETE",
+      "seed": 42,
+      "gpu": "Tesla T4",
+      "optimizer_steps": 1400,
+      "targets": 51,
+      "fit_only": true,
+      "scope": "oracle reconstruction, not conditional generation",
+      "jacobian_test_max_abs": 1.3322676295501878e-15,
+      "final": {
+        "mean_iou": 0.9105809003699059,
+        "source_macro_iou": 0.9284462866683801,
+        "class_macro_iou": {
+          "0": 0.9469106023510298,
+          "1": 0.9099627633889517,
+          "2": 0.8891832232475281,
+          "3": 0.9603389898935955
+        },
+        "topology64": 51,
+        "topology128": 51,
+        "border64": 0,
+        "max_inverse": 2.205371856689453e-06,
+        "max_logdet_cycle": 5.662441253662109e-06,
+        "det_min": 0.06825383752584457,
+        "det_max": 7.741950988769531
+      },
+      "fp64": {
+        "mean_iou": 0.9105809003699059,
+        "source_macro_iou": 0.9284462866683801,
+        "class_macro_iou": {
+          "0": 0.9469106023510298,
+          "1": 0.9099627633889517,
+          "2": 0.8891832232475281,
+          "3": 0.9603389898935955
+        },
+        "topology64": 51,
+        "topology128": 51,
+        "border64": 0,
+        "max_inverse": 3.3306690738754696e-15,
+        "max_logdet_cycle": 9.325873406851315e-15,
+        "det_min": 0.06825380739008162,
+        "det_max": 7.741952686498525
+      },
+      "fp32_numeric_failures": 0,
+      "max_sampled_condition": 39.30691909790039,
+      "elapsed": 153.5793353060003
+    },
+    "gates": {
+      "source_iou": true,
+      "class_iou": true,
+      "topology64": true,
+      "topology128": true,
+      "border64": true,
+      "inverse": true,
+      "logdet": true
+    },
+    "dense": {
+      "inside_max": 19.410735197016276,
+      "inside_p99": 10.09435871276101,
+      "inside_min_singular": 0.12618502630968295,
+      "inside_max_singular": 6.3271680705099165,
+      "outside_max": 294.02929966014375,
+      "outside_p99": 18.60711384030441,
+      "outside_min_singular": 0.035628523179941904,
+      "outside_max_singular": 21.339587529661706,
+      "contour_max": 18.124137052228118,
+      "contour_p99": 10.404594709481414,
+      "contour_min_singular": 0.12400082907655785,
+      "contour_max_singular": 6.356141261131369,
+      "contour_max_abs": 0.8838626155237358,
+      "phase_pass": 406,
+      "phase_total": 408,
+      "all_phase_shapes": 49
+    }
+  },
+  "decision": "A3_NO_GO",
+  "scope": "fit-only; no held-out data; no conditional generation",
+  "status": "MATCHED_COMPLETE"
+}

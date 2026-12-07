@@ -1,0 +1,78 @@
+{
+  "scope": "fit-only CPU checkpoint reproduction; no training or held-out data",
+  "archive_sha256": "aaa990118b0c81211e943b9accbd134cb8420cf16dc3a00226e89a2f183b2d0a",
+  "arms": {
+    "a2": {
+      "checkpoints": 7,
+      "hashes": {
+        "group_00.pt": "9396d4c22745042c187cf0336eac099db382e453460a77bf7fefb7623a8fde1b",
+        "group_01.pt": "969209d1214f0eb664bb8b49f84427c6608536e93a8c198dc43294f5a58733f0",
+        "group_02.pt": "0db3bc37c0ee0dd1476c2fb82a60954f151733a72592f1bd32e24647d4c47afa",
+        "group_03.pt": "d4eb728374f51ae071d52112c564092c8b9b3ed574eff07cc7a6c638f59bcb54",
+        "group_04.pt": "b2da6f7896cef7053ecab8e0183ea6c90aa2b574c5d913a0bd3b7d1cc3de6bf6",
+        "group_05.pt": "98d8e6f672373c9e7dab9ef1c0217fc8c404ec8f357f4b7db47b8110f6fbe77b",
+        "group_06.pt": "24db6de4ba355e649b30fb9a2fa1ee9ca7ccccc9408204e06633f99a38c9268e"
+      },
+      "fp64_iou_and_topology_matches": 51,
+      "dense_matches": 51,
+      "phase_pass": 408,
+      "failures": [],
+      "cpu_fp32_inverse": 2.384185791015625e-06,
+      "cpu_fp64_inverse": 8.104628079763643e-15,
+      "contour_median_of_medians": 4.150277105746917,
+      "contour_median_fraction_over3": 0.778564453125
+    },
+    "a3": {
+      "checkpoints": 7,
+      "hashes": {
+        "group_00.pt": "c92cca4854468dcb97c2d3587da91e668da95b520ee00628af07aa88936e3d4e",
+        "group_01.pt": "57a662ff1ac905d39d26590c022c5ff019b7867ba4c66e6b9c71328a4990baed",
+        "group_02.pt": "d6d8f3f0724ce27dae6be31e8287836d95b31728f85cee96d933008df2ebe2d5",
+        "group_03.pt": "ea489a94de34f86f8c75c849f0287c68b5a62fcccc168cda4d7263258cc7b505",
+        "group_04.pt": "dce16d93f9daac4411ddb558a01c7bdba6aee7bd1486e8b81fc1f41809f213e4",
+        "group_05.pt": "68436f825f2a51f279cb4a8a243f6446cf6069ab4f1d2f2a9b8c9ed020e6b1b0",
+        "group_06.pt": "7361e1dc0a2dd9e80e86ffea11be50e731f34efbc9a390cef77e8694b83e17b2"
+      },
+      "fp64_iou_and_topology_matches": 51,
+      "dense_matches": 51,
+      "phase_pass": 406,
+      "failures": [
+        {
+          "category": 2,
+          "resolution": 64,
+          "offset": [
+            -0.25,
+            0.25
+          ],
+          "components": 1,
+          "holes": 1,
+          "pass": false,
+          "border_touch": false
+        },
+        {
+          "category": 2,
+          "resolution": 64,
+          "offset": [
+            0.25,
+            -0.25
+          ],
+          "components": 2,
+          "holes": 0,
+          "pass": false,
+          "border_touch": false
+        }
+      ],
+      "cpu_fp32_inverse": 1.7285346984863281e-06,
+      "cpu_fp64_inverse": 3.1086244689504383e-15,
+      "contour_median_of_medians": 6.955345341420474,
+      "contour_median_fraction_over3": 0.88623046875
+    }
+  },
+  "paired_contour": {
+    "max_improved": 4,
+    "p99_improved": 3,
+    "median_improved": 0,
+    "total": 51
+  },
+  "status": "PASS_REPRODUCTION"
+}
