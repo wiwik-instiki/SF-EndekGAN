@@ -1,0 +1,32 @@
+{
+  "source_count": 20,
+  "correct": 11,
+  "confusion": [
+    [
+      4,
+      0,
+      2,
+      0
+    ],
+    [
+      2,
+      1,
+      1,
+      0
+    ],
+    [
+      3,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      4
+    ]
+  ],
+  "macro_recall": 0.5291666666666667,
+  "scope": "Fit-only leave-one-source-out diagnostic; not independent classification accuracy."
+}

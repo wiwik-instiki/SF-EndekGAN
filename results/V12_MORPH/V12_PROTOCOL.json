@@ -1,0 +1,19 @@
+{
+  "status": "PREPARED_SMOKE_PASS",
+  "kernel": "niluhwiwiksrirahayu/sf-endekgan-v12-morph-seed42",
+  "seed": 42,
+  "init": "V11 topology step200",
+  "control_steps": 200,
+  "morph_steps": 200,
+  "only_difference": ".5*(paired descriptor reconstruction + same-class nearest source distance + inter-class margin)",
+  "descriptor_dimension": 23,
+  "fit_targets": 51,
+  "fit_sources": 20,
+  "new_probe_targets": 8,
+  "new_probe_sources": 4,
+  "legacy_probe_targets": 7,
+  "legacy_probe_sources": 4,
+  "fit_loo": "11/20, macro recall .52917; fit-only warning, not independent classifier accuracy",
+  "gate": "Compare morph against matched control: positive flower-rosette margin change on frozen new probe, no decrease in prior mean IoU or topology pass count, and improved qualitative distinct contour identity; report per-class diversity and cross-category IoU. No full training or periodic rendering until independent visual identity gate is satisfied.",
+  "scope": "Weak AI outer contour approximations; not landmark-precise or cultural labels, no class-specific fixed templates. One seed and four original training-pool probe sources. No official independent test."
+}

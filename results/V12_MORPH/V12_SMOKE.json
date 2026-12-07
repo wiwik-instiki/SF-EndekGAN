@@ -1,0 +1,230 @@
+{
+  "status": "PASS_REAL_DATA",
+  "gpu": "CPU smoke only",
+  "elapsed": 0.3804939000401646,
+  "morph_loo": {
+    "source_count": 20,
+    "correct": 11,
+    "confusion": [
+      [
+        4,
+        0,
+        2,
+        0
+      ],
+      [
+        2,
+        1,
+        1,
+        0
+      ],
+      [
+        3,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        4
+      ]
+    ],
+    "macro_recall": 0.5291666666666667,
+    "scope": "Fit-only leave-one-source-out diagnostic; not independent classification accuracy."
+  },
+  "optimizer_steps": 0,
+  "seed": 42,
+  "results": {
+    "v11": {
+      "bunga": {
+        "envelope_pass": 6,
+        "mean_components": 1.125,
+        "mean_holes": 0.25,
+        "largest_fraction": 0.9998470948012232,
+        "mean_area": 0.4119873046875,
+        "probe_best_of8_iou": 0.7593371272087097,
+        "probe_all_iou": 0.7187014222145081,
+        "probe_category_scores": [
+          0.7187014818191528,
+          0.3243839144706726,
+          0.643650233745575,
+          0.42980197072029114
+        ],
+        "nearest_probe_class": "bunga",
+        "fit_descriptor_match": 4,
+        "within_category_iou": 0.8737377715962273
+      },
+      "burung": {
+        "envelope_pass": 6,
+        "mean_components": 1.25,
+        "mean_holes": 0.125,
+        "largest_fraction": 0.9992655699177438,
+        "mean_area": 0.242034912109375,
+        "probe_best_of8_iou": 0.4141775965690613,
+        "probe_all_iou": 0.36067691445350647,
+        "probe_category_scores": [
+          0.4955722391605377,
+          0.36067691445350647,
+          0.4794374704360962,
+          0.46147793531417847
+        ],
+        "nearest_probe_class": "bunga",
+        "fit_descriptor_match": 6,
+        "within_category_iou": 0.8211142782654081
+      },
+      "roset": {
+        "envelope_pass": 5,
+        "mean_components": 1.25,
+        "mean_holes": 0.125,
+        "largest_fraction": 0.9998279256079843,
+        "mean_area": 0.344879150390625,
+        "probe_best_of8_iou": 0.7629338502883911,
+        "probe_all_iou": 0.7392341494560242,
+        "probe_category_scores": [
+          0.7312179803848267,
+          0.42967307567596436,
+          0.7392341494560242,
+          0.5618088841438293
+        ],
+        "nearest_probe_class": "roset",
+        "fit_descriptor_match": 0,
+        "within_category_iou": 0.8499546476772853
+      },
+      "belah ketupat": {
+        "envelope_pass": 7,
+        "mean_components": 1.0,
+        "mean_holes": 0.125,
+        "largest_fraction": 1.0,
+        "mean_area": 0.25665283203125,
+        "probe_best_of8_iou": 0.8877550959587097,
+        "probe_all_iou": 0.8243779540061951,
+        "probe_category_scores": [
+          0.6062816977500916,
+          0.6638569831848145,
+          0.714697539806366,
+          0.8243779540061951
+        ],
+        "nearest_probe_class": "belah ketupat",
+        "fit_descriptor_match": 8,
+        "within_category_iou": 0.8637375661305019
+      },
+      "summary": {
+        "flower_rosette_margin": 0.041533708572387695,
+        "fit_descriptor_matches": 18,
+        "probe_posterior_dice": 0.8666694164276123,
+        "probe_posterior_iou": 0.7718310356140137,
+        "prior_envelope_pass": 24,
+        "prior_probe_macro_iou": 0.6607476100325584,
+        "prior_probe_best_of8_macro_iou": 0.706050917506218,
+        "nearest_probe_class_matches": 3,
+        "cross_category_iou": 0.5545744548241297
+      }
+    },
+    "control": {
+      "loss": 1.2520420551300049,
+      "gradient_norm": 1.2200934761096742,
+      "base": 1.246874213218689,
+      "connectivity": 0.0005601051962003112,
+      "euler": 0.04607649892568588,
+      "morphology": 0.6741570234298706,
+      "morph_rec": 0.3262479305267334,
+      "morph_prior": 0.27156299352645874,
+      "morph_margin": 0.07634610682725906
+    },
+    "morph": {
+      "loss": 1.589120626449585,
+      "gradient_norm": 3.1643689707283498,
+      "base": 1.246874213218689,
+      "connectivity": 0.0005601051962003112,
+      "euler": 0.04607649892568588,
+      "morphology": 0.6741570234298706,
+      "morph_rec": 0.3262479305267334,
+      "morph_prior": 0.27156299352645874,
+      "morph_margin": 0.07634610682725906
+    }
+  },
+  "logs": {},
+  "qc": {
+    "fit_targets": 51,
+    "fit_sources": 20,
+    "legacy_probe_targets": 7,
+    "legacy_probe_sources": 4,
+    "new_probe_targets": 8,
+    "new_probe_sources": 4,
+    "new_candidates": 19,
+    "new_rejected": 2,
+    "min_dhash_distance": 20,
+    "by_category": {
+      "bunga": {
+        "0": {
+          "targets": 14,
+          "sources": 6
+        },
+        "1": {
+          "targets": 2,
+          "sources": 1
+        },
+        "2": {
+          "targets": 2,
+          "sources": 1
+        }
+      },
+      "burung": {
+        "0": {
+          "targets": 6,
+          "sources": 4
+        },
+        "1": {
+          "targets": 1,
+          "sources": 1
+        },
+        "2": {
+          "targets": 2,
+          "sources": 1
+        }
+      },
+      "roset": {
+        "0": {
+          "targets": 18,
+          "sources": 5
+        },
+        "1": {
+          "targets": 2,
+          "sources": 1
+        },
+        "2": {
+          "targets": 2,
+          "sources": 1
+        }
+      },
+      "belah ketupat": {
+        "0": {
+          "targets": 13,
+          "sources": 5
+        },
+        "1": {
+          "targets": 2,
+          "sources": 1
+        },
+        "2": {
+          "targets": 2,
+          "sources": 1
+        }
+      }
+    },
+    "scope": "Weak AI outer-contour polygon approximations, not fine landmarks or cultural labels. New source-level probe from original train pool excluded from V8-V11 component supervision; design independence not established. Legacy V11 probe remains excluded from training. Frozen before V12 optimization."
+  },
+  "topology_unit": {
+    "connected": [
+      0.0,
+      0.0
+    ],
+    "disconnected": [
+      0.5,
+      0.5
+    ]
+  },
+  "scope": "External envelope only; both arms start from same V11 topology weights and retain topology loss, source-balanced fit, 200 steps each; only addition .5 morphology loss. Eight new weak probe targets from four original training-pool sources; not official independent test. Seven legacy probes excluded from fit. Descriptor LOO is fit-only; nearest probe class is silhouette similarity proxy, not semantic or cultural accuracy. No periodic renderer."
+}
