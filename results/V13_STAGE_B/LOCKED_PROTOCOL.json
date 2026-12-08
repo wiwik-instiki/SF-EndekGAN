@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-08",
+  "scope": "Single locked source-disjoint historical-probe transfer feasibility, NOT untouched independent validation. Fit-only A2 checkpoint decoder frozen; no optimizer, no target fitting, no architecture change.",
+  "fit": {
+    "targets": 51,
+    "sources": 20,
+    "split": 0
+  },
+  "evaluation": {
+    "targets": 15,
+    "sources": 8,
+    "splits": [
+      1,
+      2
+    ],
+    "primary": "pooled source-macro IoU",
+    "secondary": "separate legacy and V12 probes, class IoU, digital topology and boundary"
+  },
+  "condition": "class only; one identical token sequence per class within each split; cannot test fine-grained text",
+  "arms": {
+    "disk": "identity disk",
+    "pixel_mean": "equal-source mean fit masks within class, threshold >=0.5",
+    "pixel_medoid": "fit-only exemplar maximizing mean IoU to equal-source fit distribution, tie first fit index",
+    "a2": "equal-source arithmetic mean of frozen A2 coefficients within class; no fitting to probes"
+  },
+  "gates": {
+    "source_macro_iou_min": 0.7,
+    "min_category_iou_min": 0.55,
+    "delta_vs_strongest_baseline_min": 0.02,
+    "topology_and_no_border_all_4_phases_both_resolutions": true,
+    "roundtrip_and_logdet_max": 0.0001
+  },
+  "threshold_note": "Provisional engineering go/no-go, not literature standards; one deterministic diagnostic only. No tuning or rerun after results. Even pass does not authorize full GAN without fresh source-disjoint labeled assessment.",
+  "decision": "If any gate fails STOP class-level coefficient transfer, retain Stage A A2 feasibility only, no new versions or repeat fit audits. If pass, retain as pilot; true independent evaluation still blocked by unavailable fresh outer-envelope annotations."
+}

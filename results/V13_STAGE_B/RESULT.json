@@ -1,0 +1,194 @@
+{
+  "status": "COMPLETE",
+  "scope": "Single locked source-disjoint historical-probe transfer feasibility, NOT untouched independent validation. Fit-only A2 checkpoint decoder frozen; no optimizer, no target fitting, no architecture change.",
+  "protocol_sha256": "2075c0a4e0f45d4250ead83eb08603d0966bebb2ba552989ac297fc0aa8a2c9d",
+  "prediction_sha256": "b30f1d883be7378e0c9621d83317c0b748e525dfe59bbb9e795343d1cd6c61c2",
+  "fit_sources": 20,
+  "probe_sources": 8,
+  "probe_targets": 15,
+  "source_overlap": 0,
+  "optimizer_steps": 0,
+  "results": {
+    "disk": {
+      "source_macro_iou": 0.6135611854274476,
+      "mean_iou": 0.6200787002657933,
+      "class_iou": {
+        "0": 0.5768602559242547,
+        "1": 0.5076698889860619,
+        "2": 0.6768704235665672,
+        "3": 0.6928441732329069
+      },
+      "by_split": {
+        "1": 0.6005828632947067,
+        "2": 0.6265395075601887
+      },
+      "class_topology64": [
+        {
+          "components": 1,
+          "holes": 0,
+          "pass": true,
+          "border_touch": false
+        },
+        {
+          "components": 1,
+          "holes": 0,
+          "pass": true,
+          "border_touch": false
+        },
+        {
+          "components": 1,
+          "holes": 0,
+          "pass": true,
+          "border_touch": false
+        },
+        {
+          "components": 1,
+          "holes": 0,
+          "pass": true,
+          "border_touch": false
+        }
+      ]
+    },
+    "pixel_mean": {
+      "source_macro_iou": 0.7094740410110063,
+      "mean_iou": 0.7155203542302064,
+      "class_iou": {
+        "0": 0.7801160249403729,
+        "1": 0.5339140076446882,
+        "2": 0.7435101722356776,
+        "3": 0.7803559592232864
+      },
+      "by_split": {
+        "1": 0.7395397740899063,
+        "2": 0.6794083079321063
+      },
+      "class_topology64": [
+        {
+          "components": 1,
+          "holes": 1,
+          "pass": false,
+          "border_touch": false
+        },
+        {
+          "components": 2,
+          "holes": 1,
+          "pass": false,
+          "border_touch": false
+        },
+        {
+          "components": 1,
+          "holes": 0,
+          "pass": true,
+          "border_touch": false
+        },
+        {
+          "components": 1,
+          "holes": 0,
+          "pass": true,
+          "border_touch": false
+        }
+      ]
+    },
+    "pixel_medoid": {
+      "source_macro_iou": 0.6683063881649889,
+      "mean_iou": 0.6665103493020522,
+      "class_iou": {
+        "0": 0.7131254871536017,
+        "1": 0.5179078089352435,
+        "2": 0.6741212139229681,
+        "3": 0.7680710426481425
+      },
+      "by_split": {
+        "1": 0.7324269680707902,
+        "2": 0.6041858082591877
+      },
+      "class_topology64": [
+        {
+          "components": 1,
+          "holes": 0,
+          "pass": true,
+          "border_touch": false
+        },
+        {
+          "components": 1,
+          "holes": 0,
+          "pass": true,
+          "border_touch": false
+        },
+        {
+          "components": 1,
+          "holes": 0,
+          "pass": true,
+          "border_touch": false
+        },
+        {
+          "components": 1,
+          "holes": 0,
+          "pass": true,
+          "border_touch": false
+        }
+      ]
+    },
+    "a2": {
+      "source_macro_iou": 0.6455142566114217,
+      "mean_iou": 0.6547593665963428,
+      "class_iou": {
+        "0": 0.6491478481068982,
+        "1": 0.4904787523983952,
+        "2": 0.7066242924309728,
+        "3": 0.7358061335094206
+      },
+      "by_split": {
+        "1": 0.6554502442366159,
+        "2": 0.6355782689862276
+      },
+      "class_topology64": [
+        {
+          "components": 1,
+          "holes": 0,
+          "pass": true,
+          "border_touch": true
+        },
+        {
+          "components": 1,
+          "holes": 0,
+          "pass": true,
+          "border_touch": false
+        },
+        {
+          "components": 1,
+          "holes": 0,
+          "pass": true,
+          "border_touch": true
+        },
+        {
+          "components": 1,
+          "holes": 0,
+          "pass": true,
+          "border_touch": true
+        }
+      ]
+    }
+  },
+  "delta_vs_strongest_baseline": -0.06395978439958461,
+  "a2_phase_pass": 6,
+  "a2_phase_total": 32,
+  "a2_max_fp32_inverse": 1.8477439880371094e-06,
+  "a2_max_fp32_logdet_cycle": 1.6391277313232422e-06,
+  "gates": {
+    "iou": false,
+    "min_class": false,
+    "gain": false,
+    "phase": false,
+    "numeric": true
+  },
+  "decision": "STOP_CLASS_COEFFICIENT_TRANSFER",
+  "full_gan": "HOLD",
+  "limitations": [
+    "historical probes previously used by V11/V12; no untouched evaluation",
+    "weak outer envelopes only",
+    "one prompt per class; no text-specific conditioning",
+    "four deterministic class predictions; phase checks count unique class predictions, not repeated target masks",
+    "coefficient average not unique geometrically; failure does not disprove every possible conditional decoder"
+  ]
+}

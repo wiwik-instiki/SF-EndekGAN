@@ -133,3 +133,13 @@ Frozen checkpoints, zero optimizer updates. Sixteen additional sampling phases a
 FINAL: freeze V13 A2 as primary feasibility candidate; retain A3 as mathematical comparator, reject A3 replacement. End repeated fit-only optimization and diagnostics; no V14 or retraining. Stage B full training HOLD; next milestone is a single locked source-disjoint generalization feasibility protocol using frozen design, with failure reported rather than iterative tuning on evaluation data. A2 is not yet a validated text-to-image generator. No private checkpoints or per-target rows exported.
 
 See results/V13_A2_A3_MATCHED/FINAL_DECISION.md.
+
+## V13 Stage B locked transfer (2026-12-08)
+
+One locked source-disjoint historical-probe feasibility test, 51 fit targets/20 sources, 15 evaluation targets/8 sources, zero overlap and zero new optimizer updates. All seven A2 checkpoint hashes verified. One unique token sequence per category within each split, so only class-conditioned transfer is tested. Predictions fixed before scoring probe masks. The two probe groups were used historically in V11/V12; this is not a fresh independent holdout or fine-grained text conditioning test.
+
+Source-macro IoU: identity disk .613561, source-balanced pixel mean .709474, pixel medoid .668306, source-balanced A2 coefficient mean .645514. A2 delta vs strongest baseline -.063960, worst category .490479; combined topology/no-border phase checks 6/32 (four unique class outputs, four offsets, two resolutions), FP32 inverse error 1.84774e-6. Three of four A2 class predictions touch the border at nominal 64 resolution; all four pass nominal connected-component/hole criterion. Pixel mean has topology errors in two classes. Four of five locked engineering gates fail. Coefficient averaging can fail due to nonlinearity and non-identifiability; this experiment does not rule out other learned conditional mappings.
+
+Decision: STOP_CLASS_COEFFICIENT_TRANSFER. Stage A frozen as per-instance reconstruction evidence only; A3 retained as mathematical comparator. Full GAN HOLD; no V14, repeat tuning, or further fit-only audit. No claim of validated source-independent generalization or cultural fidelity. Fresh source-disjoint envelope annotation is missing, and no further experiment is authorized by this result. Preserve private masks, coefficients and source IDs locally.
+
+See results/V13_STAGE_B/DECISION.md.
