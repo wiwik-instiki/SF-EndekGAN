@@ -176,3 +176,6 @@ Dataset Endek GAN downloaded and screened: 156 images, all 40x40; no confirmed i
 
 ## Primary dataset priority (2026-12-08)
 Original local EndekGAN dataset verified: 372 files, 370 unique sources, all already mapped to 296/37/37; 53 unique fauna. Local source is primary; external acquisition no longer the immediate development task. Proposed internal-only pilot amendment requires review and protocol release; current training gate HOLD. See results/T2I_READINESS/PRIMARY_DATASET_DECISION.md.
+
+## V3 pre-experiment palette intervention (2026-12-08)
+Technical audit of 296 train sources: exact RGB cycle invariants, 44/48 pilot candidates pass proposed measurable-color screen. Candidate equations and four-arm bounded pilot are provisional, not implemented/trained or PI approved. No held-out pixels used. See results/T2I_READINESS/T2I_PREEXPERIMENT_PROPOSAL_V3.md.

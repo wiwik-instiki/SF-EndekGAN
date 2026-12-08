@@ -1,0 +1,45 @@
+{
+  "status": "TECHNICAL_INTERVENTION_CHECK_ONLY",
+  "train_sources": 296,
+  "pilot_sources": 48,
+  "cycle_exact": 296,
+  "palette_permutation_exact": 296,
+  "channel_sum_and_adjacent_rgb_distance_exact": 296,
+  "development_or_test_pixels_opened": 0,
+  "optimizer_steps": 0,
+  "coverage_gate": {
+    "min_chromatic_fraction": 0.1,
+    "min_palette_tv": 0.2
+  },
+  "subsets": {
+    "train": {
+      "count": 296,
+      "measurable_edit_count": 274,
+      "by_category": {
+        "dekoratif": 86,
+        "flora": 112,
+        "geometris": 36,
+        "fauna": 40
+      },
+      "median_chromatic_fraction": 0.7177734375,
+      "median_palette_tv": 0.977286305941127
+    },
+    "pilot": {
+      "count": 48,
+      "measurable_edit_count": 44,
+      "by_category": {
+        "dekoratif": 12,
+        "flora": 12,
+        "geometris": 9,
+        "fauna": 11
+      },
+      "median_chromatic_fraction": 0.8645515441894531,
+      "median_palette_tv": 0.986382022699231
+    }
+  },
+  "limits": [
+    "Integer channel permutation is an exact synthetic color intervention, not a claim of cultural plausibility or arbitrary attribute edits.",
+    "Palette bins denote dominant RGB channels with fixed margins, not human color categories. Need validated text mapping and independent semantic evaluation.",
+    "Thresholds are proposed engineering screen, not external standards. No synthetic views saved or counted as new sources."
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "schema": "4.2",
+  "research_id": "SF-EndekGAN",
+  "status": "PROVISIONAL_NOT_FROZEN",
+  "topic": "Original locked SF-EndekGAN text-to-image generation of Balinese Endek textile motifs",
+  "target_publisher": "Springer Nature",
+  "target_journal": "Discover Artificial Intelligence",
+  "article_type": "Research",
+  "primary_references": [
+    {
+      "doi": "10.1016/j.eswa.2024.125583",
+      "method": "SF-GAN",
+      "evidence": "publisher abstract/snippets; full text pending",
+      "indexed_status": "HOLD"
+    },
+    {
+      "doi": "10.1007/s11263-025-02371-0",
+      "method": "ACTIG",
+      "evidence": "full HTML sections 3, 4",
+      "indexed_status": "HOLD"
+    }
+  ],
+  "dataset": {
+    "primary_unique_sources": 370,
+    "split_counts": [
+      296,
+      37,
+      37
+    ],
+    "license_verified": false,
+    "grouping_unit": "physical fabric/design, not yet adjudicated",
+    "source_manifest_sha256": "192edc911d4deee51ea2ff507b67365275425ec26d1cf38a12864799fa1ee56c",
+    "pilot_candidate_queue_sha256": "6cdd228b49839e85e736156486cccc964d5a4719e1d354c3f44eba1e3b56ad32",
+    "dev_queue_sha256": "b7adb62252866b721731f949fe0d1008ba16e06906a4ddf5f5b3e7302b297cca",
+    "independent_test_locked": false,
+    "leakage_audit_status": "REVIEW_REQUIRED"
+  },
+  "hypotheses": [
+    {
+      "rq": "RQ1",
+      "contribution": "role-aware semantic fusion",
+      "mechanism": "shared encoder role pooling",
+      "control": "B vs A",
+      "metric": "independent matched/mismatched caption accuracy",
+      "failure_condition": "no useful improvement; parameter mismatch unresolved"
+    },
+    {
+      "rq": "RQ2",
+      "contribution": "attribute-preserving contrastive alignment",
+      "mechanism": "E1 exact color-channel equivariance and E2 role ranking",
+      "control": "C vs B and D vs C",
+      "metric": "palette TV and adjacent RGB distance-map error; diversity/semantic co-gates",
+      "failure_condition": "see proposal; no evidence of arbitrary edit preservation"
+    },
+    {
+      "rq": "RQ3",
+      "contribution": "RGB quality and computational tradeoff",
+      "control": "matched baselines in main study",
+      "metric": "KID/FID exploratory for small n; LPIPS and compute",
+      "failure_condition": "no competitive evidence"
+    },
+    {
+      "rq": "RQ4",
+      "contribution": "external generalization",
+      "control": "sealed independent test only",
+      "metric": "same quality and semantic metrics",
+      "failure_condition": "no verified sources or no evidence"
+    }
+  ],
+  "pilot": {
+    "development_only": true,
+    "seed": 42,
+    "max_runs": 4,
+    "updates_per_arm": 300,
+    "max_gpu_hours": 2,
+    "status": "NOT_RUN",
+    "arms": [
+      "A global",
+      "B role pooling",
+      "C B+E2",
+      "D C+E1"
+    ],
+    "success_criteria": "proposal; thresholds provisional until metrics and PI approval",
+    "failure_criteria": "no finite checkpoint, invalid data, budget exceeded or failure of prespecified co-gates"
+  },
+  "final_protocol": {
+    "seed_list": [
+      42,
+      123,
+      2025
+    ],
+    "code_commit_sha": "",
+    "test_usage_policy": "LOCKED_NO_TUNING",
+    "stop_rule": "one bounded pilot, no new version or repeated test tuning"
+  },
+  "decision": {
+    "status": "REVISE",
+    "approved_by_pi": false,
+    "approval_record": "",
+    "frozen_at": "",
+    "contract_sha256": ""
+  },
+  "contribution_profile": {
+    "journal_policy_url": "https://link.springer.com/journal/44163/aims-and-scope",
+    "policy_checked_at": "2026-12-08",
+    "article_type": "Research",
+    "contribution_type": "INCREMENTAL + EMPIRICAL",
+    "novelty_level": "INSUFFICIENT_EVIDENCE",
+    "required_level_rationale": "journal welcomes new approaches and evidence of effectiveness; no universal novelty threshold",
+    "distinct_contribution": "proposed paired palette equivariance plus role ranking; not proven unique",
+    "evidence_plan": "matched four-arm pilot and independent external evaluation",
+    "journal_fit_status": "CONDITIONAL_GO",
+    "contribution_status": "REVISE"
+  },
+  "evidence": {
+    "proposal_sha256": "292752d9fcc9ae673df0b0ab7943ac6046265780bca4eb8769d8eaff3f73ef30",
+    "technical_audit_sha256": "dc8427eef054c82941fc2e0b27aeca59c1584d105baba94584817c040f84be19"
+  },
+  "deviations": []
+}
