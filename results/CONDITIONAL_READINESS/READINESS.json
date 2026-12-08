@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-08",
+  "status": "BLOCKED_PENDING_INDEPENDENT_REVIEW_AND_NEW_SOURCES",
+  "train_drafts": 296,
+  "human_approved_train": 0,
+  "prior_weak_morph_sources": 28,
+  "pilot_train_slots": 48,
+  "pilot_train_by_category": {
+    "dekoratif": 12,
+    "fauna": 12,
+    "flora": 12,
+    "geometris": 12
+  },
+  "internal_dev_slots": 16,
+  "external_slots": 32,
+  "external_verified": 0,
+  "cross_split_flag_pairs": 1,
+  "official_test_images_opened": 0,
+  "optimizer_steps": 0,
+  "notes": [
+    "Queues are candidate slots, not validated data. Selection by SHA-256 sort within category, excludes prior morphology sources and flagged cross-split pair from pilot train. Internal validation is development only. External acquisition needs distinct physical fabric/design lineage and rights; no fabricated data or reviewer approvals."
+  ]
+}

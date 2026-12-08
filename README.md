@@ -146,3 +146,6 @@ See results/V13_STAGE_B/DECISION.md.
 
 ## V13 research closure (2026-12-08)
 V13 Stage A is closed and A2 is frozen. The tested Stage B transfer is rejected; full GAN remains on hold. See results/V13_RESEARCH_CLOSURE.md for the evidence, limits and reopening conditions.
+
+## Conditional research reopening readiness (2026-12-08)
+Data preparation only: 296 unapproved caption drafts, 48 candidate training slots, 16 internal development slots, and 32 unfilled independent acquisition slots. No training authorized. V13 remains closed. See results/CONDITIONAL_READINESS/REOPENING_PROTOCOL.md. Private annotation queues are not published.
