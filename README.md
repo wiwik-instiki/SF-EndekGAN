@@ -182,3 +182,6 @@ Technical audit of 296 train sources: exact RGB cycle invariants, 44/48 pilot ca
 
 ## Role-aware alignment implementation (2026-12-08)
 Four matched-capacity A/B/C/D arms implemented; train-only random-init forward/backward passed. 41/48 candidates eligible at 128x128; no optimizer or GPU launch. Guarded runner rejects missing approval; CUDA/resume and independent evaluator pending. See results/T2I_READINESS/ROLE_ALIGNMENT_IMPLEMENTATION_NOTE.md and src/role_alignment_pilot.
+
+## Independent RGB evaluator and internal data QA (2026-12-08)
+64/64 selected source hashes and decode/split checks pass; 41/48 train, 15/16 dev eligible. Independent CPU metric arithmetic passes synthetic controls; blinded exporter is guarded and untested with real GPU checkpoints. No approved captions or physical design/rights records, no optimizer steps, no signed release. See results/T2I_READINESS/RGB_PILOT_RELEASE_HANDOFF.md.

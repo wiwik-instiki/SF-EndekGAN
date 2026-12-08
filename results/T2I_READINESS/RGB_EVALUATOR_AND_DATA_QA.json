@@ -1,0 +1,59 @@
+{
+  "status": "TECHNICAL_QA_PASS_APPROVAL_HOLD",
+  "internal": {
+    "train": {
+      "hash_verified": 48,
+      "split_matches": 48,
+      "decode_pass": 48,
+      "dimensions": {
+        "512x512": 48
+      },
+      "edit_eligible": 41,
+      "eligible_by_category": {
+        "dekoratif": 11,
+        "fauna": 9,
+        "flora": 12,
+        "geometris": 9
+      },
+      "provenance_fields_present": 0,
+      "approved_caption_rows": 0
+    },
+    "development": {
+      "hash_verified": 16,
+      "split_matches": 16,
+      "decode_pass": 16,
+      "dimensions": {
+        "512x512": 16
+      },
+      "edit_eligible": 15,
+      "eligible_by_category": {
+        "flora": 4,
+        "fauna": 4,
+        "dekoratif": 4,
+        "geometris": 3
+      },
+      "provenance_fields_present": 0,
+      "approved_caption_rows": 0
+    }
+  },
+  "known_flagged_sources_in_pilot": 0,
+  "review_exports": 0,
+  "official_test_pixels_opened": 0,
+  "optimizer_steps": 0,
+  "synthetic_evaluator_controls": {
+    "exact_transform": 0.0,
+    "exact_structure": 0.0,
+    "gray_palette_error": 1.0,
+    "gray_diversity": 0.0,
+    "wrong_edit_palette_error": 0.5,
+    "complete_synthetic_reviews_accuracy": 1.0,
+    "incomplete_review_rejected": true
+  },
+  "development_coverage_pass": true,
+  "limitations": [
+    "Technical validation opened only selected training/development source pixels for decode and prespecified palette eligibility, no model evaluation.",
+    "Exact hashes are not design independence; absent provenance and actual review remain blocking.",
+    "Synthetic controls validate arithmetic, not actual generation or independent reviewer agreement.",
+    "No approved bundle, generated output archive or real judgments."
+  ]
+}
