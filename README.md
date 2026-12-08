@@ -188,3 +188,6 @@ Four matched-capacity A/B/C/D arms implemented; train-only random-init forward/b
 
 ## Expert-guided technical caption audit (2026-12-08)
 64 metadata/image pairs matched and visually reviewed. Split-separated technical caption candidates saved privately; suspected design similarities across train/development require resolution. No training or human approvals. See results/T2I_READINESS/TECHNICAL_CAPTION_SUMMARY.json.
+
+## Final internal manifest candidate (2026-12-08)
+Two additional internal substitutions completed. 48 train / 16 development, 64 unique sources; 2016 transformed pair screens, zero threshold flags. 40/48 train and 15/16 development meet palette edit eligibility. Technical candidate manifests hashed privately; physical lineage, cloud rights and PI protocol approval remain HOLD. No test pixels or optimizer steps. See results/T2I_READINESS/RGB_FINAL_MANIFEST_VERIFICATION.json.

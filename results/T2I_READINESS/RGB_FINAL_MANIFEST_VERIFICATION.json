@@ -1,0 +1,66 @@
+{
+  "status": "TECHNICAL_MANIFEST_FINAL_CANDIDATE_PASS_RELEASE_HOLD",
+  "final_replacements": 2,
+  "unique_sha256": 64,
+  "metadata_md5_matches": 64,
+  "historical_split_matches": 64,
+  "pairs_screened": 2016,
+  "cross_split_pairs": 768,
+  "flags_before": 2,
+  "flags_after": 0,
+  "min_dhash_all": 9,
+  "max_corr_all": 0.6013248192835146,
+  "min_dhash_cross_split": 9,
+  "max_corr_cross_split": 0.6013248192835146,
+  "screen_thresholds": {
+    "dhash_le": 8,
+    "correlation_ge": 0.9,
+    "transforms": 8
+  },
+  "manifest": {
+    "train": {
+      "count": 48,
+      "sha256": "f6ca4c1c2b0acbe9d09be5fa42b34484fbd2a00ea75dfd236df57baa81a5ba1c",
+      "by_category": {
+        "dekoratif": 12,
+        "fauna": 12,
+        "flora": 12,
+        "geometris": 12
+      },
+      "edit_eligible": 40,
+      "eligible_by_category": {
+        "dekoratif": 11,
+        "fauna": 9,
+        "flora": 12,
+        "geometris": 8
+      }
+    },
+    "development": {
+      "count": 16,
+      "sha256": "782e25306127fd44ee2fcaa99851ccb3a2a4c6528ac6afccc5a60b88d13e2598",
+      "by_category": {
+        "dekoratif": 4,
+        "fauna": 4,
+        "flora": 4,
+        "geometris": 4
+      },
+      "edit_eligible": 15,
+      "eligible_by_category": {
+        "dekoratif": 4,
+        "fauna": 4,
+        "flora": 4,
+        "geometris": 3
+      }
+    }
+  },
+  "approved_by_pi": false,
+  "rights_verified": false,
+  "physical_design_independence_verified": false,
+  "optimizer_steps": 0,
+  "official_test_pixels_opened": 0,
+  "limits": [
+    "Threshold-based screen of the 64 selected sources only, not proof of physical fabric lineage or independence from the historical test.",
+    "No repeated human caption review. Existing AI visual observations retained and replacement captions were derived from previously inspected contact sheets.",
+    "Manifest is technically fixed as a candidate; no approved release or training authorization."
+  ]
+}
