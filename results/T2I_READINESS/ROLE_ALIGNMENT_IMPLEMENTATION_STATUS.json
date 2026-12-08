@@ -1,0 +1,29 @@
+{
+  "status": "IMPLEMENTED_SMOKE_PASS_GPU_HOLD",
+  "code_sha256": {
+    "sf_endekgan_candidate.py": "7dba530b9bd4e93b1fd1a7c1c661dfc8dc4220a1be948c7f99d2357559655ec4",
+    "sf_endekgan_role_alignment.py": "ae0bc3e3d2c26bf82115b64638647d49a50ff893fd9d9ea5b1d713b3ec78dbda",
+    "role_alignment_preflight.py": "2e6e4872bdc72e63ba45b42d9c69e697077e0cf0438c9bb3d9fb3c7bcaaf78a9",
+    "run_role_alignment_pilot.py": "c5fa8c8345fd4d7d0ac60f8424cc70a8e9e81efa8a18dda93df343ed1867e95f"
+  },
+  "smoke_sha256": "a157a28588bf48b12e2ea5aeb9503871aee627b277d04834f974982a87154ce8",
+  "release_check": "FAIL_CLOSED_MISSING_APPROVED_RELEASE_EXIT_1",
+  "pilot_sources_verified": 48,
+  "actual_gradient_smoke_sources": 4,
+  "eligible_at_128": 41,
+  "runner_ast_pass": true,
+  "cuda_training_tested": false,
+  "resume_runtime_tested": false,
+  "approved_manifest_exists": false,
+  "optimizer_steps": 0,
+  "data_status": "48 train + 16 development captions, provenance and cloud rights not adjudicated; no reviewer exports",
+  "prior_art_status": "SF-GAN abstract verified (10.1016/j.eswa.2024.125583), ACTIG HTML previously inspected (10.1007/s11263-025-02371-0); additional color-guidance overlap HistoGAN CVPR 2021, Pal-GAN 2020, Palette Aligned Image Diffusion 10.1111/cgf.70384; article-level EIDs and full SF-GAN pending",
+  "remaining": [
+    "Independent semantic evaluator and dev metric implementation",
+    "Verified internal role descriptions and design groups, data rights and source identities",
+    "Prior-art disposition and PI release; no assertion of formal five-layer approval",
+    "CUDA runner and checkpoint restore runtime test after explicit approved release",
+    "Validate natural-language parsing or limit claims to structured prompts"
+  ],
+  "budget_notes": "300 committed paired updates per arm, rolling checkpoint every 10, milestones 100/200/300; persistent update attempt count and measured update seconds with 60-second crash reservation. Actual cloud wall-time also includes I/O/setup; external Kaggle session time limit required. Crash may repeat uncommitted updates within budget, no new arm. No GPU launch."
+}

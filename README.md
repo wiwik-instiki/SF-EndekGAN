@@ -179,3 +179,6 @@ Original local EndekGAN dataset verified: 372 files, 370 unique sources, all alr
 
 ## V3 pre-experiment palette intervention (2026-12-08)
 Technical audit of 296 train sources: exact RGB cycle invariants, 44/48 pilot candidates pass proposed measurable-color screen. Candidate equations and four-arm bounded pilot are provisional, not implemented/trained or PI approved. No held-out pixels used. See results/T2I_READINESS/T2I_PREEXPERIMENT_PROPOSAL_V3.md.
+
+## Role-aware alignment implementation (2026-12-08)
+Four matched-capacity A/B/C/D arms implemented; train-only random-init forward/backward passed. 41/48 candidates eligible at 128x128; no optimizer or GPU launch. Guarded runner rejects missing approval; CUDA/resume and independent evaluator pending. See results/T2I_READINESS/ROLE_ALIGNMENT_IMPLEMENTATION_NOTE.md and src/role_alignment_pilot.

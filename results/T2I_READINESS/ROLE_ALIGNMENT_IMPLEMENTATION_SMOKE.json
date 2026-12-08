@@ -1,0 +1,171 @@
+{
+  "status": "FOUR_ARM_RANDOM_INIT_SMOKE_PASS_TRAINING_HOLD",
+  "scope": "Train-only unapproved draft text; no fitting or optimization",
+  "source_hashes_verified": 48,
+  "resized_rgb_edit_eligible": 41,
+  "eligible_by_category": {
+    "dekoratif": 11,
+    "fauna": 9,
+    "flora": 12,
+    "geometris": 9
+  },
+  "vocab_size": 199,
+  "max_token_count": 29,
+  "sources_in_gradient_smoke": 4,
+  "paired_images_per_arm": 8,
+  "formula_pair_metrics": {
+    "palette_tv_error": 0.0025015000719577074,
+    "structure_error": 4.520546437181139e-10,
+    "generated_low_chroma_pairs": 0,
+    "eligible_pairs": 4
+  },
+  "gray_failure_control": {
+    "palette_tv_error": 1.0,
+    "structure_error": 0.0,
+    "generated_low_chroma_pairs": 4,
+    "eligible_pairs": 4
+  },
+  "isolated_loss_grad_norms": {
+    "E1": [
+      0.018042169511318207,
+      0.018042169511318207
+    ],
+    "E2": [
+      0.09513380378484726,
+      0.09198997169733047
+    ]
+  },
+  "arms": {
+    "A": {
+      "parameters": {
+        "E": 232195,
+        "G": 3092835,
+        "D": 1804897
+      },
+      "role_aware": false,
+      "rank_weight": 0.0,
+      "eq_weight": 0.0,
+      "gradient_tensors": {
+        "E": 18,
+        "G": 54,
+        "D": 14
+      },
+      "losses": {
+        "D": 4.060896396636963,
+        "G": 2.0045559406280518,
+        "adv": -0.04416581988334656,
+        "global_alignment": 2.0487217903137207,
+        "E1": 0.40497979521751404,
+        "E2": 0.2316448986530304
+      },
+      "seconds_cpu": 0.661,
+      "output_shape": [
+        8,
+        3,
+        128,
+        128
+      ]
+    },
+    "B": {
+      "parameters": {
+        "E": 232195,
+        "G": 3092835,
+        "D": 1804897
+      },
+      "role_aware": true,
+      "rank_weight": 0.0,
+      "eq_weight": 0.0,
+      "gradient_tensors": {
+        "E": 18,
+        "G": 54,
+        "D": 14
+      },
+      "losses": {
+        "D": 3.954319477081299,
+        "G": 2.024183511734009,
+        "adv": -0.0453595370054245,
+        "global_alignment": 2.0695431232452393,
+        "E1": 0.40595564246177673,
+        "E2": 0.2316904515028
+      },
+      "seconds_cpu": 1.07,
+      "output_shape": [
+        8,
+        3,
+        128,
+        128
+      ]
+    },
+    "C": {
+      "parameters": {
+        "E": 232195,
+        "G": 3092835,
+        "D": 1804897
+      },
+      "role_aware": true,
+      "rank_weight": 1.0,
+      "eq_weight": 0.0,
+      "gradient_tensors": {
+        "E": 18,
+        "G": 54,
+        "D": 14
+      },
+      "losses": {
+        "D": 3.954319477081299,
+        "G": 2.255873918533325,
+        "adv": -0.0453595370054245,
+        "global_alignment": 2.0695431232452393,
+        "E1": 0.40595564246177673,
+        "E2": 0.2316904515028
+      },
+      "seconds_cpu": 1.217,
+      "output_shape": [
+        8,
+        3,
+        128,
+        128
+      ]
+    },
+    "D": {
+      "parameters": {
+        "E": 232195,
+        "G": 3092835,
+        "D": 1804897
+      },
+      "role_aware": true,
+      "rank_weight": 1.0,
+      "eq_weight": 1.0,
+      "gradient_tensors": {
+        "E": 18,
+        "G": 54,
+        "D": 14
+      },
+      "losses": {
+        "D": 3.954319477081299,
+        "G": 2.6618294715881348,
+        "adv": -0.0453595370054245,
+        "global_alignment": 2.0695431232452393,
+        "E1": 0.40595564246177673,
+        "E2": 0.2316904515028
+      },
+      "seconds_cpu": 1.095,
+      "output_shape": [
+        8,
+        3,
+        128,
+        128
+      ]
+    }
+  },
+  "matched_parameter_counts": true,
+  "optimizer_steps": 0,
+  "development_or_test_pixels_opened": 0,
+  "review_exports": 0,
+  "limitations": [
+    "Structured three-role text only; natural-language parser and textual palette mapping not validated.",
+    "Draft captions and rights/provenance not approved. Role pooling A is parameter-matched global attention control, not exact legacy baseline.",
+    "E2 is reciprocal synthetic palette ranking, no claim of verified naturally matched same-category negatives.",
+    "Metrics are engineering proxies; neither morphology recognition nor semantic generalization proven.",
+    "No standalone training runner or resume/independent semantic evaluator yet."
+  ]
+}
