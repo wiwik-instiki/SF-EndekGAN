@@ -185,3 +185,6 @@ Four matched-capacity A/B/C/D arms implemented; train-only random-init forward/b
 
 ## Independent RGB evaluator and internal data QA (2026-12-08)
 64/64 selected source hashes and decode/split checks pass; 41/48 train, 15/16 dev eligible. Independent CPU metric arithmetic passes synthetic controls; blinded exporter is guarded and untested with real GPU checkpoints. No approved captions or physical design/rights records, no optimizer steps, no signed release. See results/T2I_READINESS/RGB_PILOT_RELEASE_HANDOFF.md.
+
+## Expert-guided technical caption audit (2026-12-08)
+64 metadata/image pairs matched and visually reviewed. Split-separated technical caption candidates saved privately; suspected design similarities across train/development require resolution. No training or human approvals. See results/T2I_READINESS/TECHNICAL_CAPTION_SUMMARY.json.

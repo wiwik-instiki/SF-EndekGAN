@@ -1,0 +1,40 @@
+{
+  "status": "TECHNICAL_CAPTION_REVIEW_COMPLETE_RELEASE_HOLD",
+  "visual_screened": 64,
+  "metadata_identity_matches": 64,
+  "technical_captions_prepared": 64,
+  "metadata_hue_check": {
+    "NO_NAMED_HUE_OVERLAP": 22,
+    "PARTIAL_OR_FULL_HUE_OVERLAP": 29,
+    "NO_EXPLICIT_HUE": 13
+  },
+  "layout_single_vs_repeat_flags": 17,
+  "apparent_specific_fauna_conflicts": 4,
+  "ambiguous_visual_motifs": 2,
+  "provisional_visual_similarity_groups": 5,
+  "possible_cross_split_groups": 3,
+  "sources_in_similarity_groups": 11,
+  "by_split": {
+    "train": {
+      "HOLD_VISUAL_SIMILARITY": 8,
+      "TECHNICAL_CAPTION_CANDIDATE": 39,
+      "HOLD_AMBIGUOUS_MOTIF": 1
+    },
+    "development": {
+      "TECHNICAL_CAPTION_CANDIDATE": 12,
+      "HOLD_AMBIGUOUS_MOTIF": 1,
+      "HOLD_VISUAL_SIMILARITY": 3
+    }
+  },
+  "approved_training_rows": 0,
+  "official_test_pixels_opened": 0,
+  "optimizer_steps": 0,
+  "metadata_original_sha256": "2f8c5002e8d81f8a0be2e2ccdd582b4703cc1ab48a61a691f6f5c3270ef314f4",
+  "limitations": [
+    "AI contact-sheet inspection, not independent human review or proof of physical design identity.",
+    "Hue overlap uses named colors, not measured perceptual color agreement; any overlap is not proof all colors match. Single motif label may denote motif type rather than spatial repetition.",
+    "Three suspected train/development groups require conservative exclusion or group adjudication; two additional within-train groups need grouping. Do not tune based on development output.",
+    "Structured caption uses observed morphology/palette/layout; pilot numeric palette tokens still generated from measured RGB as in prior code. Original prompts unchanged.",
+    "Rights and explicit PI release not verified; no approved manifest generated. No claim of cultural/technical textile authenticity."
+  ]
+}
