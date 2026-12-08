@@ -1,0 +1,50 @@
+{
+  "status": "HOLD_PENDING_PROVENANCE_AND_CAPTIONS",
+  "woofnet": {
+    "total_images": 3600,
+    "nominal_source_groups": 400,
+    "original_candidates": 400,
+    "derivatives": 3200,
+    "unknown_names": 0,
+    "ambiguous_source_groups": 0,
+    "group_size_distribution": {
+      "9": 400
+    },
+    "groups_spanning_archive_splits": 354,
+    "source_media": {
+      "hp1": 104,
+      "hp2": 104,
+      "internet": 192
+    }
+  },
+  "bali": {
+    "metadata_rows": 57,
+    "endek_metadata_rows": 16,
+    "unique_endek_file_keys": 14,
+    "image_candidates": 14,
+    "duplicate_metadata_keys": 2,
+    "missing_images": 0
+  },
+  "screen": {
+    "total_candidates": 414,
+    "train_images_screened": 296,
+    "official_test_pixels_opened": 0,
+    "exact_overlap_known": 0,
+    "train_dhash_le8": 13,
+    "within_external_dhash_le8": 107,
+    "within_external_exact_duplicate_rows": 0,
+    "limitations": "dHash 8 transforms on train images only; exact byte hashes include known source hashes from all split metadata; dHash not proof of design independence, can miss crops and other transformations. Original WoofNET split invalid as independent source split if variants cross it."
+  },
+  "validated_external_sources": 0,
+  "verified_rgb_caption_pairs": 0,
+  "optimizer_steps": 0,
+  "review_shortlist": {
+    "phone_unflagged": 113,
+    "bali_unflagged": 11,
+    "review_first_woofnet": 32,
+    "review_first_bali": 11,
+    "total_review_first": 43,
+    "final_slots_filled": 0,
+    "selection": "Four phone-origin candidates per original WoofNET label, sorted by SHA-256, plus 11 unflagged Bali candidates; label and physical design lineage remain unverified; not final four-class allocation."
+  }
+}

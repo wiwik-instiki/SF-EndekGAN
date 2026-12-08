@@ -161,3 +161,6 @@ Automatic preliminary validation checker executed: zero reviewer exports, 48 tra
 
 ## External acquisition update (2026-12-08)
 Two public metadata files verified against repository SHA-256. Multimodal CSV contains 102 records, Bali JSON contains 57 records including 16 Endek records; image archives not yet verified. No independent data approval or training. See results/T2I_READINESS/EXTERNAL_ACQUISITION_STATUS.json.
+
+## External image screening and source grouping (2026-12-08)
+WoofNET: 400 nominal originals, 3200 derivatives, 354 source groups cross archive splits. Bali: 14 unique Endek candidate image keys. 414 screened candidates, 124 shortlisted, 43 prioritized for review. Zero approved external pairs. GAN HOLD; original scope and novelty gate retained. See results/T2I_READINESS/EXTERNAL_SCREEN_DECISION.md.
