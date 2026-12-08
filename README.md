@@ -143,3 +143,6 @@ Source-macro IoU: identity disk .613561, source-balanced pixel mean .709474, pix
 Decision: STOP_CLASS_COEFFICIENT_TRANSFER. Stage A frozen as per-instance reconstruction evidence only; A3 retained as mathematical comparator. Full GAN HOLD; no V14, repeat tuning, or further fit-only audit. No claim of validated source-independent generalization or cultural fidelity. Fresh source-disjoint envelope annotation is missing, and no further experiment is authorized by this result. Preserve private masks, coefficients and source IDs locally.
 
 See results/V13_STAGE_B/DECISION.md.
+
+## V13 research closure (2026-12-08)
+V13 Stage A is closed and A2 is frozen. The tested Stage B transfer is rejected; full GAN remains on hold. See results/V13_RESEARCH_CLOSURE.md for the evidence, limits and reopening conditions.
