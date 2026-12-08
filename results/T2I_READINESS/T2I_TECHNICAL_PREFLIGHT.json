@@ -1,0 +1,51 @@
+{
+  "status": "TECHNICAL_SMOKE_PASS_DATA_GATE_HOLD",
+  "scope": "unapproved draft captions, train-only real image input, random initialized models; no optimizer, no evaluation of generation quality",
+  "sources_verified": 48,
+  "by_category": {
+    "dekoratif": 12,
+    "fauna": 12,
+    "flora": 12,
+    "geometris": 12
+  },
+  "unique_normalized_draft_captions": 48,
+  "vocabulary_size": 122,
+  "max_tokens": 30,
+  "median_tokens": 20.5,
+  "batch_size": 8,
+  "image_shape": [
+    8,
+    3,
+    128,
+    128
+  ],
+  "valid_negatives_per_anchor": 6,
+  "gradient_tensors": {
+    "D": 14,
+    "E": 18,
+    "G": 54
+  },
+  "finite_losses": {
+    "D": 4.14866304397583,
+    "G": 2.0043177604675293
+  },
+  "fixed_noise_pixel_response": 0.08586760610342026,
+  "parameter_counts": {
+    "E": 238849,
+    "G": 3092835,
+    "D": 1804897
+  },
+  "text_only_input": true,
+  "external_class_input": false,
+  "optimizer_steps": 0,
+  "approved_data": 0,
+  "distillation_implemented": false,
+  "morphology_branch_integrated": false,
+  "gan_training": "HOLD",
+  "limitations": [
+    "Random-init technical graph test only, no semantic or efficiency claim",
+    "Cross-category negatives are a conservative proxy, not verified semantic equivalence",
+    "Draft vocabulary is not final approved training vocabulary",
+    "No model weights saved or user-visible synthetic images published"
+  ]
+}

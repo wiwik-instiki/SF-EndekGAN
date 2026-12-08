@@ -152,3 +152,6 @@ V13 Stage A is closed and A2 is frozen. The tested Stage B transfer is rejected;
 
 ## Conditional research reopening readiness (2026-12-08)
 Data preparation only: 296 unapproved caption drafts, 48 candidate training slots, 16 internal development slots, and 32 unfilled independent acquisition slots. No training authorized. V13 remains closed. See results/CONDITIONAL_READINESS/REOPENING_PROTOCOL.md. Private annotation queues are not published.
+
+## Text-to-image readiness smoke (2026-12-08)
+Train-only text-conditioned RGB forward/backward smoke passed, zero optimizer updates. 64-source private review pack prepared. Human review and new external sources pending; GAN training HOLD. See results/T2I_READINESS/DECISION.md.
