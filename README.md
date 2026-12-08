@@ -173,3 +173,6 @@ All 81 reserve candidates inspected; 79 match previous provisional groups and tw
 
 ## Targeted fauna acquisition (2026-12-08)
 Dataset Endek GAN downloaded and screened: 156 images, all 40x40; no confirmed independent fauna source. Two producer catalog leads require permission and source-lineage checks. No training. See results/T2I_READINESS/FAUNA_ACQUISITION_SUMMARY.json.
+
+## Primary dataset priority (2026-12-08)
+Original local EndekGAN dataset verified: 372 files, 370 unique sources, all already mapped to 296/37/37; 53 unique fauna. Local source is primary; external acquisition no longer the immediate development task. Proposed internal-only pilot amendment requires review and protocol release; current training gate HOLD. See results/T2I_READINESS/PRIMARY_DATASET_DECISION.md.

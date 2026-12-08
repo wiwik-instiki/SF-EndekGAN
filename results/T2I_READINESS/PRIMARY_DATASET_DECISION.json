@@ -1,0 +1,56 @@
+{
+  "status": "PRIMARY_LOCAL_DATASET_CONFIRMED",
+  "raw_file_counts": {
+    "flora": 148,
+    "fauna": 54,
+    "dekoratif": 112,
+    "geometris": 58
+  },
+  "raw_files": 372,
+  "unique_hashes": 370,
+  "exact_duplicate_extra_files": 2,
+  "all_raw_files_match_existing_source_hashes": true,
+  "metadata_rows": 370,
+  "metadata_md5_matches": 370,
+  "recorded_resolution_distribution": {
+    "512x512": 370
+  },
+  "nonempty_legacy_prompts": 370,
+  "split_counts": {
+    "train": 296,
+    "validation": 37,
+    "test": 37
+  },
+  "split_class_counts": {
+    "train": {
+      "flora": 118,
+      "fauna": 42,
+      "dekoratif": 90,
+      "geometris": 46
+    },
+    "validation": {
+      "flora": 14,
+      "fauna": 6,
+      "dekoratif": 11,
+      "geometris": 6
+    },
+    "test": {
+      "flora": 15,
+      "fauna": 5,
+      "dekoratif": 11,
+      "geometris": 6
+    }
+  },
+  "review_status": {
+    "PENDING": 370
+  },
+  "new_external_sources_from_local_dataset": 0,
+  "optimizer_steps": 0,
+  "decision": "Use existing local data as primary source. Stop external acquisition as the immediate development task. Proposed prospective amendment: allow a bounded internal-only RGB pilot after internal captions, rights, group lineage and protocol release; independent external evaluation remains optional follow-up unless required by final claims. Previous gate remains HOLD until amendment is approved and internal release conditions met.",
+  "limitations": [
+    "Metadata resolution recorded in legacy metadata and MD5 matched; not proof of native camera resolution.",
+    "Legacy expert-guided prompts are not independently confirmed image-specific captions.",
+    "Existing test split historically used, not new external or untouched evidence. Only bytes hashed for source identity, no test pixels inspected.",
+    "No change to historical data, split assignments, paper title or architecture."
+  ]
+}
