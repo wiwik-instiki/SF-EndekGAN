@@ -1,0 +1,26 @@
+{
+  "status": "HOLD",
+  "archive_sha256": "a010a92dd9efcc4d28f5f5cef1416ef8014d290b221e81823ad148ba5b170485",
+  "archive_bytes": 842257,
+  "crc": "PASS",
+  "images_screened": 156,
+  "resolution": [
+    40,
+    40
+  ],
+  "ambiguous_fauna_shortlist": 6,
+  "confirmed_fauna": 0,
+  "train_dhash_le8": 3,
+  "external_dhash_le8": 1,
+  "within_archive_dhash_le8": 2,
+  "candidate_producer_leads": 2,
+  "verified_independent_fauna": 0,
+  "official_test_pixels_opened": 0,
+  "optimizer_steps": 0,
+  "limitations": [
+    "AI visual review at native 40x40 with nearest-neighbor display; no reliable fine shape or full source provenance. Six ambiguous examples are not exhaustive biological classification.",
+    "dHash comparison against 296 existing train views and 414 prior external candidates; flags are screening, not proof of duplicate identity.",
+    "Upsampling is not new detail. Exclude archive from 128x128 primary independent evaluation unless originals and lineage can be verified; no record-ID matching to other CSV without evidence.",
+    "Two producer catalog leads, not acquired images or licensed research sources. No contact sent."
+  ]
+}
