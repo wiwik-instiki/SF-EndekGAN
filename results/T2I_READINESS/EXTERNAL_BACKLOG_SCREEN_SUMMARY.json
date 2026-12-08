@@ -1,0 +1,37 @@
+{
+  "status": "HOLD_INSUFFICIENT_INDEPENDENT_DESIGNS",
+  "backlog_screened": 81,
+  "hashes_verified": 81,
+  "matching_existing_groups": 79,
+  "possible_additional_group_photos": 2,
+  "possible_additional_groups": 1,
+  "unambiguous_fauna": 0,
+  "all_shortlist_screened": 124,
+  "provisional_groups_including_unresolved": 25,
+  "previous_groups": 24,
+  "woofnet_provisional_groups": 14,
+  "bali_provisional_groups": 11,
+  "minimum_shortfall_if_all_25_confirmed": 7,
+  "verified_independent_sources": 0,
+  "optimizer_steps": 0,
+  "group_size_distribution": {
+    "1": 11,
+    "6": 2,
+    "8": 3,
+    "16": 1,
+    "9": 2,
+    "14": 1,
+    "5": 2,
+    "7": 1,
+    "10": 1,
+    "2": 1
+  },
+  "limitations": [
+    "AI contact-sheet visual screening only; group assignment is provisional, not verified physical design provenance.",
+    "W14 may be W05 rotated or cropped, so no additional distinct group certified.",
+    "No unambiguous fauna seen in 124 prioritized photos; does not rule out fauna in unreviewed sources.",
+    "Group-level captions are not independently verified instance captions.",
+    "No additional training or test access."
+  ],
+  "decision": "STOP expanding within the screened phone subset; prioritize genuinely different physical fabrics, especially fauna, with source and rights evidence. Keep 32-source target and four-class scope; no fabricated approvals."
+}

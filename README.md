@@ -167,3 +167,6 @@ WoofNET: 400 nominal originals, 3200 derivatives, 354 source groups cross archiv
 
 ## External visual review (2026-12-08)
 43 candidate photos inspected and draft-captioned by AI; 24 provisional visual groups (13 WoofNET, 11 Bali). Apparent repeated fabric photographs escape dHash. No independent human approvals, final external sources or GAN training. See results/T2I_READINESS/EXTERNAL_VISUAL_REVIEW_SUMMARY.json. Original title and novelty gate unchanged.
+
+## External backlog visual screening (2026-12-08)
+All 81 reserve candidates inspected; 79 match previous provisional groups and two may represent one additional unresolved group. All 124 shortlisted photos now screened, at most 25 provisional groups under this screen, no unambiguous fauna or independent approvals. No GAN training. See results/T2I_READINESS/EXTERNAL_BACKLOG_SCREEN_SUMMARY.json.
