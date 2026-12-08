@@ -125,3 +125,11 @@ Both A3 failures are single-pixel digital artifacts at resolution64 with the pre
 A3 reduces interior/exterior maximum condition yet worsens contour anisotropy and shear. The matched arms change penalty scaling, sampling and aggregation simultaneously; cannot attribute outcome uniquely to tail risk. Fit-only one-seed post-hoc diagnostic; no independent or T2I claims. Retain A2 and A3 for mathematical investigation, no retraining or V14. Stage B HOLD pending defensible contour stability and generalization design.
 
 See results/V13_A2_A3_MATCHED/CONTOUR_DECOMPOSITION.md.
+
+## V13 final bounded audit (2026-12-08)
+
+Frozen checkpoints, zero optimizer updates. Sixteen additional sampling phases at each resolution, 51 fit-only targets per arm, 3264 checks total. A2 passes 816/816 at 64 and 816/816 at 128; A3 passes 814/816 and 816/816 respectively. Two A3 failures at 64 (one hole, one fragment). Median per-target minimum sampled curvature radius in 64-pixel units: A2 .71003, A3 .10086. Minimum across targets .20201 and .03205. Median half-nonlocal contour gap proxy 2.82023 and 2.17050 pixels, respectively. Curvature from periodic finite differences of analytic velocity at 4096 angles; gap proxy from 1024 samples excluding arc separations below perimeter/16. Neither is a certified reach bound. Finite phase audit cannot prove all phases. No independent validation or conditional generation claim.
+
+FINAL: freeze V13 A2 as primary feasibility candidate; retain A3 as mathematical comparator, reject A3 replacement. End repeated fit-only optimization and diagnostics; no V14 or retraining. Stage B full training HOLD; next milestone is a single locked source-disjoint generalization feasibility protocol using frozen design, with failure reported rather than iterative tuning on evaluation data. A2 is not yet a validated text-to-image generator. No private checkpoints or per-target rows exported.
+
+See results/V13_A2_A3_MATCHED/FINAL_DECISION.md.
