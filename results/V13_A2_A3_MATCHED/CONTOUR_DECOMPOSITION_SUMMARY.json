@@ -1,0 +1,362 @@
+{
+  "status": "COMPLETE",
+  "scope": "post-hoc fit-only frozen checkpoint analysis, no causal or global certificate",
+  "contour_samples": 4096,
+  "clearance_definition": "1024 contour samples, exclude geodesic arc separation < perimeter/16; proxy only",
+  "optimizer_steps": 0,
+  "summary": {
+    "a2": {
+      "tangent_min_median_across_targets": 0.4472934326231912,
+      "tangent_p01_median_across_targets": 0.49801607956842847,
+      "tangent_median_median_across_targets": 1.3659821967292634,
+      "tangent_p99_median_across_targets": 2.784600994471236,
+      "tangent_max_median_across_targets": 2.8610998617931824,
+      "normal_projected_min_median_across_targets": 0.2635320992260546,
+      "normal_projected_p01_median_across_targets": 0.26601649790099824,
+      "normal_projected_median_median_across_targets": 0.3658014670330945,
+      "normal_projected_p99_median_across_targets": 0.8051829496977876,
+      "normal_projected_max_median_across_targets": 0.8372294273082392,
+      "normal_vector_min_median_across_targets": 0.27522195039179587,
+      "normal_vector_p01_median_across_targets": 0.2790472969923959,
+      "normal_vector_median_median_across_targets": 0.4434854358025228,
+      "normal_vector_p99_median_across_targets": 1.0668783068418903,
+      "normal_vector_max_median_across_targets": 1.0978900333258614,
+      "abs_shear_min_median_across_targets": 6.651328099921416e-05,
+      "abs_shear_p01_median_across_targets": 0.004792796903699333,
+      "abs_shear_median_median_across_targets": 0.21205732528866217,
+      "abs_shear_p99_median_across_targets": 0.8643752667283332,
+      "abs_shear_max_median_across_targets": 0.9169007097503918,
+      "condition_min_median_across_targets": 1.2047830033200901,
+      "condition_p01_median_across_targets": 1.4196837567478082,
+      "condition_median_median_across_targets": 4.150673058670147,
+      "condition_p99_median_across_targets": 7.455478871646416,
+      "condition_max_median_across_targets": 7.867328656124761,
+      "anisotropy_mean_median_across_targets": 2.160570201405104,
+      "shear_mean_median_across_targets": 0.19786008869602364,
+      "shear_fraction_median_across_targets": 0.07908297602917513,
+      "clearance_proxy_px64_median_across_targets": 5.640465748230391,
+      "perimeter_median_across_targets": 4.937485414412537
+    },
+    "a3": {
+      "tangent_min_median_across_targets": 0.21572584975216202,
+      "tangent_p01_median_across_targets": 0.2619097840215019,
+      "tangent_median_median_across_targets": 1.4727725719691382,
+      "tangent_p99_median_across_targets": 3.323955125754194,
+      "tangent_max_median_across_targets": 3.429026933579443,
+      "normal_projected_min_median_across_targets": 0.20624776811133086,
+      "normal_projected_p01_median_across_targets": 0.209136120621961,
+      "normal_projected_median_median_across_targets": 0.32497420882302047,
+      "normal_projected_p99_median_across_targets": 1.4119665028676227,
+      "normal_projected_max_median_across_targets": 1.7993721421759643,
+      "normal_vector_min_median_across_targets": 0.22472880199878265,
+      "normal_vector_p01_median_across_targets": 0.24365960172091003,
+      "normal_vector_median_median_across_targets": 0.5964434872773574,
+      "normal_vector_p99_median_across_targets": 1.8806965167256933,
+      "normal_vector_max_median_across_targets": 1.9022518839723284,
+      "abs_shear_min_median_across_targets": 0.00014197580176400493,
+      "abs_shear_p01_median_across_targets": 0.01038528797757415,
+      "abs_shear_median_median_across_targets": 0.46987412864419975,
+      "abs_shear_p99_median_across_targets": 1.7573715579585336,
+      "abs_shear_max_median_across_targets": 1.7853003433947976,
+      "condition_min_median_across_targets": 1.2264957220523016,
+      "condition_p01_median_across_targets": 1.5698819087874372,
+      "condition_median_median_across_targets": 6.957787639771131,
+      "condition_p99_median_across_targets": 10.404594709481414,
+      "condition_max_median_across_targets": 10.76217398154607,
+      "anisotropy_mean_median_across_targets": 3.5152297865883377,
+      "shear_mean_median_across_targets": 1.2238992217774323,
+      "shear_fraction_median_across_targets": 0.2414059305481905,
+      "clearance_proxy_px64_median_across_targets": 4.3410021075615575,
+      "perimeter_median_across_targets": 5.327439136675319
+    }
+  },
+  "paired": {
+    "anisotropy_mean_a3_greater": 51,
+    "shear_mean_a3_greater": 51,
+    "clearance_proxy_px64_a3_greater": 4
+  },
+  "cases": {
+    "a2": [
+      {
+        "phase_checks": [
+          {
+            "res": 64,
+            "offset": [
+              -0.25,
+              0.25
+            ],
+            "components": 1,
+            "holes": 0,
+            "pass": true,
+            "border_touch": false,
+            "defects": []
+          },
+          {
+            "res": 128,
+            "offset": [
+              -0.25,
+              0.25
+            ],
+            "components": 1,
+            "holes": 0,
+            "pass": true,
+            "border_touch": false,
+            "defects": []
+          },
+          {
+            "res": 256,
+            "offset": [
+              -0.25,
+              0.25
+            ],
+            "components": 1,
+            "holes": 0,
+            "pass": true,
+            "border_touch": false,
+            "defects": []
+          },
+          {
+            "res": 512,
+            "offset": [
+              -0.25,
+              0.25
+            ],
+            "components": 1,
+            "holes": 0,
+            "pass": true,
+            "border_touch": false,
+            "defects": []
+          }
+        ],
+        "case": 1
+      },
+      {
+        "phase_checks": [
+          {
+            "res": 64,
+            "offset": [
+              0.25,
+              -0.25
+            ],
+            "components": 1,
+            "holes": 0,
+            "pass": true,
+            "border_touch": false,
+            "defects": []
+          },
+          {
+            "res": 128,
+            "offset": [
+              0.25,
+              -0.25
+            ],
+            "components": 1,
+            "holes": 0,
+            "pass": true,
+            "border_touch": false,
+            "defects": []
+          },
+          {
+            "res": 256,
+            "offset": [
+              0.25,
+              -0.25
+            ],
+            "components": 1,
+            "holes": 0,
+            "pass": true,
+            "border_touch": false,
+            "defects": []
+          },
+          {
+            "res": 512,
+            "offset": [
+              0.25,
+              -0.25
+            ],
+            "components": 1,
+            "holes": 0,
+            "pass": true,
+            "border_touch": false,
+            "defects": []
+          }
+        ],
+        "case": 2
+      }
+    ],
+    "a3": [
+      {
+        "phase_checks": [
+          {
+            "res": 64,
+            "offset": [
+              -0.25,
+              0.25
+            ],
+            "components": 1,
+            "holes": 1,
+            "pass": false,
+            "border_touch": false,
+            "defects": [
+              {
+                "kind": "hole",
+                "pixels": 1,
+                "nearest_contour_distance_px": 0.04260932648855648,
+                "tangent_stretch": 0.6796829633736734,
+                "normal_projected_stretch": 1.0026562320389811,
+                "shear": 0.880643863942897,
+                "condition": 2.9523513034999547
+              }
+            ]
+          },
+          {
+            "res": 128,
+            "offset": [
+              -0.25,
+              0.25
+            ],
+            "components": 1,
+            "holes": 0,
+            "pass": true,
+            "border_touch": false,
+            "defects": []
+          },
+          {
+            "res": 256,
+            "offset": [
+              -0.25,
+              0.25
+            ],
+            "components": 1,
+            "holes": 0,
+            "pass": true,
+            "border_touch": false,
+            "defects": []
+          },
+          {
+            "res": 512,
+            "offset": [
+              -0.25,
+              0.25
+            ],
+            "components": 1,
+            "holes": 0,
+            "pass": true,
+            "border_touch": false,
+            "defects": []
+          }
+        ],
+        "case": 1
+      },
+      {
+        "phase_checks": [
+          {
+            "res": 64,
+            "offset": [
+              0.25,
+              -0.25
+            ],
+            "components": 2,
+            "holes": 0,
+            "pass": false,
+            "border_touch": false,
+            "defects": [
+              {
+                "kind": "component",
+                "pixels": 1,
+                "nearest_contour_distance_px": 0.013598261473613062,
+                "tangent_stretch": 0.3664379405564204,
+                "normal_projected_stretch": 1.1713104047869236,
+                "shear": 1.746754372536115,
+                "condition": 10.523008754864954
+              }
+            ]
+          },
+          {
+            "res": 128,
+            "offset": [
+              0.25,
+              -0.25
+            ],
+            "components": 1,
+            "holes": 0,
+            "pass": true,
+            "border_touch": false,
+            "defects": []
+          },
+          {
+            "res": 256,
+            "offset": [
+              0.25,
+              -0.25
+            ],
+            "components": 1,
+            "holes": 0,
+            "pass": true,
+            "border_touch": false,
+            "defects": []
+          },
+          {
+            "res": 512,
+            "offset": [
+              0.25,
+              -0.25
+            ],
+            "components": 1,
+            "holes": 0,
+            "pass": true,
+            "border_touch": false,
+            "defects": []
+          }
+        ],
+        "case": 2
+      }
+    ]
+  },
+  "local_sampling": {
+    "scope": "post-hoc same physical neighborhood; dense sampling evidence, not continuous certificate",
+    "optimizer_steps": 0,
+    "rows": [
+      {
+        "arm": "a2",
+        "kind": "hole",
+        "coarse_center_logit": 0.04068314830879738,
+        "fine_patch_step_px": 0.03125,
+        "fine_center_expected_sign": false,
+        "fine_center_component_reaches_patch_edge": false,
+        "fine_center_component_points": 0,
+        "case": 1
+      },
+      {
+        "arm": "a3",
+        "kind": "hole",
+        "coarse_center_logit": -0.026055041444607574,
+        "fine_patch_step_px": 0.03125,
+        "fine_center_expected_sign": true,
+        "fine_center_component_reaches_patch_edge": true,
+        "fine_center_component_points": 2155,
+        "case": 1
+      },
+      {
+        "arm": "a2",
+        "kind": "component",
+        "coarse_center_logit": 0.11257806507152768,
+        "fine_patch_step_px": 0.03125,
+        "fine_center_expected_sign": true,
+        "fine_center_component_reaches_patch_edge": true,
+        "fine_center_component_points": 4773,
+        "case": 2
+      },
+      {
+        "arm": "a3",
+        "kind": "component",
+        "coarse_center_logit": 0.006618339113982685,
+        "fine_patch_step_px": 0.03125,
+        "fine_center_expected_sign": true,
+        "fine_center_component_reaches_patch_edge": true,
+        "fine_center_component_points": 1146,
+        "case": 2
+      }
+    ]
+  }
+}
