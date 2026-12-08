@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-08",
+  "scope": "External data acquisition for original SF-EndekGAN text-to-image goal; no architecture change",
+  "multimodal": {
+    "doi": "10.17632/52ffyj9x3c.1",
+    "file": "semantic_annotations-4.csv",
+    "sha256": "69e89bd21f6262d56e088316aa9d5adf0e2e7d2df21d6e7bfea25d04a1c433d2",
+    "bytes": 499520,
+    "rows": 102,
+    "annotated_status": 100,
+    "pending_status": 2,
+    "nonempty_nonunknown_source_url": 13,
+    "record_license": "Research use",
+    "repository_license": "CC BY 4.0",
+    "image_pairs_verified": 0
+  },
+  "bali": {
+    "doi": "10.17632/nc54kz78wp.1",
+    "file": "336 bali motifs.json",
+    "sha256": "a6bbeb21f1ffbbaa291c06b4119393b5655a87af5a1be9dfbd8a9f4d32f87f72",
+    "bytes": 77595,
+    "metadata_rows": 57,
+    "endek_rows": 16,
+    "endek_categories": {
+      "flora": 14,
+      "figurative": 1,
+      "fauna": 1
+    },
+    "image_files_verified": 0
+  },
+  "woofnet": {
+    "doi": "10.17632/bfc856t5mf.1",
+    "expected_bytes": 51708470,
+    "expected_sha256": "f28489b57dc1ef163d682ebfaf7dc3924e802890d18f0f7f8221ddf7f42f41e9",
+    "download": "invoked through normal browser; completion not verified",
+    "caveat": "originals and augmentations mixed; online source rights and design lineage require verification"
+  },
+  "download_status": "Two verified metadata files; two partial Chrome downloads observed; Mendeley site-specific multiple-download permission allowed to retrieve public files. No complete image archive verified.",
+  "external_independent_slots_verified": 0,
+  "review_exports": 0,
+  "optimizer_steps": 0,
+  "gan": "HOLD",
+  "decision": "Prioritize Endek-only RGB source images and matched instance-specific text, never count augmented variants as independent. Resolve source URL/rights discrepancy and independent review; exclude non-Endek textile types. No V14 or new fit-only experiments."
+}

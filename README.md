@@ -158,3 +158,6 @@ Train-only text-conditioned RGB forward/backward smoke passed, zero optimizer up
 
 ## T2I independent validation gate (2026-12-08)
 Automatic preliminary validation checker executed: zero reviewer exports, 48 training and 16 development candidates pending two independent reviews, 32 external slots with zero complete metadata. Data gate HOLD, no optimizer updates. See results/T2I_READINESS/VALIDATION_HANDOFF.md and VALIDATION_GATE.json. No private review records exported.
+
+## External acquisition update (2026-12-08)
+Two public metadata files verified against repository SHA-256. Multimodal CSV contains 102 records, Bali JSON contains 57 records including 16 Endek records; image archives not yet verified. No independent data approval or training. See results/T2I_READINESS/EXTERNAL_ACQUISITION_STATUS.json.
