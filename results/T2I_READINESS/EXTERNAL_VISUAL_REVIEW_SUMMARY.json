@@ -1,0 +1,39 @@
+{
+  "status": "HOLD",
+  "images_visually_screened": 43,
+  "hashes_verified": 43,
+  "ai_caption_drafts": 43,
+  "provisional_visual_groups": 24,
+  "woofnet_groups": 13,
+  "bali_groups": 11,
+  "woofnet_group_sizes": {
+    "2": 4,
+    "4": 5,
+    "1": 4
+  },
+  "visual_category_drafts": {
+    "figuratif": 1,
+    "flora": 7,
+    "geometris": 15,
+    "dekoratif": 20
+  },
+  "visual_decisions": {
+    "HOLD_CATEGORY": 1,
+    "CANDIDATE": 5,
+    "HOLD_CATEGORY_CONFLICT": 5,
+    "HOLD_GROUP": 24,
+    "HOLD_CROP": 4,
+    "HOLD_TEXTILE_TYPE_GROUP": 4
+  },
+  "reviewers_approved": 0,
+  "independent_external_sources": 0,
+  "official_test_pixels_opened": 0,
+  "optimizer_steps": 0,
+  "minimum_additional_groups_if_all_24_confirmed": 8,
+  "limitations": [
+    "One AI visual screen using contact sheets, not two independent human reviews. Provisional groups may be merged or split after provenance checks.",
+    "Phone photographs often include background, folded cloth and perspective distortion; need approved textile-only ROI. Songket label needs textile-type confirmation.",
+    "No unambiguous fauna in first-review draft set. Labels and captions are provisional; category conflicts not overwritten.",
+    "Do not train on candidate external photos/captions or use them for model selection. External evaluation remains sealed after final independent verification."
+  ]
+}

@@ -164,3 +164,6 @@ Two public metadata files verified against repository SHA-256. Multimodal CSV co
 
 ## External image screening and source grouping (2026-12-08)
 WoofNET: 400 nominal originals, 3200 derivatives, 354 source groups cross archive splits. Bali: 14 unique Endek candidate image keys. 414 screened candidates, 124 shortlisted, 43 prioritized for review. Zero approved external pairs. GAN HOLD; original scope and novelty gate retained. See results/T2I_READINESS/EXTERNAL_SCREEN_DECISION.md.
+
+## External visual review (2026-12-08)
+43 candidate photos inspected and draft-captioned by AI; 24 provisional visual groups (13 WoofNET, 11 Bali). Apparent repeated fabric photographs escape dHash. No independent human approvals, final external sources or GAN training. See results/T2I_READINESS/EXTERNAL_VISUAL_REVIEW_SUMMARY.json. Original title and novelty gate unchanged.
