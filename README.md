@@ -1,4 +1,7 @@
 # SF-EndekGAN
+
+**Current scope lock (2026-12-08):** SF-EndekGAN remains a text-to-image GAN for Balinese Endek textile motifs. V13 is archived auxiliary morphology evidence only; no title change, no V14, no fit-only retraining. Data readiness and verified semantic conditioning precede a bounded RGB GAN pilot. See results/T2I_SCOPE_LOCK.md.
+
 Research in progress: controllable text-to-image generation of Balinese Endek motifs using factorized semantic conditioning, learned structure, palette composition and adversarial refinement.
 
 ## Status (2026-12-03)
