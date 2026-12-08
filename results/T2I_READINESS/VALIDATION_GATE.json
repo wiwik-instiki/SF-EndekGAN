@@ -1,0 +1,35 @@
+{
+  "status": "HOLD",
+  "scope": "automatic preliminary consistency checker; not expert approval or training authorization",
+  "review_exports": 0,
+  "internal": {
+    "train": {
+      "candidates": 48,
+      "states": {
+        "PENDING_TWO_REVIEWS": 48
+      },
+      "provenance_fields_complete": 0
+    },
+    "development": {
+      "candidates": 16,
+      "states": {
+        "PENDING_TWO_REVIEWS": 16
+      },
+      "provenance_fields_complete": 0
+    }
+  },
+  "external": {
+    "slots": 32,
+    "metadata_complete": 0,
+    "independence_verified_by_this_script": 0
+  },
+  "cross_split_design_group_collisions": 0,
+  "errors": [],
+  "optimizer_steps": 0,
+  "manual_release_requirements": [
+    "Independent caption and same-instance ROI adjudication; verified rights and physical fabric/design lineage",
+    "Normalized 64x64 masks and topology check after rasterization; exclusion accounting",
+    "New external source images and independent reviews verified by custodian; resolve or quarantine flagged duplicate pair",
+    "Freeze approved data manifest, signed experimental protocol and evaluator access before GPU authorization"
+  ]
+}

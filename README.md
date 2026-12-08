@@ -155,3 +155,6 @@ Data preparation only: 296 unapproved caption drafts, 48 candidate training slot
 
 ## Text-to-image readiness smoke (2026-12-08)
 Train-only text-conditioned RGB forward/backward smoke passed, zero optimizer updates. 64-source private review pack prepared. Human review and new external sources pending; GAN training HOLD. See results/T2I_READINESS/DECISION.md.
+
+## T2I independent validation gate (2026-12-08)
+Automatic preliminary validation checker executed: zero reviewer exports, 48 training and 16 development candidates pending two independent reviews, 32 external slots with zero complete metadata. Data gate HOLD, no optimizer updates. See results/T2I_READINESS/VALIDATION_HANDOFF.md and VALIDATION_GATE.json. No private review records exported.
