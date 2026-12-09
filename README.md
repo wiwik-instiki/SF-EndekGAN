@@ -229,3 +229,6 @@ All 16 source/alternative pairs visually assessed by AI before any generated out
 
 ## Technical-only inference launch (2026-12-09)
 User authorized separate 512-image technical-only inference using four verified final checkpoints. Private Tesla T4 notebook submitted, canonical worker RUNNING at 16:35 WIB. No new optimizer updates or semantic scoring; output count not yet verified. Alternate-slug duplicate remained QUEUED following initial title/id mismatch; no further submissions. See results/T2I_READINESS/RGB_TECHNICAL_ONLY_EXECUTION_RECEIPT.json.
+
+## Technical-only inference results (2026-12-09)
+512 images generated on Tesla T4 using frozen checkpoints; NPZ hash and independent CPU metric recalculation verified. No new optimizer steps. D-C palette and structure co-gates failed; diversity co-gate passed; semantic HOLD. STOP promotion of proposed D under locked criteria; no retraining or retroactive threshold change. See results/T2I_READINESS/RGB_TECHNICAL_ONLY_FINAL_SUMMARY.json.

@@ -1,6 +1,6 @@
 {
   ".gitignore": "0de46788bee6bbe92bddeeac7c1e6995c56b8b653da8d5e7d6e2a3e5767623f9",
-  "README.md": "1b51509649ad70073af3f10448f80509ca48dd7b90ef9423306880d06c287b8f",
+  "README.md": "2aead96d7c79a426aa322a77942ead512df994ee8c5ac10540478a3aeb72aac2",
   "results/CROSS_SPLIT_TRANSFORM_SUMMARY.json": "7e7ce2ce3cae7754981fdb4d6e0a457c29f0e3f83e6f4755bdb210110b0c2374",
   "results/DATA_INTEGRITY_AUDIT.json": "5ce497566f735edc118e7f5d9bf5b6ab368ab04e8a91da9be6c2649b8e83bce1",
   "results/DUAL_PATH_SMOKE.json": "4c82e0324cf7fcc0d369cf29777c5ea6ecacfec8c1cd8e4c9884828a5486cbd0",
@@ -1369,5 +1369,6 @@
   "src/role_alignment_pilot/score_rgb_exploratory_independent.py": "c1e5f2be5630dc614bbec26cd844727aa55beb6ee9993a2e92fb0ef79f58bf2c",
   "results/T2I_READINESS/RGB_AI_VISUAL_PAIR_REVIEW_RECEIPT.json": "9f6fd6d32eaee123c1f3ee3f6587e7e5cd242fd5a9b9fc64c10f6e0fe6624e27",
   "results/T2I_READINESS/RGB_TECHNICAL_ONLY_EXECUTION_RECEIPT.json": "0df96bcc20211cc99f6c32c477771a22584251cba94a2260e65231f4ea8b9c12",
-  "src/role_alignment_pilot/run_rgb_technical_only_inference.py": "28984db21ecc2601d3ae666b80d03f27de5bbe71376c80a07e03b5a4e187cdd8"
+  "src/role_alignment_pilot/run_rgb_technical_only_inference.py": "28984db21ecc2601d3ae666b80d03f27de5bbe71376c80a07e03b5a4e187cdd8",
+  "results/T2I_READINESS/RGB_TECHNICAL_ONLY_FINAL_SUMMARY.json": "fef6a25f5f8b47b3215fb59beddd327065da22ba2391b6f319f09d1d0011ab41"
 }

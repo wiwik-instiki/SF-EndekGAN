@@ -1,0 +1,75 @@
+{
+  "status": "TECHNICAL_INFERENCE_COMPLETE_VERIFIED",
+  "decision": "STOP_PROMOTION_PROPOSED_D_LOCKED_TECHNICAL_CO_GATES_FAILED",
+  "approval_sha256": "85be1c2e108d598e0f82dde9a95c2069d7aeceaa1d1bf8f00e18157963cf1aa1",
+  "training_release_sha256": "e366ef8c9bcf829c310f85bbea1428ab735e29ac07165ca2ca6c07e77081e164",
+  "design_sha256": "1acddd6edf56a1245039cd085441b97ca351913d185f5dc3857bfcb6b7d3eca9",
+  "generated_sha256": "ff8cebd405d7a9f31264782866be907c61f9fc87d12f68bd52fbc295f327a31d",
+  "generation_receipt_sha256": "b995241ac812a63fe48b9b34a5bbdfb05198a8e82aebf6e273da233f18dae04d",
+  "total_images": 512,
+  "eligible_sources": 15,
+  "device": "Tesla T4",
+  "torch": "2.11.0+cu130",
+  "optimizer_steps": 0,
+  "independent_cpu_recalculation_match": true,
+  "metrics": {
+    "A": {
+      "palette_tv_error": 0.6289215167813541,
+      "structure_error": 5.7334226435387385e-05,
+      "low_chroma_pair_fraction": 0.0,
+      "pixel_l1_diversity_proxy": 0.020370159273833233,
+      "eligible_sources": 15
+    },
+    "B": {
+      "palette_tv_error": 0.5590309854582005,
+      "structure_error": 0.0003533229737041746,
+      "low_chroma_pair_fraction": 0.0,
+      "pixel_l1_diversity_proxy": 0.035593866003364776,
+      "eligible_sources": 15
+    },
+    "C": {
+      "palette_tv_error": 0.5802082118948372,
+      "structure_error": 0.0005334316375181886,
+      "low_chroma_pair_fraction": 0.0,
+      "pixel_l1_diversity_proxy": 0.03147405778141063,
+      "eligible_sources": 15
+    },
+    "D": {
+      "palette_tv_error": 0.6117304725653984,
+      "structure_error": 0.0003705711825034648,
+      "low_chroma_pair_fraction": 0.0,
+      "pixel_l1_diversity_proxy": 0.028874115123208567,
+      "eligible_sources": 15
+    }
+  },
+  "D_vs_C_locked_gates": {
+    "palette": {
+      "observed_absolute_reduction": -0.031522260670561186,
+      "required_minimum": 0.05,
+      "result": "FAIL"
+    },
+    "structure": {
+      "observed_absolute_reduction": 0.00016286045501472384,
+      "required_minimum": 0.02,
+      "result": "FAIL",
+      "control_floor": 0.0005334316375181886,
+      "threshold_reachable_from_control": false
+    },
+    "diversity": {
+      "relative_drop": 0.08260589328070862,
+      "allowed_maximum": 0.1,
+      "result": "PASS"
+    },
+    "semantic": {
+      "result": "HOLD_NOT_MEASURED"
+    }
+  },
+  "no_retraining": true,
+  "semantic_evaluation": "HOLD",
+  "generated_images_visually_inspected": false,
+  "limitations": [
+    "Internal exploratory single-seed assessment only.",
+    "Tiny structure error may arise from weak response to text editing; not proof of morphology preservation. Control C is already below required absolute reduction, so structure gate is unattainable as locked; report failure without retrospective threshold change.",
+    "Palette TV measures dominant-channel proportions, not cultural color fidelity. Diversity is pixel-L1 proxy. No claims of novelty, generalization, or semantic superiority."
+  ]
+}
