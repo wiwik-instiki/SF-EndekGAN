@@ -232,3 +232,6 @@ User authorized separate 512-image technical-only inference using four verified 
 
 ## Technical-only inference results (2026-12-09)
 512 images generated on Tesla T4 using frozen checkpoints; NPZ hash and independent CPU metric recalculation verified. No new optimizer steps. D-C palette and structure co-gates failed; diversity co-gate passed; semantic HOLD. STOP promotion of proposed D under locked criteria; no retraining or retroactive threshold change. See results/T2I_READINESS/RGB_TECHNICAL_ONLY_FINAL_SUMMARY.json.
+
+## Full-source scale-up comparison (2026-12-09)
+Registered 370 primary sources, 570 external image candidates and 102 external metadata-only records. One flagged primary training image quarantined; 295 primary train, 37 fixed development, 37 historical test sealed. Five compatible Bali Endek visual-caption candidates added (300 pooled train). WoofNET, low-resolution and unpaired metadata reserves not blindly merged. Private Kaggle A-D primary vs pooled comparison submitted (8 runs, seed 42, 1200 updates per run). Worker RUNNING at 16:58 WIB; no verified outcomes yet. See results/T2I_READINESS/MAIN_DATASET_INTEGRATION_SUMMARY.json and RGB_MAIN_COMBINED_LAUNCH_RECEIPT.json.

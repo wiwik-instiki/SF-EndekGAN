@@ -1,0 +1,21 @@
+{
+  "status": "MAIN_COMPARISON_SUBMITTED",
+  "contract_sha256": "5a21ec67e7a7688df1bcde77d3a806a872ac4bb2b486702378b52e8cd81062a5",
+  "bundle_sha256": "5f4948813e6db3049ec5440284bd276e3dac4b58c2f2d8404810d0546101c7b6",
+  "primary_train": 295,
+  "pooled_train": 300,
+  "development": 37,
+  "test_sealed": 37,
+  "target_runs": 8,
+  "target_updates": 9600,
+  "dataset_uploaded": true,
+  "kernel_submitted": true,
+  "kernel_status": "niluhwiwiksrirahayu/sf-endekgan-main-combined-comparison has status \"KernelWorkerStatus.RUNNING\"",
+  "last_checked": "2026-12-09T16:58:45+07:00",
+  "limits": [
+    "Only five compatible external visual-caption candidates added.",
+    "8 runs at one seed, identical update budget; development diagnostic only.",
+    "No official test, independent semantic evaluation or novelty/generalization claim.",
+    "Actual training updates and metric improvements not yet verified."
+  ]
+}

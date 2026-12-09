@@ -1,0 +1,51 @@
+{
+  "status": "FULL_DATA_REGISTRY_AND_PROSPECTIVE_COMPARISON_PREPARED",
+  "primary_total": 370,
+  "primary_train_original": 296,
+  "primary_train_usable": 295,
+  "primary_quarantined": 1,
+  "development": 37,
+  "test_sealed": 37,
+  "external_image_candidates": 570,
+  "external_metadata_only": 102,
+  "registry_rows": 1042,
+  "external_added": 5,
+  "pooled_train": 300,
+  "external_added_by_dataset": {
+    "Bali2026": 5
+  },
+  "dispositions": {
+    "PRIMARY_TRAIN": 295,
+    "QUARANTINE": 1,
+    "DEVELOPMENT": 37,
+    "SEALED_HISTORICAL_TEST": 37,
+    "RESERVE_NOT_MERGED": 409,
+    "AUXILIARY_TRAIN": 5,
+    "RESERVE_LOW_RES_UNPAIRED": 156,
+    "METADATA_ONLY": 102
+  },
+  "development_caption_provenance": {
+    "WEAK_CATEGORY_ONLY_LAYOUT_UNSPECIFIED": 21,
+    "AI_TECHNICAL_VISUAL_DRAFT": 16
+  },
+  "eligible_development": 36,
+  "licenses": {
+    "WoofNET": "10.17632/bfc856t5mf.1 CC BY 4.0 repository (internet third-party rights unresolved)",
+    "Bali2026": "10.17632/nc54kz78wp.1 CC BY 4.0",
+    "EndekGAN40": "10.17632/9jwns77cg5.1 CC BY 4.0",
+    "EndekMultimodalV1": "10.17632/52ffyj9x3c.1 CC BY 4.0 repository; record-level Research use"
+  },
+  "limits": [
+    "Only compatible documented Endek images selected; not every archive row is a usable pair.",
+    "Original/augmentation siblings not counted as independent.",
+    "No official test pixels opened; prior cross-split flag excluded. Physical fabric lineage remains unverified.",
+    "Development captions partly weak; technical-only exploratory metrics, no novelty/generalization.",
+    "The five existing Bali visual candidates are selected without outcome access; no external claim."
+  ],
+  "sha256": {
+    "PRIMARY_TRAIN_PRIVATE.json": "7e8eed7e8041da2371d0d4fe0be021a72fd1882dc82fdee9b5ee9b120e002c7d",
+    "POOLED_TRAIN_PRIVATE.json": "9c27095fb64b83a66144ac82938bd13d89b0c2e33fbeaddf485bfee37e65afff",
+    "DEVELOPMENT_PRIVATE.json": "a3d2322c74f6f738e6a29716357ac963ae397e7d2b19efbfe9075ad788c013c1",
+    "DATASET_REGISTRY_PRIVATE.csv": "37e9392b7272f5e67833afe25d1fb387b135135b5cfc377dcceec4bbb1e4cbad"
+  }
+}

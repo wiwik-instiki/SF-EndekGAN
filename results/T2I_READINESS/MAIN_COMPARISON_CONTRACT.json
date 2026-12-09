@@ -1,0 +1,50 @@
+{
+  "status": "APPROVED_INTERNAL_SCALEUP_COMPARISON",
+  "user_instruction": "GO untuk eksperimen utama SF-EndekGAN menggunakan seluruh dataset. STOP menggunakan hasil 48 gambar sebagai dasar keputusan final paper. Tambahkan semua dataset Mendeley yang kompatibel dan bandingkan evaluasi.",
+  "date": "2026-12-09",
+  "scope": "First scale-up diagnostic, primary vs pooled, A-D, one seed. No final paper claims; no official test. Historical 48-source pilot remains closed.",
+  "seed": 42,
+  "arms": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "steps_per_run": 1200,
+  "max_updates": 9600,
+  "batch_sources": 8,
+  "max_session_seconds": 6900,
+  "noise_ids": [
+    42,
+    123,
+    2025,
+    3407
+  ],
+  "test_access": false,
+  "semantic_evaluation": "HOLD",
+  "manifest_sha256": {
+    "PRIMARY_TRAIN_PRIVATE.json": "7e8eed7e8041da2371d0d4fe0be021a72fd1882dc82fdee9b5ee9b120e002c7d",
+    "POOLED_TRAIN_PRIVATE.json": "9c27095fb64b83a66144ac82938bd13d89b0c2e33fbeaddf485bfee37e65afff",
+    "DEVELOPMENT_PRIVATE.json": "a3d2322c74f6f738e6a29716357ac963ae397e7d2b19efbfe9075ad788c013c1"
+  },
+  "code_sha256": {
+    "sf_endekgan_candidate.py": "7dba530b9bd4e93b1fd1a7c1c661dfc8dc4220a1be948c7f99d2357559655ec4",
+    "sf_endekgan_role_alignment.py": "ae0bc3e3d2c26bf82115b64638647d49a50ff893fd9d9ea5b1d713b3ec78dbda",
+    "independent_rgb_evaluator.py": "886faa3b2f7898856dfdec964975f5e87376e2241e43f454564f8b188972c09b",
+    "run_main_combined_comparison.py": "040e9ca72987d563c728711cc24e3aee71101e210bf763f0fee238b0398466d2"
+  },
+  "primary_training_count": 295,
+  "pooled_training_count": 300,
+  "development_count": 37,
+  "test_sealed": 37,
+  "sampling": "Every source sampled via deterministic shuffled cycles. Identical 1200 updates per arm and primary-only vocabulary. Compare paired data regimes on same development prompts; not a statistically powered three-seed final experiment.",
+  "metrics": "Existing independent RGB evaluator unchanged. Report absolute differences, no retrospective gate changes. No independent semantic scoring.",
+  "data_permission_basis": "User directed full primary dataset experiment in existing private research workflow; prior user attested project dataset rights for private Kaggle, not independent legal audit. External Bali CC BY 4.0 attribution.",
+  "limitations": [
+    "Only compatible documented Endek images selected; not every archive row is a usable pair.",
+    "Original/augmentation siblings not counted as independent.",
+    "No official test pixels opened; prior cross-split flag excluded. Physical fabric lineage remains unverified.",
+    "Development captions partly weak; technical-only exploratory metrics, no novelty/generalization.",
+    "The five existing Bali visual candidates are selected without outcome access; no external claim."
+  ]
+}
