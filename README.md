@@ -250,3 +250,6 @@ Prepared local-only runner, manifests and matched contract: 971 auxiliary covera
 
 ## Auxiliary synthetic runtime check (2026-12-09)
 CPU component smoke test passed on synthetic data: three paired updates including replay, finite losses and gradients, phase-2 sampler agreement, exact checkpoint-resume generator and loss reproduction, and RGB 128x128 inference. No research pixels or model updates, no GPU runtime claim. Full auxiliary execution remains staged, subject to data provenance/rights and explicit release. See results/T2I_READINESS/AUXILIARY_SYNTHETIC_CPU_RECEIPT.json.
+
+## Local GPU execution fallback (2026-12-09)
+Kaggle version 2 remained queued; the matched 295/300 comparison was launched on RTX 3070 Ti using the existing CUDA environment and separate local execution contract. At least 200 optimizer iterations persisted, full 295 primary-source coverage in Arm A. No new Kaggle submission; no architecture change or auxiliary training. Initial detached launch did not persist; direct launch verified. Do not combine metrics across hardware executions. See results/T2I_READINESS/LOCAL_GPU_BALANCED_EXECUTION_RECEIPT.json.

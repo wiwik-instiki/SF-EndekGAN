@@ -1,0 +1,22 @@
+{
+  "status": "LOCAL_GPU_RUNNING_CHECKPOINT_PROGRESS_VERIFIED",
+  "contract_sha256": "1753f14936db62506bc224135e3fc87ae866634725eab281d0485e7c036512af",
+  "local_fallback_of": "a38141c2f4ee18f8b6f84e9ac046ce961f9e01badee08bbc3b8f160a9e076d06",
+  "runner_sha256": "282151a5e1678f4a593dba3d49028fe16bbc20cdf310ac3725e1f8de7aac8a56",
+  "target_runs": 8,
+  "target_updates": 9600,
+  "primary": 295,
+  "pooled": 300,
+  "device": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+  "auxiliary_execution": false,
+  "cloud_submission": false,
+  "note": "GPU fallback while canonical Kaggle version 2 remains queued. Preserve both identities; no new Kaggle job.",
+  "persisted_updates": 400,
+  "completed_runs": [],
+  "gpu_update_seconds": 47.511999999966065,
+  "last_checked": "2026-12-09T18:17:44+07:00",
+  "torch": "2.3.1+cu121",
+  "gpu_observed": "989 MiB, 41% utilization at 18:17:44",
+  "kaggle_last_status": "QUEUED",
+  "execution_note": "Initial detached launch exited without output; direct execution then verified at checkpoint 200 or later. Local fallback uses same data and design, separate device and contract. No auxiliary cloud upload or new Kaggle job."
+}
