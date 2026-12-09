@@ -1,6 +1,6 @@
 {
   ".gitignore": "0de46788bee6bbe92bddeeac7c1e6995c56b8b653da8d5e7d6e2a3e5767623f9",
-  "README.md": "f3680941222e8cf2a5c8bd3c42134ca234938c2ff71edb6b015baa70ca9895d4",
+  "README.md": "ee2e9a950b3bec22182c61be298b4cfe5cce5f7b880009cad0d557cd84c81be4",
   "results/CROSS_SPLIT_TRANSFORM_SUMMARY.json": "7e7ce2ce3cae7754981fdb4d6e0a457c29f0e3f83e6f4755bdb210110b0c2374",
   "results/DATA_INTEGRITY_AUDIT.json": "5ce497566f735edc118e7f5d9bf5b6ab368ab04e8a91da9be6c2649b8e83bce1",
   "results/DUAL_PATH_SMOKE.json": "4c82e0324cf7fcc0d369cf29777c5ea6ecacfec8c1cd8e4c9884828a5486cbd0",
@@ -1386,5 +1386,6 @@
   "src/role_alignment_pilot/prepare_full_catalog_auxiliary.py": "8f55f77aca57008f991eca3ee9aaaad97c739c5afaa6018e09516790655df9ad",
   "results/T2I_READINESS/AUXILIARY_COMPARISON_CONTRACT.json": "4e8e8ccb516a714c05960fdd000a75affa464b63c20786a786c0b08dfb57e276",
   "results/T2I_READINESS/AUXILIARY_STAGE_RECEIPT.json": "1deaaf966917cb92f37ebd0caaa1b2e3dab1c3ad98f298dbc737e48ced549675",
-  "src/role_alignment_pilot/run_auxiliary_comparison.py": "05a94d383efaf2c898e9f7230f8b7023319823a7dd72c3aa8b41b373e4a025df"
+  "src/role_alignment_pilot/run_auxiliary_comparison.py": "05a94d383efaf2c898e9f7230f8b7023319823a7dd72c3aa8b41b373e4a025df",
+  "results/T2I_READINESS/AUXILIARY_SYNTHETIC_CPU_RECEIPT.json": "c5a71fcdf20d19dec84e869cdc8a3e8ce08a94dc7513e34e329921cf2b91b2b3"
 }

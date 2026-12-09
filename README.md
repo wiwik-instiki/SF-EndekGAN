@@ -247,3 +247,6 @@ Prepared 4,422 unique image records with measured RGB palette targets and explic
 
 ## Auxiliary matched comparison staged (2026-12-09)
 Prepared local-only runner, manifests and matched contract: 971 auxiliary coverage updates on 4,422 views + 1,200 Endek fine-tuning updates versus 2,171 matched Endek-only updates, all A-D, seed 42. Common training-only vocabulary removes auxiliary OOV; identical phase-2 sampler seed. Syntax and schedule checked; no GPU execution or cloud upload. Existing version 2 remains queued at 17:33 WIB. Weak labels, mixed textiles and third-party provenance limit auxiliary release; no performance claims.
+
+## Auxiliary synthetic runtime check (2026-12-09)
+CPU component smoke test passed on synthetic data: three paired updates including replay, finite losses and gradients, phase-2 sampler agreement, exact checkpoint-resume generator and loss reproduction, and RGB 128x128 inference. No research pixels or model updates, no GPU runtime claim. Full auxiliary execution remains staged, subject to data provenance/rights and explicit release. See results/T2I_READINESS/AUXILIARY_SYNTHETIC_CPU_RECEIPT.json.

@@ -1,0 +1,22 @@
+{
+  "status": "SYNTHETIC_CPU_SMOKE_PASS",
+  "contract_sha256": "4e8e8ccb516a714c05960fdd000a75affa464b63c20786a786c0b08dfb57e276",
+  "runner_sha256": "05a94d383efaf2c898e9f7230f8b7023319823a7dd72c3aa8b41b373e4a025df",
+  "torch": "2.3.1+cpu",
+  "device": "CPU",
+  "synthetic_paired_updates": 3,
+  "research_optimizer_steps": 0,
+  "research_pixels_loaded": 0,
+  "phase2_sampler_seed": 43,
+  "cross_class_negatives_per_row": 12,
+  "checkpoint_resume_generator_max_abs_diff": 0.0,
+  "checkpoint_resume_loss_max_abs_diff": 0.0,
+  "synthetic_inference_shape": [
+    4,
+    3,
+    128,
+    128
+  ],
+  "gpu_runtime_verified": false,
+  "limitations": "Synthetic component integration test only, not execution of full auxiliary runner or performance evidence. No dataset upload or execution authorization created."
+}
