@@ -256,3 +256,6 @@ Kaggle version 2 remained queued; the matched 295/300 comparison was launched on
 
 ## GPU execution restriction (2026-12-09)
 User instructed Kaggle GPU only, account niluhwiwiksrirahayu. Local training terminated and verified stopped at 18:19 WIB; 1,200 updates persisted but zero complete evaluation runs. Local artifacts are preserved separately and excluded from the main Kaggle comparison. No local resume, no duplicate submission. Kaggle version 2 remains queued.
+
+## Completed matched local comparison (2026-12-09)
+All eight local RTX 3070 Ti runs completed, 9,600 updates, 2,368 generated images. Eight checkpoint and NPZ hashes verified; CPU metric recalculation reproduced recorded values. Pooled Arm D vs primary Arm D: palette TV error worsened 7.75%, structure error decreased 15.48%, pixel diversity proxy increased 54.37%. Fixed 64-image qualitative panel shows noisy texture outputs, weak response to edited prompts and weak class distinction; no semantic success claim. Full 4,422-view auxiliary training not performed; test set unopened. Local GPU was resumed at user direction after earlier Kaggle-only restriction. Do not combine results with queued Kaggle run. No further training or architecture changes under this contract. See results/T2I_READINESS/VERIFIED_LOCAL_COMPARISON_SUMMARY.json.

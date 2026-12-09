@@ -1,0 +1,253 @@
+{
+  "status": "COMPLETE_VERIFIED_LOCAL_GPU_COMPARISON",
+  "release_sha256": "1753f14936db62506bc224135e3fc87ae866634725eab281d0485e7c036512af",
+  "device": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+  "torch": "2.3.1+cu121",
+  "completed_runs": 8,
+  "updates": 9600,
+  "generated_images": 2368,
+  "gpu_update_seconds": 1124.3219999999856,
+  "max_metric_recalculation_abs_diff": 0,
+  "checkpoint_hashes_verified": 8,
+  "generated_hashes_verified": 8,
+  "finite_checkpoint_tensors": true,
+  "metrics": {
+    "primary": {
+      "A": {
+        "palette_tv_error": 0.5422864464431899,
+        "structure_error": 0.0010432589763888272,
+        "low_chroma_pair_fraction": 0.0,
+        "pixel_l1_diversity_proxy": 0.006410749990569612,
+        "eligible_sources": 36
+      },
+      "B": {
+        "palette_tv_error": 0.5711302452820934,
+        "structure_error": 0.00019925348830602936,
+        "low_chroma_pair_fraction": 0.0,
+        "pixel_l1_diversity_proxy": 0.003143760323110335,
+        "eligible_sources": 36
+      },
+      "C": {
+        "palette_tv_error": 0.6323715736978532,
+        "structure_error": 0.0002166416965643621,
+        "low_chroma_pair_fraction": 0.0,
+        "pixel_l1_diversity_proxy": 0.008081063133158435,
+        "eligible_sources": 36
+      },
+      "D": {
+        "palette_tv_error": 0.5557058868827036,
+        "structure_error": 0.00014983511564459182,
+        "low_chroma_pair_fraction": 0.0,
+        "pixel_l1_diversity_proxy": 0.005791423747966717,
+        "eligible_sources": 36
+      }
+    },
+    "pooled": {
+      "A": {
+        "palette_tv_error": 0.5736241529481068,
+        "structure_error": 0.00030297613481995993,
+        "low_chroma_pair_fraction": 0.0,
+        "pixel_l1_diversity_proxy": 0.005187714785672621,
+        "eligible_sources": 36
+      },
+      "B": {
+        "palette_tv_error": 0.602645809496718,
+        "structure_error": 0.0004899210025306908,
+        "low_chroma_pair_fraction": 0.0,
+        "pixel_l1_diversity_proxy": 0.00805314070820591,
+        "eligible_sources": 36
+      },
+      "C": {
+        "palette_tv_error": 0.6092165595822583,
+        "structure_error": 0.00033506908851123834,
+        "low_chroma_pair_fraction": 0.0,
+        "pixel_l1_diversity_proxy": 0.00584665529931356,
+        "eligible_sources": 36
+      },
+      "D": {
+        "palette_tv_error": 0.5987572277818458,
+        "structure_error": 0.0001266473911444163,
+        "low_chroma_pair_fraction": 0.0,
+        "pixel_l1_diversity_proxy": 0.008940281115789504,
+        "eligible_sources": 36
+      }
+    }
+  },
+  "paired_dataset_changes": {
+    "A": {
+      "palette_tv_error": {
+        "primary": 0.5422864464431899,
+        "pooled": 0.5736241529481068,
+        "relative_improvement_percent": -5.778810573352546
+      },
+      "structure_error": {
+        "primary": 0.0010432589763888272,
+        "pooled": 0.00030297613481995993,
+        "relative_improvement_percent": 70.95868411612503
+      },
+      "pixel_l1_diversity_proxy": {
+        "primary": 0.006410749990569612,
+        "pooled": 0.005187714785672621,
+        "relative_improvement_percent": -19.07788022768177
+      }
+    },
+    "B": {
+      "palette_tv_error": {
+        "primary": 0.5711302452820934,
+        "pooled": 0.602645809496718,
+        "relative_improvement_percent": -5.518104578590182
+      },
+      "structure_error": {
+        "primary": 0.00019925348830602936,
+        "pooled": 0.0004899210025306908,
+        "relative_improvement_percent": -145.87825623320137
+      },
+      "pixel_l1_diversity_proxy": {
+        "primary": 0.003143760323110335,
+        "pooled": 0.00805314070820591,
+        "relative_improvement_percent": 156.16268037375036
+      }
+    },
+    "C": {
+      "palette_tv_error": {
+        "primary": 0.6323715736978532,
+        "pooled": 0.6092165595822583,
+        "relative_improvement_percent": 3.6616152715710784
+      },
+      "structure_error": {
+        "primary": 0.0002166416965643621,
+        "pooled": 0.00033506908851123834,
+        "relative_improvement_percent": -54.6650962510777
+      },
+      "pixel_l1_diversity_proxy": {
+        "primary": 0.008081063133158435,
+        "pooled": 0.00584665529931356,
+        "relative_improvement_percent": -27.64992423678257
+      }
+    },
+    "D": {
+      "palette_tv_error": {
+        "primary": 0.5557058868827036,
+        "pooled": 0.5987572277818458,
+        "relative_improvement_percent": -7.74714501238122
+      },
+      "structure_error": {
+        "primary": 0.00014983511564459182,
+        "pooled": 0.0001266473911444163,
+        "relative_improvement_percent": 15.475494112592864
+      },
+      "pixel_l1_diversity_proxy": {
+        "primary": 0.005791423747966717,
+        "pooled": 0.008940281115789504,
+        "relative_improvement_percent": 54.371040781263936
+      }
+    }
+  },
+  "artifacts": [
+    {
+      "regime": "primary",
+      "arm": "A",
+      "step": 1200,
+      "source_coverage": 295,
+      "checkpoint_sha256": "739e8fa5dad03f584aed820ad36b6b4a3ce3c5c73e3dc493ad7af4e60a1947e6",
+      "generated_sha256": "bd44a4a727a2711f905610fb615cb0b3ce1719deb4681215073b28191bf1df46",
+      "checkpoint_bytes": 61961325,
+      "generated_bytes": 13224580
+    },
+    {
+      "regime": "primary",
+      "arm": "B",
+      "step": 1200,
+      "source_coverage": 295,
+      "checkpoint_sha256": "5bdb9aa3316be1cd112d65324acbcf049dff506cba07e38e2c4cf30b1f1a9e22",
+      "generated_sha256": "a9bdfada7a4214abbc1eb71cae834692d7c630c1508e873a048db07b8a05eca7",
+      "checkpoint_bytes": 61961325,
+      "generated_bytes": 12822528
+    },
+    {
+      "regime": "primary",
+      "arm": "C",
+      "step": 1200,
+      "source_coverage": 295,
+      "checkpoint_sha256": "c8b0023a7e843bbd81a6c66b12062d03c779f450b84c16aa31b82a074aee9fbd",
+      "generated_sha256": "faebb67c41a8a193cafd998de72605194c5f0974f1f8a56f067b483f5d19def7",
+      "checkpoint_bytes": 61961325,
+      "generated_bytes": 12916099
+    },
+    {
+      "regime": "primary",
+      "arm": "D",
+      "step": 1200,
+      "source_coverage": 295,
+      "checkpoint_sha256": "9b94b8c9ac0b4a99880006474e84dbda72c044e7ebea76e7dfe78dc184066a02",
+      "generated_sha256": "2edf5082377fbcc0c6c6dccf1323842fc5c2657cdac40d5ca90b7dc553a9ce16",
+      "checkpoint_bytes": 61957677,
+      "generated_bytes": 13223637
+    },
+    {
+      "regime": "pooled",
+      "arm": "A",
+      "step": 1200,
+      "source_coverage": 300,
+      "checkpoint_sha256": "b6ed65e6a04a93a63f7334bae87eb0ee103c0abbc4d265f0d2ac61c888fdb47f",
+      "generated_sha256": "0b366503cd12a1b93c6d4334ba670016003323b6e6762e2eca57ac12f0667a16",
+      "checkpoint_bytes": 61961645,
+      "generated_bytes": 13781058
+    },
+    {
+      "regime": "pooled",
+      "arm": "B",
+      "step": 1200,
+      "source_coverage": 300,
+      "checkpoint_sha256": "581a3f5c3ba07695cfac4950ee5338bb9f40ff8560c1b48cf15f28c958454ac1",
+      "generated_sha256": "fd9947f0985cd1a7f52954da0824f0d7a6280b31ab84a1b0003297f56b0c3013",
+      "checkpoint_bytes": 61961645,
+      "generated_bytes": 12904462
+    },
+    {
+      "regime": "pooled",
+      "arm": "C",
+      "step": 1200,
+      "source_coverage": 300,
+      "checkpoint_sha256": "8782888bbc2722a8993708864af6dd650ade4edb565e374e5db46fcb1f149e34",
+      "generated_sha256": "14ab78d43f2b40bf3832fb918b15ae37c6bf9216ad7e3a9aafd3aef9022abd32",
+      "checkpoint_bytes": 61961645,
+      "generated_bytes": 12170932
+    },
+    {
+      "regime": "pooled",
+      "arm": "D",
+      "step": 1200,
+      "source_coverage": 300,
+      "checkpoint_sha256": "706f35c2a18a2bd189994e23c627c2888758c20974e2679bbdb8cae860376691",
+      "generated_sha256": "3d4e253fe42ed5eb0d5d59341510cbf41ef69d126c1de588dc79c8e41d6c23cf",
+      "checkpoint_bytes": 61958061,
+      "generated_bytes": 13530288
+    }
+  ],
+  "test_accessed": false,
+  "semantic_evaluation": "NOT_PERFORMED",
+  "auxiliary_4422_training": "NOT_PERFORMED",
+  "limitations": [
+    "Single seed development diagnostic, not final paper evidence.",
+    "Primary-only fixed vocabulary and identical update budget.",
+    "Five external Bali candidates added, not all external images.",
+    "Weak captions for 21 development rows; no semantic evaluation.",
+    "Structure error measures invariance under edits, not ground-truth morphology. Low error can reflect weak prompt responsiveness. Pixel diversity is not perceptual diversity. No final quality claim.",
+    "NPZ arrays rely on fixed runner order; standalone source/noise IDs not embedded."
+  ],
+  "decision": "Complete the approved comparison; retain all artifacts. No demonstrated overall improvement, weak qualitative generation, no final paper superiority or novelty claim. STOP further training under this contract.",
+  "qualitative_review": {
+    "scope": "AI qualitative inspection of 64 fixed generated images: 2 regimes x 4 arms x 4 development classes x 2 original/edited conditions, first source per class and first noise. No real reference pixels, no independent semantic review.",
+    "observations": [
+      "Across both regimes, outputs resemble noisy colored textures rather than recognizable distinct class motifs.",
+      "Original and edited images often appear nearly identical. Low structure error therefore cannot be taken as successful motif preservation.",
+      "Several different class prompts give very similar images; warning of weak conditioning/possible mode collapse, not proof for all outputs."
+    ],
+    "panel_sha256": {
+      "FIXED_VISUAL_POOLED.jpg": "0153d5d5753dcc8b0ba1ce0b5a7677a63c3d05df85ac4431518fcbcce96370af",
+      "FIXED_VISUAL_PRIMARY.jpg": "679065f742169fae421e62d055b445857e8f487f5514103ed0895beb8b0137b4"
+    },
+    "decision": "Do not promote to final paper evidence. No retraining or architecture changes."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "scope": "AI qualitative inspection of 64 fixed generated images: 2 regimes x 4 arms x 4 development classes x 2 original/edited conditions, first source per class and first noise. No real reference pixels, no independent semantic review.",
+  "observations": [
+    "Across both regimes, outputs resemble noisy colored textures rather than recognizable distinct class motifs.",
+    "Original and edited images often appear nearly identical. Low structure error therefore cannot be taken as successful motif preservation.",
+    "Several different class prompts give very similar images; warning of weak conditioning/possible mode collapse, not proof for all outputs."
+  ],
+  "panel_sha256": {
+    "FIXED_VISUAL_POOLED.jpg": "0153d5d5753dcc8b0ba1ce0b5a7677a63c3d05df85ac4431518fcbcce96370af",
+    "FIXED_VISUAL_PRIMARY.jpg": "679065f742169fae421e62d055b445857e8f487f5514103ed0895beb8b0137b4"
+  },
+  "decision": "Do not promote to final paper evidence. No retraining or architecture changes."
+}
