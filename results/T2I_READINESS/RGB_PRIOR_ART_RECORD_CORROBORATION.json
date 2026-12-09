@@ -1,0 +1,22 @@
+{
+  "ACTIG": {
+    "doi": "10.1007/s11263-025-02371-0",
+    "scopus_record_number": "105000044048",
+    "sources": [
+      "https://researchportal.bath.ac.uk/en/publications/attribute-centric-compositional-text-to-image-generation/",
+      "https://research.uni-hannover.de/en/publications/attribute-centric-compositional-text-to-image-generation/"
+    ],
+    "status": "SCOPUS_RECORD_NUMBER_CORROBORATED_BY_TWO_INSTITUTIONAL_PORTALS_DIRECT_SCOPUS_PAGE_INACCESSIBLE"
+  },
+  "SF-GAN": {
+    "doi": "10.1016/j.eswa.2024.125583",
+    "source": "https://www.sciencedirect.com/science/article/pii/S0957417424024503",
+    "status": "DOI_AND_SCOPUS_RECORD_NUMBER_CORROBORATED_VIA_ELSEVIER_PLUMX_FULL_TEXT_DIRECT_SCOPUS_VERIFICATION_PENDING",
+    "scopus_record_number": "85207809605",
+    "record_url": "https://www.scopus.com/inward/record.url?partnerID=HzOxMe3b&scp=85207809605&origin=inward",
+    "plumx_source": "https://plu.mx/plum/a/?doi=10.1016%2Fj.eswa.2024.125583&hideUsage=true&theme=plum-sciencedirect-theme",
+    "publisher_preview_scope": "Publisher highlights describe recurrent semantic fusion, contrastive loss, dynamic convolution, word-level discriminator and CUB/COCO tests. Exact full-text equations and implementation not reviewed."
+  },
+  "checked": "2026-12-09",
+  "limitations": "Record numbers identified through publisher metrics/institutional metadata; no direct Scopus account verification. Full SF-GAN text not lawfully accessed. No definitive novelty claim."
+}

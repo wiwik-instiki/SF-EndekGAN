@@ -1,0 +1,35 @@
+{
+  "status": "SCOPED_KAGGLE_ACCESS_PREPARED_NO_AUTH_NO_RELEASE",
+  "design_sha256": "1acddd6edf56a1245039cd085441b97ca351913d185f5dc3857bfcb6b7d3eca9",
+  "locked_code_hashes_verified": 6,
+  "staged_manifest_hashes_verified": 2,
+  "candidate_blind_key_hash_verified": true,
+  "code_only_probe_hash_verified": true,
+  "scopus_record_numbers": {
+    "SF-GAN": "85207809605",
+    "ACTIG": "105000044048"
+  },
+  "scopus_direct_verification": false,
+  "sf_gan_fulltext_verified": false,
+  "scoped_credential_file_present": false,
+  "target_account_authenticated": false,
+  "default_cli_account": "agusperdana",
+  "target_account": "niluhwiwiksrirahayu",
+  "code_only_probe_uploaded": false,
+  "cuda_probe_run": false,
+  "research_optimizer_steps": 0,
+  "actual_release_created": false,
+  "launcher_sha256": "47ca5094c6822cc2e4a635c16322da0421c170fc905798fe230a285a2b6f5bb3",
+  "local_preflight_exit": 1,
+  "local_preflight_reason": "Target account credential file missing; fail closed",
+  "remaining": [
+    "User authentication via official Kaggle settings (code-only probe first)",
+    "Owner attestation of private cloud rights and PI-approved limited provenance scope; current runner still requires documented group adjudication",
+    "Custodian approval of 16 existing negative caption alternatives, not a new dataset audit",
+    "Formal validation and prior-art disposition; SF-GAN full text unavailable",
+    "T4 probe pass and approved execution release"
+  ],
+  "no_architecture_change": true,
+  "no_new_data_audit": true,
+  "no_data_upload": true
+}

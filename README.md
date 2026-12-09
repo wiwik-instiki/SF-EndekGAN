@@ -197,3 +197,6 @@ PI approved technical design conditionally. Two existing manifests and six code 
 
 ## Synthetic runtime and GPU release preflight (2026-12-09)
 Synthetic Arm D CPU checkpoint/resume passed with zero loss/state difference; actual research updates remain zero. Code-only private T4 probe notebook staged locally, not uploaded. ACTIG Scopus record corroborated through institutional portals; SF-GAN full-text and record remain pending. See results/T2I_READINESS/RGB_GPU_RELEASE_PROGRESS.json.
+
+## Scoped Kaggle access readiness (2026-12-09)
+Both prior-art Scopus record numbers identified via PlumX/institutional metadata; direct Scopus and SF-GAN full text pending. Scoped target-account setup prepared locally, missing credential preflight correctly refuses upload. Locked code and manifests unchanged; actual release and training remain HOLD. See results/T2I_READINESS/RGB_RELEASE_ACCESS_STATUS.json.
