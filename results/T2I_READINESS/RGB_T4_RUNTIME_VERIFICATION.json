@@ -1,0 +1,26 @@
+{
+  "status": "SYNTHETIC_T4_RUNTIME_RESUME_PASS_RESEARCH_RELEASE_HOLD",
+  "checked_at": "2026-12-09T12:04:12+07:00",
+  "account": "niluhwiwiksrirahayu",
+  "kernel": "sf-endekgan-rgb-runtime-probe",
+  "kernel_version": 2,
+  "kernel_status": "COMPLETE",
+  "gpu": "Tesla T4",
+  "torch": "2.11.0+cu130",
+  "source_code_hashes_verified": 4,
+  "receipt_sha256": "7aaa09b9e12771847df3e3147458c4531f4fe828233f5f232b7f6ccd2c8bf9b0",
+  "design_sha256": "1acddd6edf56a1245039cd085441b97ca351913d185f5dc3857bfcb6b7d3eca9",
+  "max_loss_delta": 0.0,
+  "max_state_delta": 0.0,
+  "synthetic_paired_updates": 3,
+  "research_optimizer_steps": 0,
+  "research_data_accessed": false,
+  "approved_release_created": false,
+  "remaining": [
+    "Data custodian permission for private cloud processing",
+    "Physical design provenance or explicitly approved exploratory scope implemented in release guard",
+    "Verification of 16 existing negative caption alternatives",
+    "Prior art disposition and formal protocol release"
+  ],
+  "limitations": "Synthetic Arm D optimizer/restore probe only. Does not execute full training runner, evaluate model performance or establish two-hour GPU budget."
+}

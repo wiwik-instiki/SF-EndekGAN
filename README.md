@@ -203,3 +203,6 @@ Both prior-art Scopus record numbers identified via PlumX/institutional metadata
 
 ## Adam compatibility amendment (2026-12-09)
 The initial synthetic T4 probe failed because current PyTorch requires both Adam betas to be floats. Patched only 0 to 0.0 in probe and pilot runner. Original design hash preserved; revised implementation hashes are in RGB_GPU_COMPATIBILITY_RECEIPT.json. No research dataset was used and no training release was approved.
+
+## Synthetic T4 runtime verification (2026-12-09)
+Kaggle version 2 completed on Tesla T4, PyTorch 2.11.0+cu130. Synthetic Arm D checkpoint restore yielded zero maximum loss/state delta. All four returned code hashes verified. Research updates remain zero; full pilot release remains HOLD. See results/T2I_READINESS/RGB_T4_RUNTIME_VERIFICATION.json.

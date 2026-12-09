@@ -1,0 +1,26 @@
+{
+  "status": "SYNTHETIC_RUNTIME_RESUME_PASS",
+  "device": "cuda",
+  "torch": "2.11.0+cu130",
+  "gpu_name": "Tesla T4",
+  "first_step_losses": [
+    3.143442153930664,
+    1.569808840751648
+  ],
+  "continuation_losses": [
+    3.073586940765381,
+    1.992652177810669
+  ],
+  "resumed_losses": [
+    3.073586940765381,
+    1.992652177810669
+  ],
+  "max_loss_delta": 0.0,
+  "max_state_delta": 0.0,
+  "temporary_checkpoint_sha256": "d8cd7af6240de1843fa7dc80786e74935345ded31f7faa25336b3706f9bb4222",
+  "synthetic_paired_updates_executed": 3,
+  "research_optimizer_steps": 0,
+  "research_data_accessed": false,
+  "pilot_authorized": false,
+  "limitations": "Synthetic Arm D optimizer/restore probe only. Does not execute full training runner, evaluate model performance or establish two-hour GPU budget."
+}
