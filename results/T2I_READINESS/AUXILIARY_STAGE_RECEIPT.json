@@ -1,0 +1,35 @@
+{
+  "status": "AUXILIARY_EXECUTION_PACKAGE_STAGED_LOCAL_ONLY",
+  "contract_sha256": "4e8e8ccb516a714c05960fdd000a75affa464b63c20786a786c0b08dfb57e276",
+  "full_catalog_views": 4422,
+  "pretraining_batches": 971,
+  "fine_tune_updates": 1200,
+  "matched_total_updates_per_run": 2171,
+  "target_runs": 8,
+  "target_updates": 17368,
+  "development_sources": 37,
+  "coverage_verified": 4422,
+  "all_batches_have_12_cross_class_negatives": true,
+  "token_preflight": {
+    "auxiliary": {
+      "unknown": 0,
+      "tokens": 161348
+    },
+    "pooled": {
+      "unknown": 0,
+      "tokens": 12956
+    },
+    "development": {
+      "unknown": 6,
+      "tokens": 1492
+    }
+  },
+  "syntax_and_schedule_verified": true,
+  "gpu_runtime_verified": false,
+  "cloud_uploaded": false,
+  "optimizer_steps": 0,
+  "release_blocker": "Full auxiliary provenance/rights and appropriate weak-label scope not yet confirmed; existing version 2 queue not duplicated.",
+  "shared_vocabulary_size": 279,
+  "phase2_sampler_seed": 43,
+  "preflight_fix": "Auxiliary class-only prompt tokens initially OOV (26304); common training-only vocabulary now includes them without using validation/test."
+}

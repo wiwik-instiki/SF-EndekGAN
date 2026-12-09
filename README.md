@@ -244,3 +244,6 @@ Deterministic two-source-per-class batches with source-group rotation and checkp
 
 ## Full catalog coverage preparation (2026-12-09)
 Prepared 4,422 unique image records with measured RGB palette targets and explicit caption provenance (4,122 weak class-only captions). A deterministic 971-batch coverage epoch visits all retained images, with two distinct source groups per class in each batch; 7,768 draws including minority-class padding. Exact holdout hash overlaps: zero. Physical lineage, near-duplicate independence and auxiliary textile rights/type are not established. No full-catalog GPU upload or training; no change to the queued 295/300 comparison. See results/T2I_READINESS/FULL_CATALOG_PREPARATION_SUMMARY.json.
+
+## Auxiliary matched comparison staged (2026-12-09)
+Prepared local-only runner, manifests and matched contract: 971 auxiliary coverage updates on 4,422 views + 1,200 Endek fine-tuning updates versus 2,171 matched Endek-only updates, all A-D, seed 42. Common training-only vocabulary removes auxiliary OOV; identical phase-2 sampler seed. Syntax and schedule checked; no GPU execution or cloud upload. Existing version 2 remains queued at 17:33 WIB. Weak labels, mixed textiles and third-party provenance limit auxiliary release; no performance claims.
