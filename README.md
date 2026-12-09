@@ -253,3 +253,6 @@ CPU component smoke test passed on synthetic data: three paired updates includin
 
 ## Local GPU execution fallback (2026-12-09)
 Kaggle version 2 remained queued; the matched 295/300 comparison was launched on RTX 3070 Ti using the existing CUDA environment and separate local execution contract. At least 200 optimizer iterations persisted, full 295 primary-source coverage in Arm A. No new Kaggle submission; no architecture change or auxiliary training. Initial detached launch did not persist; direct launch verified. Do not combine metrics across hardware executions. See results/T2I_READINESS/LOCAL_GPU_BALANCED_EXECUTION_RECEIPT.json.
+
+## GPU execution restriction (2026-12-09)
+User instructed Kaggle GPU only, account niluhwiwiksrirahayu. Local training terminated and verified stopped at 18:19 WIB; 1,200 updates persisted but zero complete evaluation runs. Local artifacts are preserved separately and excluded from the main Kaggle comparison. No local resume, no duplicate submission. Kaggle version 2 remains queued.

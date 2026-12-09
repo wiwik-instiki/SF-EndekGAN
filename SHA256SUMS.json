@@ -1,6 +1,6 @@
 {
   ".gitignore": "0de46788bee6bbe92bddeeac7c1e6995c56b8b653da8d5e7d6e2a3e5767623f9",
-  "README.md": "1a04a96baeda2fd57cb631c4afc782460d8a0eebf0b63085e4984eb4323efd1c",
+  "README.md": "53bbd1949e8872185082777a0e02cad6f3d2e38bdf496b39dcb47edaae18a29d",
   "results/CROSS_SPLIT_TRANSFORM_SUMMARY.json": "7e7ce2ce3cae7754981fdb4d6e0a457c29f0e3f83e6f4755bdb210110b0c2374",
   "results/DATA_INTEGRITY_AUDIT.json": "5ce497566f735edc118e7f5d9bf5b6ab368ab04e8a91da9be6c2649b8e83bce1",
   "results/DUAL_PATH_SMOKE.json": "4c82e0324cf7fcc0d369cf29777c5ea6ecacfec8c1cd8e4c9884828a5486cbd0",
@@ -1390,5 +1390,6 @@
   "results/T2I_READINESS/AUXILIARY_SYNTHETIC_CPU_RECEIPT.json": "c5a71fcdf20d19dec84e869cdc8a3e8ce08a94dc7513e34e329921cf2b91b2b3",
   "results/T2I_READINESS/LOCAL_GPU_BALANCED_EXECUTION_RECEIPT.json": "ec5f4a414d792b34ea354ea06a5d2d474b01c60987ab7a07f651f44d0eed458f",
   "results/T2I_READINESS/LOCAL_GPU_BALANCED_CONTRACT.json": "1753f14936db62506bc224135e3fc87ae866634725eab281d0485e7c036512af",
-  "src/role_alignment_pilot/run_local_balanced_comparison.py": "282151a5e1678f4a593dba3d49028fe16bbc20cdf310ac3725e1f8de7aac8a56"
+  "src/role_alignment_pilot/run_local_balanced_comparison.py": "282151a5e1678f4a593dba3d49028fe16bbc20cdf310ac3725e1f8de7aac8a56",
+  "results/T2I_READINESS/GPU_EXECUTION_POLICY.json": "401915b7e8b904034d3ff7bce9ed327f5db29acf4590a60d2e3f26777bf43b2f"
 }
