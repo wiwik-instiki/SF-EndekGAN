@@ -1,0 +1,78 @@
+{
+  "status": "BALANCED_GROUP_AWARE_SAMPLER_PASS",
+  "batches_tested": 9600,
+  "batch_sources": 8,
+  "samples_per_class": 2,
+  "cross_class_negatives_per_paired_row": 12,
+  "class_counts_unique_views": {
+    "geometris": 1942,
+    "dekoratif": 1502,
+    "flora": 908,
+    "fauna": 70
+  },
+  "exact_duplicate_views_removed": 3,
+  "provisional_group_label_conflicts": 0,
+  "conflict_resolution": "Sampling-only group majority; original catalog unchanged. Not verified label.",
+  "results": {
+    "primary": {
+      "views": 295,
+      "unique_sampling_groups": 295,
+      "views_covered": 295,
+      "groups_covered": 295,
+      "steps": 1200,
+      "full_view_coverage_at_step": 59,
+      "class_draws": {
+        "fauna": 2400,
+        "dekoratif": 2400,
+        "flora": 2400,
+        "geometris": 2400
+      }
+    },
+    "pooled": {
+      "views": 300,
+      "unique_sampling_groups": 300,
+      "views_covered": 300,
+      "groups_covered": 300,
+      "steps": 1200,
+      "full_view_coverage_at_step": 62,
+      "class_draws": {
+        "dekoratif": 2400,
+        "fauna": 2400,
+        "flora": 2400,
+        "geometris": 2400
+      }
+    },
+    "catalog": {
+      "views": 4422,
+      "unique_sampling_groups": 808,
+      "views_covered": 3339,
+      "groups_covered": 808,
+      "steps": 1200,
+      "full_view_coverage_at_step": null,
+      "class_draws": {
+        "flora": 2400,
+        "geometris": 2400,
+        "dekoratif": 2400,
+        "fauna": 2400
+      }
+    },
+    "catalog_extended_dry_run": {
+      "views": 4422,
+      "unique_sampling_groups": 808,
+      "views_covered": 4038,
+      "groups_covered": 808,
+      "steps": 6000,
+      "full_view_coverage_at_step": null,
+      "class_draws": {
+        "flora": 12000,
+        "geometris": 12000,
+        "dekoratif": 12000,
+        "fauna": 12000
+      }
+    }
+  },
+  "catalog_manifest_sha256": "62f2add1b4c7d9a95cc59f8e75d6627528a6a1121c8ed7fafe98b88b1058203a",
+  "sampler_sha256": "fe2655a9be1028e3031e2435a0481b399f0b0eea4b3f6806e108db5e8af78d98",
+  "catalog_scope": "Auxiliary preparation only; unverified Endek provenance, mixed textiles and low-resolution data not released into direct text-to-image main training.",
+  "optimizer_steps": 0
+}

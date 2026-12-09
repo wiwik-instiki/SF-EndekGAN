@@ -1,0 +1,22 @@
+{
+  "status": "BALANCED_REPAIR_SUBMITTED_QUEUED",
+  "supersedes_failed_contract": "5a21ec67e7a7688df1bcde77d3a806a872ac4bb2b486702378b52e8cd81062a5",
+  "contract_sha256": "a38141c2f4ee18f8b6f84e9ac046ce961f9e01badee08bbc3b8f160a9e076d06",
+  "notebook_sha256": "b9577a501a5a33e8c0cf929f65627d4b788138dce8fb3aff61be2ae7fbf7fa16",
+  "sampler_sha256": "fe2655a9be1028e3031e2435a0481b399f0b0eea4b3f6806e108db5e8af78d98",
+  "runner_sha256": "911ee29856003d3ac40e7dd2ad66782da392270275624f9dbff1c263dd88a6b8",
+  "primary_train": 295,
+  "pooled_train": 300,
+  "development": 37,
+  "test_sealed": 37,
+  "target_runs": 8,
+  "target_updates": 9600,
+  "catalog_unique_views_prepared": 4422,
+  "catalog_provisional_groups": 808,
+  "kernel_submitted": true,
+  "optimizer_steps_verified": 0,
+  "limitations": "Repaired run uses previously uploaded 295/300 matched data, not all catalog views. Full auxiliary catalog still provisional.",
+  "kernel_version": 2,
+  "kernel_status": "QUEUED",
+  "last_checked": "2026-12-09T17:22:56+07:00"
+}
