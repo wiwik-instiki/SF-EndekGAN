@@ -212,3 +212,6 @@ Verified six code hashes, two staged manifests, 16 same-category distinct-text p
 
 ## Exploratory training-only release gate (2026-12-09)
 Exploratory scope approved; separate training-only guard retains actual private cloud permission and exact design/code/manifest hashes. Physical lineage and formal validation remain unverified; independent evaluation remains locked. Negative guard checks passed, no new runtime or training. See results/T2I_READINESS/RGB_EXPLORATORY_RELEASE_GATE_RECEIPT.json.
+
+## Exploratory A-D pilot launch (2026-12-09)
+User confirmed private cloud processing permission. Hash-bound release passed local guard; private Kaggle dataset (48 train images, 16 development metadata rows, zero development/test images) uploaded successfully. Single seed-42 A-D notebook version 1 reported RUNNING at 12:38 WIB. Target 1,200 updates, bounded two-hour session; no optimizer steps yet verified. Independent evaluation and claims remain HOLD. See results/T2I_READINESS/RGB_EXPLORATORY_PILOT_LAUNCH_RECEIPT.json.
