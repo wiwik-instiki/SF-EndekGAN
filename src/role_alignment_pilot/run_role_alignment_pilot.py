@@ -13,7 +13,47 @@ def require(ok,msg):
     if not ok:raise RuntimeError(msg)
 def safe_path(root,s):
     p=(root/s).resolve();require(p.is_relative_to(root.resolve()),"unsafe bundle path");return p
+def validate_exploratory_release(path,release):
+    root=path.parent
+    require(release.get("approved_by_pi") is True and bool(release.get("approval_record")),"HOLD: exploratory execution approval missing")
+    require(release.get("scope")=="EXPLORATORY_TRAINING_ONLY" and release.get("claims_permitted")==False,"HOLD: scope mismatch")
+    require(release.get("cloud_rights_verified") is True,"HOLD: actual data-owner cloud permission")
+    att=safe_path(root,release["rights_attestation"]);require(sha(att)==release["rights_attestation_sha256"],"rights evidence hash mismatch")
+    evidence=json.loads(att.read_text(encoding="utf-8"))
+    require(evidence.get("confirmed") is True and bool(evidence.get("attested_by")) and bool(evidence.get("permission_record")),"HOLD: missing custodian attestation")
+    require(evidence.get("scope")=="PRIVATE_KAGGLE_48_TRAIN_16_DEV_METADATA" and evidence.get("design_sha256")==release["design_sha256"],"HOLD: permission scope mismatch")
+    require(release.get("group_adjudication_complete") is False and release.get("physical_lineage_status")=="UNVERIFIED_SCREENED_SOURCES_ONLY","HOLD: truthful lineage disposition required")
+    require(release.get("internal_caption_review_complete") is False and release.get("caption_status")=="AI_TECHNICAL_CAPTIONS_ACCEPTED_FOR_EXPLORATION","HOLD: caption scope mismatch")
+    require(release.get("dev_evaluator_ready") is False and release.get("semantic_evaluation_hold") is True,"HOLD: independent evaluation remains gated")
+    require(release.get("formal_validation_complete") is False and release.get("prior_art_disposition_approved") is False,"HOLD: no unsupported formal or prior-art claims")
+    require(release.get("seed")==42 and release.get("steps_per_arm")==300 and release.get("max_gpu_seconds")==7200 and release.get("batch_sources")==8 and release.get("arms")==["A","B","C","D"],"budget/arm mismatch")
+    for name in ("sf_endekgan_candidate.py","sf_endekgan_role_alignment.py","run_role_alignment_pilot.py"):
+        require(release["code_sha256"].get(name)==sha(Path(__file__).with_name(name)),"code hash mismatch "+name)
+    design=safe_path(root,release["design_file"]);require(sha(design)==release["design_sha256"],"design hash mismatch")
+    decision=safe_path(root,release["scope_decision"]);require(sha(decision)==release["scope_decision_sha256"],"scope decision hash mismatch")
+    doc=json.loads(decision.read_text(encoding="utf-8"))
+    require(doc.get("status")=="EXPLORATORY_PILOT_APPROVED_IN_CHAT_CONDITIONAL_ON_RIGHTS" and doc.get("design_sha256")==release["design_sha256"],"invalid exploratory decision")
+    # Bind exact original staged manifests; no change to rows or captions. No physical group fabricated.
+    manifests=[]
+    for split,count,quota in (("train",48,12),("development",16,4)):
+        key="train" if split=="train" else "dev"
+        f=safe_path(root,release[key+"_manifest"]);require(sha(f)==release[key+"_manifest_sha256"],"manifest digest mismatch")
+        rows=json.loads(f.read_text(encoding="utf-8"))
+        require(len(rows)==count and Counter(x["category"] for x in rows)==dict.fromkeys(("flora","fauna","dekoratif","geometris"),quota),"quota mismatch")
+        require(len({x["source_sha256"] for x in rows})==count,"duplicate source")
+        for x in rows:
+            require(x["split"]==split and x["review_status"]=="TECHNICAL_CANDIDATE_NOT_RELEASED" and not x["fabric_design_group"],"candidate status/lineage mismatch")
+            require(x["verified_morphology"].strip() and x["verified_layout"].strip(),"missing role text")
+            if split=="train":require(sha(safe_path(root,x["image_path"]))==x["source_sha256"],"source image digest mismatch")
+        manifests.append(rows)
+    require(not ({x["source_sha256"] for x in manifests[0]}&{x["source_sha256"] for x in manifests[1]}),"source leakage")
+    # The custodian attests the exact staged source and metadata hashes; release remains training only.
+    require(evidence.get("train_manifest_sha256")==release["train_manifest_sha256"] and evidence.get("dev_manifest_sha256")==release["dev_manifest_sha256"],"permission manifest mismatch")
+    return release,manifests[0]
+
 def validate_release(path):
+    probe=json.loads(path.read_text(encoding="utf-8"))
+    if probe.get("status")=="APPROVED_EXPLORATORY_TRAINING":return validate_exploratory_release(path,probe)
     release=json.loads(path.read_text(encoding="utf-8"));root=path.parent
     require(release.get("status")=="APPROVED_FROZEN","HOLD: no approved frozen release")
     require(release.get("approved_by_pi") is True and bool(release.get("approval_record")),"HOLD: PI approval missing")

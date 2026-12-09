@@ -1,0 +1,11 @@
+{
+  "status": "EXPLORATORY_PILOT_APPROVED_IN_CHAT_CONDITIONAL_ON_RIGHTS",
+  "user_instruction": "lanjut: Rekomendasi: APPROVE EXPLORATORY PILOT \u2014 tanpa mengklaim novelty atau generalisasi sebelum hasil eksperimen tersedi",
+  "date": "2026-12-09",
+  "design_sha256": "1acddd6edf56a1245039cd085441b97ca351913d185f5dc3857bfcb6b7d3eca9",
+  "technical_preflight_sha256": "cb10cdcd0fe9d321b3bfd063839b0cf2a540ef5f7ac7d70f341ae3e30a45a225",
+  "t4_receipt_sha256": "783762809b9877192ff2cf706f8003d96b7454c18cef5e9411ccaaa9996e073b",
+  "scope": "One bounded exploratory A-D training pilot only; original 48/16 locked, seed 42, 300 updates per arm, 7200 seconds, private T4; no official test, no architecture change, no external generalization or novelty claim. AI technical captions retained, not human approval. Physical fabric lineage remains unverified; existing selected-source threshold screen is the only independence evidence. Full prior-art gap remains a limitation; prior-art review and independent custodian confirmation of the 16 distractors remain prerequisites to interpretation and semantic evaluation, not exploratory training. No generated output inspection before independent distractor key approval.",
+  "cloud_permission_confirmed": false,
+  "execution_release_created": false
+}

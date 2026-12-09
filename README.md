@@ -209,3 +209,6 @@ Kaggle version 2 completed on Tesla T4, PyTorch 2.11.0+cu130. Synthetic Arm D ch
 
 ## Final technical release preflight (2026-12-09)
 Verified six code hashes, two staged manifests, 16 same-category distinct-text pairs and all 256 blinded trial bindings. Synthetic T4 result reused; candidate guard correctly refuses unauthorized release. No new dataset audit, runtime test, or research updates. Final substantive decisions and custodian confirmation remain HOLD. See results/T2I_READINESS/RGB_FINAL_RELEASE_PREFLIGHT.json.
+
+## Exploratory training-only release gate (2026-12-09)
+Exploratory scope approved; separate training-only guard retains actual private cloud permission and exact design/code/manifest hashes. Physical lineage and formal validation remain unverified; independent evaluation remains locked. Negative guard checks passed, no new runtime or training. See results/T2I_READINESS/RGB_EXPLORATORY_RELEASE_GATE_RECEIPT.json.

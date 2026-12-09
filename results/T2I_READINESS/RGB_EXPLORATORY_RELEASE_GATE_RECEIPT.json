@@ -1,0 +1,23 @@
+{
+  "status": "EXPLORATORY_SCOPE_APPROVED_TRAINING_GATE_IMPLEMENTED_RIGHTS_HOLD",
+  "design_sha256": "1acddd6edf56a1245039cd085441b97ca351913d185f5dc3857bfcb6b7d3eca9",
+  "scope_decision_sha256": "73f709567c7bf8b6ce9aa2a68e9d1cc4381ac683cda59801e7adcb83fedb1608",
+  "original_runner_sha256": "12d7ba1b72805a39c8d1e30afe431dc0b76d35ab4063b0171c4216b138d4a6f6",
+  "amended_runner_sha256": "0048f444127f959cba07f391f7f91917c51222662255aba76ec4fb9a1ebbd1c5",
+  "candidate_release_sha256": "2df3d1e5a6d41bd9a429853d9fbae9c37919f8f06eb6e85dc5fbbdc32d844151",
+  "cloud_permission_confirmed": false,
+  "physical_lineage_verified": false,
+  "human_caption_approvals": 0,
+  "independent_evaluation_hold": true,
+  "strict_release_guard_preserved": true,
+  "candidate_refusal_verified": true,
+  "missing_permission_refusal_verified": true,
+  "positive_release_not_tested": true,
+  "architecture_changed": false,
+  "dataset_changed": false,
+  "runtime_tests_added": 0,
+  "research_optimizer_steps": 0,
+  "cloud_upload": false,
+  "approved_execution_release_created": false,
+  "next_action": "Data custodian must explicitly confirm actual private Kaggle permission. Then prepare hash-bound training-only release and submit the single bounded job. Independent caption alternatives and prior-art limitations remain required before generation/evaluation/claims."
+}
