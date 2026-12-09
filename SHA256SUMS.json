@@ -1,6 +1,6 @@
 {
   ".gitignore": "0de46788bee6bbe92bddeeac7c1e6995c56b8b653da8d5e7d6e2a3e5767623f9",
-  "README.md": "7b7e682f6cab5f011d75bcb1449fd671233899254920411b8c96fbd41aa30a69",
+  "README.md": "6bfa0ee8bff5a1311cad1a9ca9e6a64a8d2beee36ae29fa1e960736c9aa14db7",
   "results/CROSS_SPLIT_TRANSFORM_SUMMARY.json": "7e7ce2ce3cae7754981fdb4d6e0a457c29f0e3f83e6f4755bdb210110b0c2374",
   "results/DATA_INTEGRITY_AUDIT.json": "5ce497566f735edc118e7f5d9bf5b6ab368ab04e8a91da9be6c2649b8e83bce1",
   "results/DUAL_PATH_SMOKE.json": "4c82e0324cf7fcc0d369cf29777c5ea6ecacfec8c1cd8e4c9884828a5486cbd0",
@@ -1362,5 +1362,9 @@
   "results/T2I_READINESS/RGB_EXPLORATORY_RELEASE_GATE_RECEIPT.json": "069bea8a6d3eb4cb04849b372178af9430febd00c66069fd4a492e24bcc8c0e9",
   "results/T2I_READINESS/RGB_EXPLORATORY_PILOT_LAUNCH_RECEIPT.json": "3ed8d9c57e608f338e6e11f960afc59476f949deacf3366b69137b38b31cf24d",
   "results/T2I_READINESS/RGB_EXPLORATORY_TRAINING_SUMMARY.json": "8055d3d903d732699969b0703c7e5b24fb13daf3059685da33dc388d664d5f8c",
-  "results/T2I_READINESS/RGB_EXPLORATORY_LOSS_BLOCKS.csv": "0831eb7395b93d1cb1fee09f10eb56263ca1a3c4d8edaa90e226f6459da50327"
+  "results/T2I_READINESS/RGB_EXPLORATORY_LOSS_BLOCKS.csv": "0831eb7395b93d1cb1fee09f10eb56263ca1a3c4d8edaa90e226f6459da50327",
+  "results/T2I_READINESS/RGB_EXPLORATORY_INFERENCE_PREPARATION.json": "774f12d45c354aa787b7bc0f214b1313d4af00dadf00673fe1dac2e18357b628",
+  "src/role_alignment_pilot/rgb_exploratory_inference_gate.py": "fb06f06b2fa98135a1a22203dcbefeb0b959e1005826c42b15e6286d5d703ec7",
+  "src/role_alignment_pilot/export_rgb_exploratory_inference.py": "456a8810c77e3b29aa0f45c7167a8accc9aba42fb46095f1c82de23a3371fe4e",
+  "src/role_alignment_pilot/score_rgb_exploratory_independent.py": "c1e5f2be5630dc614bbec26cd844727aa55beb6ee9993a2e92fb0ef79f58bf2c"
 }

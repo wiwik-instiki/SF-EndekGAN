@@ -1,0 +1,22 @@
+{
+  "status": "INFERENCE_SCOPE_APPROVED_CODE_PREPARED_CUSTODIAN_HOLD",
+  "training_release_sha256": "e366ef8c9bcf829c310f85bbea1428ab735e29ac07165ca2ca6c07e77081e164",
+  "design_sha256": "1acddd6edf56a1245039cd085441b97ca351913d185f5dc3857bfcb6b7d3eca9",
+  "checkpoint_bytes_verified": 4,
+  "milestone_checkpoints_verified": 12,
+  "candidate_pairs": 16,
+  "custodian_approved_pairs": 0,
+  "planned_generated_images": 512,
+  "planned_blinded_judgments": 512,
+  "inference_adapter_sha256": {
+    "rgb_exploratory_inference_gate.py": "fb06f06b2fa98135a1a22203dcbefeb0b959e1005826c42b15e6286d5d703ec7",
+    "export_rgb_exploratory_inference.py": "456a8810c77e3b29aa0f45c7167a8accc9aba42fb46095f1c82de23a3371fe4e",
+    "score_rgb_exploratory_independent.py": "c1e5f2be5630dc614bbec26cd844727aa55beb6ee9993a2e92fb0ef79f58bf2c"
+  },
+  "original_training_and_scoring_code_unchanged": true,
+  "no_training": true,
+  "generated_images": 0,
+  "scope": "Exploratory internal development only",
+  "limitations": "Syntax/compile validation only; actual positive release and inference not yet executed. Human confirmation must be obtained before seeing any generation. Prior-art full-text/direct Scopus gap remains. No claims of novelty/generalization.",
+  "next": "Obtain CUSTODIAN_16_DECISIONS.csv with genuine approvals/reasons; freeze inference release and stage T4 inference-only transport."
+}

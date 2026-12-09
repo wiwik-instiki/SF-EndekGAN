@@ -220,3 +220,6 @@ User confirmed private cloud processing permission. Hash-bound release passed lo
 All four arms reached 300 updates (1,200 total); all recorded losses finite. Measured per-update time 147.61 seconds, excluding overhead. See results/T2I_READINESS/RGB_EXPLORATORY_TRAINING_SUMMARY.json and RGB_EXPLORATORY_LOSS_BLOCKS.csv. Training losses do not establish generation quality; independent evaluation remains pending. No retraining.
 
 All 12 milestone checkpoints (100, 200, 300 for each arm) match logged SHA-256 digests. Final four checkpoints match the release identity and loss history; E/G/D tensors are finite. Private weights remain local, no generation or retraining performed.
+
+## Exploratory inference preparation (2026-12-09)
+User approved inference scope using existing checkpoints, no retraining. Separate inference release gate, T4 exporter and independent scoring adapter prepared; original training release and scoring code unchanged. Syntax checked only. Actual custodian decisions for 16 distractors pending; no generated output viewed. Internal exploratory evaluation only. See results/T2I_READINESS/RGB_EXPLORATORY_INFERENCE_PREPARATION.json.
