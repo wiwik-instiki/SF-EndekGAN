@@ -1,0 +1,42 @@
+{
+  "status": "AUXILIARY_CATALOG_PREPARED_NOT_RELEASED",
+  "source_catalog_sha256": "62f2add1b4c7d9a95cc59f8e75d6627528a6a1121c8ed7fafe98b88b1058203a",
+  "retained_unique_images": 4422,
+  "exact_sealed_overlap_excluded": 0,
+  "class_counts": {
+    "geometris": 1942,
+    "dekoratif": 1502,
+    "flora": 908,
+    "fauna": 70
+  },
+  "caption_provenance_counts": {
+    "WEAK_AI_CLASS_LABEL_ONLY": 4122,
+    "AI_VISUAL_DRAFT_CC_BY_4_0_REPOSITORY": 5,
+    "AI_VISUAL_DRAFT_NOT_HUMAN_VERIFIED": 247,
+    "AI_TECHNICAL_VISUAL_DRAFT": 48
+  },
+  "weak_caption_rows": 4122,
+  "native_resolution_40x40": 156,
+  "known_primary_and_documented_endek_rows": 300,
+  "coverage_epoch_batches": 971,
+  "coverage_epoch_draws": 7768,
+  "coverage_unique_views": 4422,
+  "coverage_sampling_groups": 808,
+  "per_class_draws": {
+    "dekoratif": 1942,
+    "fauna": 1942,
+    "geometris": 1942,
+    "flora": 1942
+  },
+  "palette_edit_eligible": 4172,
+  "manifest_sha256": "de1c60e0b9673054627ca8e486dddcca141c134d7df497ac0fdb52516e76ab77",
+  "schedule_sha256": "8c49ecc5a3c077636a12b60d2d3f6a9324473b51d37da7e177413188914094d9",
+  "optimizer_steps": 0,
+  "limitations": [
+    "All retained views assigned to the existing four classes and numeric palette targets calculated from pixels. Weak class-only captions are not expert or instance descriptions.",
+    "No validation/test pixels decoded in this preparation. Exact sealed hash check is not proof of no near duplicates.",
+    "Full coverage epoch deliberately repeats minority classes and includes augmentation siblings across batches; does not imply independent source count.",
+    "WoofNET third-party origin, non-Endek textile type, 40px data and domain shift remain unresolved. Full catalog not uploaded or trained. Use only as a separately documented auxiliary experiment, not evidence of Endek fidelity.",
+    "Existing 295/300 GPU comparison untouched; do not queue another job."
+  ]
+}
