@@ -1,17 +1,23 @@
-{
-  "status": "LOCAL_GPU_STOPPED_BY_USER_KAGGLE_ONLY",
-  "instruction": "jgn gunakan GPU laptop ini, gunakan GPU kaggle paham",
-  "checked": "2026-12-09T18:19:53+07:00",
-  "allowed_gpu_account": "niluhwiwiksrirahayu",
-  "local_gpu_allowed": false,
-  "local_target_processes_remaining": 0,
-  "local_gpu_memory_used_mib": 0,
-  "local_gpu_utilization_percent": 0,
-  "local_persisted_updates": 1200,
-  "local_completed_runs": [],
-  "local_artifacts": "Preserved; excluded from main Kaggle comparison. No resume on laptop.",
-  "kaggle_kernel": "niluhwiwiksrirahayu/sf-endekgan-main-combined-comparison",
-  "kaggle_version": 2,
-  "kaggle_status": "QUEUED",
-  "new_submission": false
+﻿{
+    "status":  "SUPERSEDED_BY_USER_LOCAL_GPU_RESUME",
+    "instruction":  "jgn gunakan GPU laptop ini, gunakan GPU kaggle paham",
+    "checked":  "2026-12-09T18:19:53+07:00",
+    "allowed_gpu_account":  "niluhwiwiksrirahayu",
+    "local_gpu_allowed":  true,
+    "local_target_processes_remaining":  0,
+    "local_gpu_memory_used_mib":  0,
+    "local_gpu_utilization_percent":  0,
+    "local_persisted_updates":  1200,
+    "local_completed_runs":  [
+
+                             ],
+    "local_artifacts":  "Preserved; excluded from main Kaggle comparison. No resume on laptop.",
+    "kaggle_kernel":  "niluhwiwiksrirahayu/sf-endekgan-main-combined-comparison",
+    "kaggle_version":  2,
+    "kaggle_status":  "QUEUED",
+    "new_submission":  false,
+    "latest_instruction":  "Resume local GPU; cancel both SF-EndekGAN Kaggle queues if possible",
+    "current_kaggle_cancellation":  "NOT_CONFIRMED_CLI_UNSUPPORTED",
+    "local_resume_checkpoint":  1200,
+    "updated_at":  "2026-12-09T18:48:04.9147425+07:00"
 }
