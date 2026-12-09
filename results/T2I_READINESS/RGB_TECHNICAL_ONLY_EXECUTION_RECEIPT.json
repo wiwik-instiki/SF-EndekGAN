@@ -1,0 +1,28 @@
+{
+  "status": "TECHNICAL_ONLY_INFERENCE_SUBMITTED_RUNNING",
+  "approval_sha256": "85be1c2e108d598e0f82dde9a95c2069d7aeceaa1d1bf8f00e18157963cf1aa1",
+  "training_release_sha256": "e366ef8c9bcf829c310f85bbea1428ab735e29ac07165ca2ca6c07e77081e164",
+  "design_sha256": "1acddd6edf56a1245039cd085441b97ca351913d185f5dc3857bfcb6b7d3eca9",
+  "kernel_id": "niluhwiwiksrirahayu/sf-endekgan-rgb-technical-only",
+  "notebook_sha256": "adc8ce054b9ab5e8881534e02ea39e6d67068c7c912a72d5e6703213adcee7ba",
+  "script_sha256": "28984db21ecc2601d3ae666b80d03f27de5bbe71376c80a07e03b5a4e187cdd8",
+  "source_checkpoint_hashes": {
+    "A": "cb04cc418732c0c117ea351d27a5096e987190f7aea85853e34ad988f5d51dd9",
+    "B": "3cd6f899e2c55b57e27683acba23ceeefbfd419cd96e707afba752b4a7b653fd",
+    "C": "1932ee9841390e8e2a18f7374db86e7b403f6dad92d5e3112e80e6472c851c98",
+    "D": "57c4152177213297a50fcc283092ef6c132d964dbe72dfd216d5724583090a4e"
+  },
+  "private": true,
+  "target_images": 512,
+  "generated_images_verified": 0,
+  "optimizer_steps": 0,
+  "semantic_evaluation": "HOLD",
+  "kernel_submitted": true,
+  "kernel_status": "RUNNING",
+  "last_check": "2026-12-09T16:35:34+07:00",
+  "canonical_kernel": "niluhwiwiksrirahayu/sf-endekgan-rgb-technical-only",
+  "duplicate_last_status": "QUEUED",
+  "duplicate_cancellation_verified": false,
+  "submission_issue": "Initial title/id mismatch created alternate slug; first retry returned conflict. Canonical matching title pushed successfully. No supported cancellation method in installed CLI. Do not push again; only canonical output will be used.",
+  "limitations": "Kaggle worker RUNNING; 0/512 outputs verified. No optimizer invocation in technical-only script. Original semantic key not used; no generated images viewed, no semantic claims. An alternate-slug duplicate remains queued, no supported cancellation verified."
+}

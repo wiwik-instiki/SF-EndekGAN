@@ -226,3 +226,6 @@ User approved inference scope using existing checkpoints, no retraining. Separat
 
 ## Final AI visual pair assessment (2026-12-09)
 All 16 source/alternative pairs visually assessed by AI before any generated outputs viewed. 11 supported, 5 ambiguous. Not human custodian approval. Candidate key and model unchanged; inference under original semantic protocol remains HOLD. See results/T2I_READINESS/RGB_AI_VISUAL_PAIR_REVIEW_RECEIPT.json.
+
+## Technical-only inference launch (2026-12-09)
+User authorized separate 512-image technical-only inference using four verified final checkpoints. Private Tesla T4 notebook submitted, canonical worker RUNNING at 16:35 WIB. No new optimizer updates or semantic scoring; output count not yet verified. Alternate-slug duplicate remained QUEUED following initial title/id mismatch; no further submissions. See results/T2I_READINESS/RGB_TECHNICAL_ONLY_EXECUTION_RECEIPT.json.
