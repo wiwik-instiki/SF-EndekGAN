@@ -1,0 +1,22 @@
+{
+  "status": "AI_VISUAL_REVIEW_COMPLETE_HUMAN_CUSTODIAN_HOLD",
+  "training_release_sha256": "e366ef8c9bcf829c310f85bbea1428ab735e29ac07165ca2ca6c07e77081e164",
+  "design_sha256": "1acddd6edf56a1245039cd085441b97ca351913d185f5dc3857bfcb6b7d3eca9",
+  "candidate_key_sha256": "8764a786479cafe01e5904e9b00dc2ca50faa02361e93ba26512789bf9a11ee2",
+  "pairs_examined": 16,
+  "ai_supported": 11,
+  "ai_ambiguous": 5,
+  "ambiguous_review_ids": [
+    "56",
+    "58",
+    "59",
+    "63",
+    "64"
+  ],
+  "human_custodian_approved": 0,
+  "generated_images_viewed": 0,
+  "training_repeated": false,
+  "original_key_unchanged": true,
+  "private_visual_assessment_sha256": "836cda66c580c6e780f73090c7f5288daefcecf1c4863043f23ea89b350032a7",
+  "limitations": "AI visual assessment only, not independent human review. No negative_verified flags changed. Numeric palette denotes dominant chromatic-channel shares; near-achromatic fallback is not observed palette. Resolve ambiguous alternatives prospectively before blinded semantic inference, or explicitly authorize a separate nonsemantic technical-only inference scope."
+}
