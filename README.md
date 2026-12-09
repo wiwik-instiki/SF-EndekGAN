@@ -215,3 +215,6 @@ Exploratory scope approved; separate training-only guard retains actual private 
 
 ## Exploratory A-D pilot launch (2026-12-09)
 User confirmed private cloud processing permission. Hash-bound release passed local guard; private Kaggle dataset (48 train images, 16 development metadata rows, zero development/test images) uploaded successfully. Single seed-42 A-D notebook version 1 reported RUNNING at 12:38 WIB. Target 1,200 updates, bounded two-hour session; no optimizer steps yet verified. Independent evaluation and claims remain HOLD. See results/T2I_READINESS/RGB_EXPLORATORY_PILOT_LAUNCH_RECEIPT.json.
+
+## Exploratory training completion (2026-12-09)
+All four arms reached 300 updates (1,200 total); all recorded losses finite. Measured per-update time 147.61 seconds, excluding overhead. See results/T2I_READINESS/RGB_EXPLORATORY_TRAINING_SUMMARY.json and RGB_EXPLORATORY_LOSS_BLOCKS.csv. Training losses do not establish generation quality; independent evaluation remains pending. No retraining.

@@ -1,0 +1,77 @@
+{
+  "status": "TRAINING_COMPLETE_ARTIFACT_VERIFICATION_IN_PROGRESS",
+  "release_sha256": "e366ef8c9bcf829c310f85bbea1428ab735e29ac07165ca2ca6c07e77081e164",
+  "seed": 42,
+  "completed_arms": 4,
+  "completed_updates": 1200,
+  "nonfinite_logged_values": 0,
+  "gpu_update_seconds": 147.61442164200037,
+  "arms": {
+    "A": {
+      "updates": 300,
+      "finite_losses": true,
+      "final_checkpoint_sha256": "cb04cc418732c0c117ea351d27a5096e987190f7aea85853e34ad988f5d51dd9",
+      "checkpoint_verified": true,
+      "last50_mean": {
+        "D": 2.543397159576416,
+        "G": 1.8515242570638657,
+        "adv": 0.9075973853096366,
+        "global_alignment": 0.9439268779754638,
+        "E1": 0.33912631750106814,
+        "E2": 0.391112334728241
+      },
+      "run_log_sha256": "053679242b8c34be81868356a5594cd17698196cc1ef5470340eaad07431cf26"
+    },
+    "B": {
+      "updates": 300,
+      "finite_losses": true,
+      "final_checkpoint_sha256": "3cd6f899e2c55b57e27683acba23ceeefbfd419cd96e707afba752b4a7b653fd",
+      "checkpoint_verified": true,
+      "last50_mean": {
+        "D": 1.9479681587219237,
+        "G": 1.367714661359787,
+        "adv": 0.8397249075770378,
+        "global_alignment": 0.5279897579550743,
+        "E1": 0.3039336037635803,
+        "E2": 0.3493396705389023
+      },
+      "run_log_sha256": "f87b80f8bb8f401878c9902deae83b7045b293f6294632cec5b3d3777cd2d2f0"
+    },
+    "C": {
+      "updates": 300,
+      "finite_losses": true,
+      "final_checkpoint_sha256": "1932ee9841390e8e2a18f7374db86e7b403f6dad92d5e3112e80e6472c851c98",
+      "checkpoint_verified": true,
+      "last50_mean": {
+        "D": 1.8953264045715332,
+        "G": 1.515774468779564,
+        "adv": 0.8018029944598675,
+        "global_alignment": 0.4855425923317671,
+        "E1": 0.3170096510648727,
+        "E2": 0.22842887461185454
+      },
+      "run_log_sha256": "241e73fe543ca87bffc059b4e2bee50e1bf5b64d7469456c45f8bc4775d7ead2"
+    },
+    "D": {
+      "updates": 300,
+      "finite_losses": true,
+      "final_checkpoint_sha256": "57c4152177213297a50fcc283092ef6c132d964dbe72dfd216d5724583090a4e",
+      "checkpoint_verified": false,
+      "last50_mean": {
+        "D": 1.9949225854873658,
+        "G": 1.7742852687835693,
+        "adv": 0.7254033114761114,
+        "global_alignment": 0.5432121750712394,
+        "E1": 0.27766159892082215,
+        "E2": 0.2280081871151924
+      },
+      "run_log_sha256": "a1e8da5d81c0d98b62ac2b70bdc2d8b305a766c7bb40f80d8989be726d5838c9"
+    }
+  },
+  "checkpoint_bytes_verified": 3,
+  "checkpoint_count": 4,
+  "training_repeated": false,
+  "independent_evaluation_status": "HOLD_PENDING_CUSTODIAN_CONFIRMATION",
+  "training_loss_only": true,
+  "limitations": "Losses measured on training batches with different optimized objectives; not held-out quality, semantic fidelity, diversity, novelty or generalization. GPU update time excludes setup and checkpoint I/O. No generated outputs inspected."
+}
