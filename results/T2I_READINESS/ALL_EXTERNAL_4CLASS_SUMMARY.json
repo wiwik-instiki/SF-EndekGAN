@@ -1,0 +1,70 @@
+{
+  "status": "COMPLETE_PROVISIONAL_FOUR_CLASS_CATALOG",
+  "external_image_views": 4130,
+  "external_nominal_original_candidates": 665,
+  "external_archive_augmentation_views": 3465,
+  "primary_training_images": 295,
+  "combined_image_views": 4425,
+  "metadata_only_records": 102,
+  "class_counts_combined": {
+    "geometris": 1944,
+    "dekoratif": 1502,
+    "flora": 909,
+    "fauna": 70
+  },
+  "class_counts_external_views": {
+    "geometris": 1899,
+    "dekoratif": 1412,
+    "flora": 791,
+    "fauna": 28
+  },
+  "class_counts_external_candidates": {
+    "geometris": 331,
+    "dekoratif": 190,
+    "flora": 136,
+    "fauna": 8
+  },
+  "by_dataset_views": {
+    "WoofNET": 3600,
+    "Bali2026": 374,
+    "EndekGAN40": 156,
+    "Primary": 295
+  },
+  "external_candidates_by_class_and_dataset": {
+    "WoofNET": {
+      "geometris": 181,
+      "dekoratif": 144,
+      "flora": 75
+    },
+    "Bali2026": {
+      "geometris": 51,
+      "flora": 22,
+      "dekoratif": 28,
+      "fauna": 8
+    },
+    "EndekGAN40": {
+      "flora": 39,
+      "dekoratif": 18,
+      "geometris": 99
+    }
+  },
+  "training_eligibility_counts": {
+    "UNRESOLVED_TYPE_OR_PROVENANCE": 3656,
+    "NON_ENDEK_AUXILIARY_ONLY": 234,
+    "ENDEK_METADATA_CANDIDATE": 84,
+    "UNPAIRED_LOW_RES": 156,
+    "PRIMARY_TRAIN": 295
+  },
+  "development_sealed": 37,
+  "test_sealed": 37,
+  "quarantined_primary": 1,
+  "independent_external_sources_verified": 0,
+  "generated_images_or_new_optimizer_steps": 0,
+  "limitations": [
+    "All class assignments are provisional AI visual sorting, not independent expert annotation. Decorative includes ambiguous/mixed visual motifs, not a new class.",
+    "665 nominal candidate images include 56 raw Bali photos that may duplicate processed originals. 3465 derivative views are not independent source images.",
+    "All original WoofNET archive variants remain grouped by source identifier; provisional design grouping is incomplete. Non-Endek Bali textiles and 40x40 unpaired images retained as auxiliary/reserve only.",
+    "Catalog is not a released training manifest. Existing evaluation splits and earlier experiment artifacts unchanged."
+  ],
+  "manifest_sha256": "2e848fc9120c45c0174960bc6f7eccba5516376316cfadde6cab841b8f5cbcc7"
+}

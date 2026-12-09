@@ -1,0 +1,10 @@
+{
+  "status": "ERROR_CONFIRMED",
+  "contract_sha256": "5a21ec67e7a7688df1bcde77d3a806a872ac4bb2b486702378b52e8cd81062a5",
+  "last_persisted_updates": 100,
+  "completed_runs": 0,
+  "cause": "Randomly shuffled batch contained insufficient cross-category contrastive negatives. Same-class negatives excluded by existing objective.",
+  "repair": "Use deterministic mixed-class batch selection with at least two distinct categories; preserve full source coverage. Do not change model objective or prior contract; freeze a new execution receipt.",
+  "retry_submitted": false,
+  "evaluation_available": false
+}
