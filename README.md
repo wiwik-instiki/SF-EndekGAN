@@ -194,3 +194,6 @@ Two additional internal substitutions completed. 48 train / 16 development, 64 u
 
 ## RGB pilot design approval (2026-12-09)
 PI approved technical design conditionally. Two existing manifests and six code hashes verified; private release staging contains derived palette targets and candidate blinded trial key, not approved data or review. GPU release HOLD pending rights, lineage or documented allowed scope, custodian validation and other protocol gates. No optimizer steps, no new architecture. See results/T2I_READINESS/RGB_PILOT_DESIGN_LOCK_RECEIPT.json.
+
+## Synthetic runtime and GPU release preflight (2026-12-09)
+Synthetic Arm D CPU checkpoint/resume passed with zero loss/state difference; actual research updates remain zero. Code-only private T4 probe notebook staged locally, not uploaded. ACTIG Scopus record corroborated through institutional portals; SF-GAN full-text and record remain pending. See results/T2I_READINESS/RGB_GPU_RELEASE_PROGRESS.json.

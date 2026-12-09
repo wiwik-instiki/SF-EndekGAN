@@ -1,0 +1,18 @@
+{
+  "ACTIG": {
+    "doi": "10.1007/s11263-025-02371-0",
+    "scopus_record_number": "105000044048",
+    "sources": [
+      "https://researchportal.bath.ac.uk/en/publications/attribute-centric-compositional-text-to-image-generation/",
+      "https://research.uni-hannover.de/en/publications/attribute-centric-compositional-text-to-image-generation/"
+    ],
+    "status": "SCOPUS_RECORD_NUMBER_CORROBORATED_BY_TWO_INSTITUTIONAL_PORTALS_DIRECT_SCOPUS_PAGE_INACCESSIBLE"
+  },
+  "SF-GAN": {
+    "doi": "10.1016/j.eswa.2024.125583",
+    "source": "https://www.sciencedirect.com/science/article/pii/S0957417424024503",
+    "status": "DOI_AND_PUBLISHER_ABSTRACT_CONFIRMED_FULL_TEXT_AND_SCOPUS_RECORD_PENDING"
+  },
+  "checked": "2026-12-09",
+  "limitations": "No assertion of novelty, no Scopus API verification, no Mendeley audit."
+}

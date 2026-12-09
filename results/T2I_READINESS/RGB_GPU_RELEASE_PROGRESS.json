@@ -1,0 +1,30 @@
+{
+  "status": "CPU_SYNTHETIC_RESUME_PASS_CODE_ONLY_T4_PROBE_READY_RELEASE_HOLD",
+  "design_sha256": "1acddd6edf56a1245039cd085441b97ca351913d185f5dc3857bfcb6b7d3eca9",
+  "code_hashes_verified": 6,
+  "cpu_runtime_receipt_sha256": "6b91a7ca49ed3feb92f30cfbee84b6a6b2ef145a75c102f3f673c36fcb9b1dff",
+  "probe_notebook_sha256": "e7e64ca370af9d12fa24618dabe3a48cfef0fbf2b810da7d2d9717923196c21e",
+  "probe_code_sha256": {
+    "sf_endekgan_candidate.py": "7dba530b9bd4e93b1fd1a7c1c661dfc8dc4220a1be948c7f99d2357559655ec4",
+    "sf_endekgan_role_alignment.py": "ae0bc3e3d2c26bf82115b64638647d49a50ff893fd9d9ea5b1d713b3ec78dbda",
+    "run_role_alignment_pilot.py": "c5fa8c8345fd4d7d0ac60f8424cc70a8e9e81efa8a18dda93df343ed1867e95f",
+    "synthetic_runtime_resume_probe.py": "656d19782f13e639536833b7a0f91b7c253492f8f5828056a626e6306280d0ac"
+  },
+  "probe_contains_research_data": false,
+  "probe_private": true,
+  "probe_uploaded": false,
+  "target_account": "niluhwiwiksrirahayu",
+  "configured_cli_account": "agusperdana",
+  "target_account_authenticated": false,
+  "cuda_probe_run": false,
+  "research_optimizer_steps": 0,
+  "actual_release_created": false,
+  "remaining": [
+    "Owner confirmation of private cloud processing rights",
+    "Actual source lineage or explicitly authorized exploratory scope with truthful documented exception; current guard still requires group adjudication",
+    "Custodian confirmation of existing 16 same-category negative caption alternatives, not new caption audit",
+    "SF-GAN prior-art disposition and formal validation",
+    "Target account authorization, T4 runtime probe, approved private release"
+  ],
+  "note": "No changes to locked design or runner. CPU test uses synthetic tensors and temporary trusted checkpoint only. No GPU session, no upload or account changes."
+}

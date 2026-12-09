@@ -1,0 +1,26 @@
+{
+  "status": "SYNTHETIC_RUNTIME_RESUME_PASS",
+  "device": "cpu",
+  "torch": "2.3.1+cpu",
+  "gpu_name": null,
+  "first_step_losses": [
+    3.113206624984741,
+    1.6322436332702637
+  ],
+  "continuation_losses": [
+    3.3114964962005615,
+    1.8269474506378174
+  ],
+  "resumed_losses": [
+    3.3114964962005615,
+    1.8269474506378174
+  ],
+  "max_loss_delta": 0.0,
+  "max_state_delta": 0.0,
+  "temporary_checkpoint_sha256": "b89f6532adcb067f6a80f8ad5daaaf38b80354a3b3fd5ef7dfafb5a7b6369235",
+  "synthetic_paired_updates_executed": 3,
+  "research_optimizer_steps": 0,
+  "research_data_accessed": false,
+  "pilot_authorized": false,
+  "limitations": "Synthetic Arm D optimizer/restore probe only. Does not execute full training runner, evaluate model performance or establish two-hour GPU budget."
+}
