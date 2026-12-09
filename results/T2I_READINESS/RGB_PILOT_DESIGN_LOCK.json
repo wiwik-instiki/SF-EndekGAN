@@ -1,0 +1,249 @@
+{
+  "schema": "4.2",
+  "research_id": "SF-EndekGAN",
+  "status": "DESIGN_LOCKED_RELEASE_HOLD",
+  "topic": "Original locked SF-EndekGAN text-to-image generation of Balinese Endek textile motifs",
+  "target_publisher": "Springer Nature",
+  "target_journal": "Discover Artificial Intelligence",
+  "article_type": "Research",
+  "primary_references": [
+    {
+      "doi": "10.1016/j.eswa.2024.125583",
+      "method": "SF-GAN",
+      "evidence": "publisher abstract/snippets; full text pending",
+      "indexed_status": "HOLD"
+    },
+    {
+      "doi": "10.1007/s11263-025-02371-0",
+      "method": "ACTIG",
+      "evidence": "full HTML sections 3, 4",
+      "indexed_status": "HOLD"
+    }
+  ],
+  "dataset": {
+    "primary_unique_sources": 370,
+    "split_counts": [
+      296,
+      37,
+      37
+    ],
+    "license_verified": false,
+    "grouping_unit": "physical fabric/design, not yet adjudicated",
+    "source_manifest_sha256": "192edc911d4deee51ea2ff507b67365275425ec26d1cf38a12864799fa1ee56c",
+    "pilot_candidate_queue_sha256": "6cdd228b49839e85e736156486cccc964d5a4719e1d354c3f44eba1e3b56ad32",
+    "dev_queue_sha256": "b7adb62252866b721731f949fe0d1008ba16e06906a4ddf5f5b3e7302b297cca",
+    "independent_test_locked": false,
+    "leakage_audit_status": "SELECTED_64_THRESHOLD_SCREEN_PASS_PHYSICAL_LINEAGE_UNVERIFIED",
+    "technical_qa": {
+      "train": {
+        "count": 48,
+        "sha256": "f6ca4c1c2b0acbe9d09be5fa42b34484fbd2a00ea75dfd236df57baa81a5ba1c",
+        "by_category": {
+          "dekoratif": 12,
+          "fauna": 12,
+          "flora": 12,
+          "geometris": 12
+        },
+        "edit_eligible": 40,
+        "eligible_by_category": {
+          "dekoratif": 11,
+          "fauna": 9,
+          "flora": 12,
+          "geometris": 8
+        }
+      },
+      "development": {
+        "count": 16,
+        "sha256": "782e25306127fd44ee2fcaa99851ccb3a2a4c6528ac6afccc5a60b88d13e2598",
+        "by_category": {
+          "dekoratif": 4,
+          "fauna": 4,
+          "flora": 4,
+          "geometris": 4
+        },
+        "edit_eligible": 15,
+        "eligible_by_category": {
+          "dekoratif": 4,
+          "fauna": 4,
+          "flora": 4,
+          "geometris": 3
+        }
+      }
+    },
+    "candidate_manifest_hashes": {
+      "train": "f6ca4c1c2b0acbe9d09be5fa42b34484fbd2a00ea75dfd236df57baa81a5ba1c",
+      "development": "782e25306127fd44ee2fcaa99851ccb3a2a4c6528ac6afccc5a60b88d13e2598"
+    }
+  },
+  "hypotheses": [
+    {
+      "rq": "RQ1",
+      "contribution": "role-aware semantic fusion",
+      "mechanism": "shared encoder role pooling",
+      "control": "B vs A",
+      "metric": "independent matched/mismatched caption accuracy",
+      "failure_condition": "no useful improvement; parameter mismatch unresolved"
+    },
+    {
+      "rq": "RQ2",
+      "contribution": "attribute-preserving contrastive alignment",
+      "mechanism": "E1 exact color-channel equivariance and E2 role ranking",
+      "control": "C vs B and D vs C",
+      "metric": "palette TV and adjacent RGB distance-map error; diversity/semantic co-gates",
+      "failure_condition": "see proposal; no evidence of arbitrary edit preservation"
+    },
+    {
+      "rq": "RQ3",
+      "contribution": "RGB quality and computational tradeoff",
+      "control": "matched baselines in main study",
+      "metric": "KID/FID exploratory for small n; LPIPS and compute",
+      "failure_condition": "no competitive evidence"
+    },
+    {
+      "rq": "RQ4",
+      "contribution": "external generalization",
+      "control": "sealed independent test only",
+      "metric": "same quality and semantic metrics",
+      "failure_condition": "no verified sources or no evidence"
+    }
+  ],
+  "pilot": {
+    "development_only": true,
+    "seed": 42,
+    "max_runs": 4,
+    "updates_per_arm": 300,
+    "max_gpu_hours": 2,
+    "status": "NOT_RUN",
+    "arms": [
+      "A global",
+      "B role pooling",
+      "C B+E2",
+      "D C+E1"
+    ],
+    "success_criteria": {
+      "contrast": "D-C",
+      "minimum_palette_error_reduction": 0.05,
+      "minimum_structure_error_reduction": 0.02,
+      "maximum_semantic_accuracy_drop": 0.05,
+      "maximum_relative_diversity_drop": 0.1,
+      "require_all_final_checkpoints_finite": true,
+      "zero_control_diversity": "INDETERMINATE_NOT_PASS",
+      "separate_contrasts": [
+        "B-A",
+        "C-B",
+        "D-C"
+      ],
+      "scope": "Prospective exploratory engineering criteria, not confirmed novelty."
+    },
+    "failure_criteria": "no finite checkpoint, invalid data, budget exceeded or failure of prespecified co-gates",
+    "batch_sources": 8,
+    "fixed_noise_ids_proposed": [
+      42,
+      123,
+      2025,
+      3407
+    ],
+    "development_evaluation": {
+      "semantic": "two blinded reviewers; verified same-category contradictory caption; UNSURE incorrect; source-level mean across 4 noise draws and 2 reviewers",
+      "palette": "hard RGB dominant-channel TV; maximum error for chroma <0.10",
+      "structure": "mean normalized adjacent RGB vector-distance-map error",
+      "diversity": "pixel L1 proxy over noise pairs; not LPIPS",
+      "comparison": "D vs C: palette TV improvement >=0.05, structure improvement >=0.02; no matched caption accuracy loss >0.05 absolute and no diversity loss >10% relative. C vs B and B vs A report separate deltas; no confirmatory novelty from pilot. If baseline diversity zero, cannot pass relative co-gate without manual adjudication.",
+      "quality": "blinded qualitative quality review; independent KID/LPIPS pending final experiment, no claim of metric implementation",
+      "threshold_status": "DESIGN_LOCKED"
+    },
+    "resolution": [
+      128,
+      128,
+      3
+    ],
+    "paired_images_per_batch": 16,
+    "optimizer": "Adam",
+    "learning_rate": 0.0002,
+    "betas": [
+      0,
+      0.9
+    ],
+    "checkpoint_interval": 10,
+    "milestones": [
+      100,
+      200,
+      300
+    ],
+    "fixed_noise_ids": [
+      42,
+      123,
+      2025,
+      3407
+    ],
+    "planned_total_committed_updates": 1200,
+    "budget_policy": "7200 seconds maximum total session budget; runner measures update seconds; separate wall-clock limit required."
+  },
+  "final_protocol": {
+    "seed_list": [
+      42,
+      123,
+      2025
+    ],
+    "code_commit_sha": "2c42ebb68b092780c51f286aed53b466d8af370d",
+    "test_usage_policy": "LOCKED_NO_TUNING",
+    "stop_rule": "one bounded pilot, no new version or repeated test tuning"
+  },
+  "decision": {
+    "status": "DESIGN_APPROVED_CONDITIONAL_RELEASE_HOLD",
+    "approved_by_pi": false,
+    "approval_record": "Design approved in chat 2026-12-09; execution release not approved because conditional requirements remain unmet.",
+    "frozen_at": "",
+    "contract_sha256": ""
+  },
+  "contribution_profile": {
+    "journal_policy_url": "https://link.springer.com/journal/44163/aims-and-scope",
+    "policy_checked_at": "2026-12-08",
+    "article_type": "Research",
+    "contribution_type": "INCREMENTAL + EMPIRICAL",
+    "novelty_level": "INSUFFICIENT_EVIDENCE",
+    "required_level_rationale": "journal welcomes new approaches and evidence of effectiveness; no universal novelty threshold",
+    "distinct_contribution": "proposed paired palette equivariance plus role ranking; not proven unique",
+    "evidence_plan": "matched four-arm pilot and independent external evaluation",
+    "journal_fit_status": "CONDITIONAL_GO",
+    "contribution_status": "REVISE"
+  },
+  "evidence": {
+    "proposal_sha256": "292752d9fcc9ae673df0b0ab7943ac6046265780bca4eb8769d8eaff3f73ef30",
+    "technical_audit_sha256": "dc8427eef054c82941fc2e0b27aeca59c1584d105baba94584817c040f84be19",
+    "data_qa_sha256": "e2db3af539ccd7109bdd176540ea491644a3529728d4ae6f8c3550777f596199",
+    "code_sha256": {
+      "sf_endekgan_candidate.py": "7dba530b9bd4e93b1fd1a7c1c661dfc8dc4220a1be948c7f99d2357559655ec4",
+      "sf_endekgan_role_alignment.py": "ae0bc3e3d2c26bf82115b64638647d49a50ff893fd9d9ea5b1d713b3ec78dbda",
+      "run_role_alignment_pilot.py": "c5fa8c8345fd4d7d0ac60f8424cc70a8e9e81efa8a18dda93df343ed1867e95f",
+      "independent_rgb_evaluator.py": "886faa3b2f7898856dfdec964975f5e87376e2241e43f454564f8b188972c09b",
+      "rgb_evaluator_preflight.py": "34a58860b21f96ba09b3792a1c8d92d435f401947cb45547cb230fec94d55609",
+      "export_blind_development.py": "cf5615abdee78dfd6bffebf371f6f6d0ce7e0ab136afe6f3fa2f2eed66d70bb1"
+    },
+    "final_manifest_verification_sha256": "745736aa69620d86b9f45f0863d0872e50c4d548b89d17d668cffcaaf122cbc5"
+  },
+  "deviations": [],
+  "release_blockers": [
+    "Actual data permission for private Kaggle processing not evidenced",
+    "Physical design lineage not verified; any narrower exploratory exception must be explicitly authorized and implemented without false attestation",
+    "Candidate development negative captions require custodian confirmation; none marked verified",
+    "Prior-art full-text/EID gap requires completion or documented allowed exception; formal V3 validation incomplete",
+    "Account CLI mismatch (last checked agusperdana); target account niluhwiwiksrirahayu not live verified",
+    "CUDA runtime and checkpoint restore untested"
+  ],
+  "parent_contract_sha256": "e92dea6c0f51328583811a547c03d799140e2054e14bc9a8edffca89c96a69dc",
+  "design_lock": {
+    "pi_design_decision": "APPROVE_DESIGN",
+    "record_date": "2026-12-09",
+    "user_instruction": "lanjut: Rekomendasi keputusan: APPROVE DESIGN \u2014 RELEASE GPU setelah persyaratan substantif dan teknis terpenuhi.",
+    "scope": "Technical design approval only; conditional GPU release; not attestation of rights, source lineage, or formal release.",
+    "original_manifest_unchanged": true,
+    "architecture_changed": false,
+    "additional_data_audit": false
+  },
+  "pilot_scope_amendment": {
+    "technical_captions": "PI previously directed use of expert-guided metadata and AI technical caption checks. Formal approval of release procedure must distinguish technical review from independent human adjudication.",
+    "external": "Not required for internal pilot; retained for final independent generalization claims.",
+    "scope": "Exploratory RGB only; no A2 or V14; no official test."
+  }
+}

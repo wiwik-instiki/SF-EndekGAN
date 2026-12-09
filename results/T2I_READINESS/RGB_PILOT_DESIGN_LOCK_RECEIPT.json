@@ -1,0 +1,28 @@
+{
+  "status": "DESIGN_APPROVED_SAVED_RELEASE_HOLD",
+  "design_sha256": "1acddd6edf56a1245039cd085441b97ca351913d185f5dc3857bfcb6b7d3eca9",
+  "original_manifest_hashes_verified": 2,
+  "code_hashes_verified": 6,
+  "train_sources": 48,
+  "dev_sources": 16,
+  "candidate_negative_pairs": 16,
+  "candidate_blind_trials": 256,
+  "verified_negative_pairs": 0,
+  "dev_unknown_tokens": 16,
+  "dev_nonpadding_tokens": 738,
+  "palette_targets_prepared": 64,
+  "original_manifest_unchanged": true,
+  "architecture_changed": false,
+  "no_additional_visual_audit": true,
+  "gpu_launched": false,
+  "optimizer_steps": 0,
+  "approved_release_created": false,
+  "release_blockers": [
+    "Actual data permission for private Kaggle processing not evidenced",
+    "Physical design lineage not verified; any narrower exploratory exception must be explicitly authorized and implemented without false attestation",
+    "Candidate development negative captions require custodian confirmation; none marked verified",
+    "Prior-art full-text/EID gap requires completion or documented allowed exception; formal V3 validation incomplete",
+    "Account CLI mismatch (last checked agusperdana); target account niluhwiwiksrirahayu not live verified",
+    "CUDA runtime and checkpoint restore untested"
+  ]
+}
