@@ -86,8 +86,8 @@ def run(path,out):
         if arm in state["finished"]:continue
         torch.manual_seed(42);torch.cuda.manual_seed_all(42);random.seed(42);np.random.seed(42)
         E=RoleSemanticStudent(len(vocab)+2).to(device);G=Generator().to(device);D=Discriminator().to(device)
-        go=torch.optim.Adam(list(E.parameters())+list(G.parameters()),lr=2e-4,betas=(0,.9))
-        do=torch.optim.Adam(D.parameters(),lr=2e-4,betas=(0,.9))
+        go=torch.optim.Adam(list(E.parameters())+list(G.parameters()),lr=2e-4,betas=(0.0,.9))
+        do=torch.optim.Adam(D.parameters(),lr=2e-4,betas=(0.0,.9))
         rng=torch.Generator(device="cpu").manual_seed(42)
         dest=out/arm;dest.mkdir(exist_ok=True);start=0;history=[]
         receipt=dest/"LATEST_CHECKPOINT.json"

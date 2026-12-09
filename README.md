@@ -200,3 +200,6 @@ Synthetic Arm D CPU checkpoint/resume passed with zero loss/state difference; ac
 
 ## Scoped Kaggle access readiness (2026-12-09)
 Both prior-art Scopus record numbers identified via PlumX/institutional metadata; direct Scopus and SF-GAN full text pending. Scoped target-account setup prepared locally, missing credential preflight correctly refuses upload. Locked code and manifests unchanged; actual release and training remain HOLD. See results/T2I_READINESS/RGB_RELEASE_ACCESS_STATUS.json.
+
+## Adam compatibility amendment (2026-12-09)
+The initial synthetic T4 probe failed because current PyTorch requires both Adam betas to be floats. Patched only 0 to 0.0 in probe and pilot runner. Original design hash preserved; revised implementation hashes are in RGB_GPU_COMPATIBILITY_RECEIPT.json. No research dataset was used and no training release was approved.

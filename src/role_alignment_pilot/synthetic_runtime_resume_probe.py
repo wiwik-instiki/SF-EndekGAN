@@ -24,8 +24,8 @@ def main(device,out):
     eligible=torch.tensor([True,True],device=device)
     def models():
         E=RoleSemanticStudent(8).to(device);G=Generator().to(device);D=Discriminator().to(device)
-        go=torch.optim.Adam(list(E.parameters())+list(G.parameters()),lr=.0002,betas=(0,.9))
-        do=torch.optim.Adam(D.parameters(),lr=.0002,betas=(0,.9))
+        go=torch.optim.Adam(list(E.parameters())+list(G.parameters()),lr=.0002,betas=(0.0,.9))
+        do=torch.optim.Adam(D.parameters(),lr=.0002,betas=(0.0,.9))
         return E,G,D,go,do
     def step(m):
         E,G,D,go,do=m

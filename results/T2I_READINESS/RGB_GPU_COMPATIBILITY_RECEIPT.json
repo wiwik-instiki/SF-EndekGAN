@@ -1,0 +1,30 @@
+{
+  "status": "COMPATIBILITY_PATCH_READY",
+  "original_design_sha256": "1acddd6edf56a1245039cd085441b97ca351913d185f5dc3857bfcb6b7d3eca9",
+  "changes": {
+    "synthetic_runtime_resume_probe.py": {
+      "before": "656d19782f13e639536833b7a0f91b7c253492f8f5828056a626e6306280d0ac",
+      "after": "fcfeb73dc920079fa6219524bdc09b0f7661655f5f74f1f7f0b857a264437f1e",
+      "replacement_count": 2
+    },
+    "run_role_alignment_pilot.py": {
+      "before": "c5fa8c8345fd4d7d0ac60f8424cc70a8e9e81efa8a18dda93df343ed1867e95f",
+      "after": "12d7ba1b72805a39c8d1e30afe431dc0b76d35ab4063b0171c4216b138d4a6f6",
+      "replacement_count": 2
+    }
+  },
+  "model_architecture_changed": false,
+  "mathematical_hyperparameters_changed": false,
+  "research_optimizer_steps": 0,
+  "original_error": "ValueError: betas must be either both floats or both Tensors",
+  "probe_notebook_sha256": "5dcdd57e3ac8a41e96f3b710338876368d0cb07273112978bfdf1d13cd6793cf",
+  "probe_code_sha256": {
+    "sf_endekgan_candidate.py": "7dba530b9bd4e93b1fd1a7c1c661dfc8dc4220a1be948c7f99d2357559655ec4",
+    "sf_endekgan_role_alignment.py": "ae0bc3e3d2c26bf82115b64638647d49a50ff893fd9d9ea5b1d713b3ec78dbda",
+    "run_role_alignment_pilot.py": "12d7ba1b72805a39c8d1e30afe431dc0b76d35ab4063b0171c4216b138d4a6f6",
+    "synthetic_runtime_resume_probe.py": "fcfeb73dc920079fa6219524bdc09b0f7661655f5f74f1f7f0b857a264437f1e"
+  },
+  "retry_limit_seconds": 600,
+  "approved_release_created": false,
+  "timestamp": "2026-12-09T09:31:54"
+}
