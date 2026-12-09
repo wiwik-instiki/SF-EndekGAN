@@ -1,0 +1,32 @@
+{
+  "status": "FINAL_TECHNICAL_RELEASE_PREFLIGHT_PASS_SUBSTANTIVE_APPROVAL_HOLD",
+  "design_sha256": "1acddd6edf56a1245039cd085441b97ca351913d185f5dc3857bfcb6b7d3eca9",
+  "candidate_release_sha256": "460f6f339ef6bd65b250e5854ba2cac52b231d57bc7d6b2f71a3fb7f58e03946",
+  "t4_verification_sha256": "783762809b9877192ff2cf706f8003d96b7454c18cef5e9411ccaaa9996e073b",
+  "code_hashes_verified": 6,
+  "manifest_hashes_verified": 2,
+  "train_sources": 48,
+  "development_sources": 16,
+  "technical_distractor_pairs_pass": 16,
+  "human_confirmed_distractor_pairs": 0,
+  "trial_bindings_pass": 256,
+  "choice_counts": {
+    "1": 132,
+    "2": 124
+  },
+  "development_unknown_tokens": 16,
+  "development_nonpadding_tokens": 738,
+  "candidate_guard_rejected": true,
+  "additional_runtime_tests": 0,
+  "new_dataset_audit": false,
+  "new_architecture": false,
+  "research_optimizer_steps": 0,
+  "approved_release_created": false,
+  "remaining": [
+    "Actual cloud processing permission",
+    "Explicit exploratory-scope/technical-caption approval; adapt guard truthfully after approval, not by declaring lineage verified",
+    "Custodian confirmation of 16 distractor pairs",
+    "Prior-art disposition and formal hash-bound execution release"
+  ],
+  "limitations": "Technical text/manifest binding only; not an independent adjudication of contradictory visual content, nor execution of evaluator on generated outputs. No cloud upload."
+}

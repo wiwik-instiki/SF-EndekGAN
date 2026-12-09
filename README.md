@@ -206,3 +206,6 @@ The initial synthetic T4 probe failed because current PyTorch requires both Adam
 
 ## Synthetic T4 runtime verification (2026-12-09)
 Kaggle version 2 completed on Tesla T4, PyTorch 2.11.0+cu130. Synthetic Arm D checkpoint restore yielded zero maximum loss/state delta. All four returned code hashes verified. Research updates remain zero; full pilot release remains HOLD. See results/T2I_READINESS/RGB_T4_RUNTIME_VERIFICATION.json.
+
+## Final technical release preflight (2026-12-09)
+Verified six code hashes, two staged manifests, 16 same-category distinct-text pairs and all 256 blinded trial bindings. Synthetic T4 result reused; candidate guard correctly refuses unauthorized release. No new dataset audit, runtime test, or research updates. Final substantive decisions and custodian confirmation remain HOLD. See results/T2I_READINESS/RGB_FINAL_RELEASE_PREFLIGHT.json.
