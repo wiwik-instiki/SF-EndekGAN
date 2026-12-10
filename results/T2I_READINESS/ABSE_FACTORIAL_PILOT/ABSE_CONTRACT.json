@@ -1,0 +1,58 @@
+{
+  "status": "AUTHORIZED_CONDITIONAL_PREFLIGHT_PASS",
+  "authorization": "User explicitly approved pilot 1200 updates on Kaggle if preflight PASS; no model block changes.",
+  "parent_contract_sha256": "15c054e4b97ee6643c4f63c54822d240398ea3fd403a367ffbbd2ad3c72e59c6",
+  "runner_sha256": "68eaef76992558891d90b5ec1900281098e0bcdfd02363826e09e67aa96b16b7",
+  "preflight_sha256": "a1938d8beb88081054853dbbe2764540ddd8d9f15739c4333d534ba8b934a964",
+  "cells": {
+    "T0": [
+      "legacy",
+      "legacy"
+    ],
+    "T1": [
+      "ABSE",
+      "legacy"
+    ],
+    "T2": [
+      "legacy",
+      "attribute-aware"
+    ],
+    "T3": [
+      "ABSE",
+      "attribute-aware"
+    ]
+  },
+  "seed": 42,
+  "steps_per_cell": 300,
+  "total_updates": 1200,
+  "train_sources": 300,
+  "development_sources": 37,
+  "noise_ids": [
+    42,
+    123,
+    2025,
+    3407
+  ],
+  "nominal_parameters": 5179207,
+  "architecture": "Same transformer, generator and discriminator source hashes; expanded vocabulary table common to all four arms. Fresh matched initialization, Arm D loss weights all unchanged.",
+  "acceptance_gates": {
+    "palette_absolute_gain_min": 0.03,
+    "swap_margin_min": 0.02,
+    "swap_margin_gain_min": 0.02,
+    "relative_embedding_min": 0.01,
+    "diversity_ratio_min": 0.9,
+    "structure_absolute_increase_max": 0.01
+  },
+  "gate_scope": "Heuristic preregistered development pilot gates, not literature-derived or statistically validated. T3 vs T0; report all four cells, main effects and interaction; semantic/visual quality requires independent review and is not implied by technical PASS. No automatic scale-up.",
+  "gpu": "Tesla T4 only",
+  "kaggle_account": "niluhwiwiksrirahayu",
+  "checkpoint_policy": "Retain step 100,200,300 per cell plus rolling LATEST. All generated NPZ/PNG ZIP, logs and metrics.",
+  "test_access": false,
+  "no_local_gpu": true,
+  "limitations": [
+    "Single seed, short 300-update diagnostic; no causal claim on authenticity.",
+    "Nominal parameter equality; active token rows differ by design.",
+    "Auxiliary vocabulary inherited but no auxiliary image training.",
+    "Known group and exact hash separation; physical design independence not independently proven."
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "device": "CPU",
+  "research_optimizer_steps": 0,
+  "synthetic_scalar_adam_replay": true,
+  "train_sources": 300,
+  "development_sources": 37,
+  "known_train_groups": 300,
+  "train_dev_exact_hash_overlap": 0,
+  "test_accessed": false,
+  "train_palette_eligible": 271,
+  "integer_mask_eligible": 271,
+  "schedule_coverage": 300,
+  "total_same_source_negative_pairs_over_300_batches": 2109,
+  "initialization_sha256": "674c9c767693e4921f84f7db5f1a1318fdd868e77098be5af7c7e52e2ad03b8f",
+  "nominal_parameters": 5179207,
+  "checks": [
+    {
+      "cell": "T0",
+      "loss": {
+        "D": 4.614595890045166,
+        "G": 3.2750978469848633,
+        "encoder_grad_l2": 0.0709320530295372,
+        "adv": -0.0334959402680397,
+        "global_alignment": 2.6391210556030273,
+        "E1": 0.3266880214214325,
+        "E2": 0.3427845537662506
+      },
+      "exact_resume_replay": true,
+      "embedding_grad_nonzero_rows": 43,
+      "nominal_params": 5179207
+    },
+    {
+      "cell": "T1",
+      "loss": {
+        "D": 4.642912864685059,
+        "G": 3.2869958877563477,
+        "encoder_grad_l2": 0.07761058956384659,
+        "adv": -0.033353980630636215,
+        "global_alignment": 2.649658679962158,
+        "E1": 0.3277946412563324,
+        "E2": 0.34289678931236267
+      },
+      "exact_resume_replay": true,
+      "embedding_grad_nonzero_rows": 51,
+      "nominal_params": 5179207
+    },
+    {
+      "cell": "T2",
+      "loss": {
+        "D": 4.683913707733154,
+        "G": 3.33968448638916,
+        "encoder_grad_l2": 0.07120263576507568,
+        "adv": -0.0334959402680397,
+        "global_alignment": 2.703707695007324,
+        "E1": 0.3266880214214325,
+        "E2": 0.3427845537662506
+      },
+      "exact_resume_replay": true,
+      "embedding_grad_nonzero_rows": 43,
+      "nominal_params": 5179207
+    },
+    {
+      "cell": "T3",
+      "loss": {
+        "D": 4.712353706359863,
+        "G": 3.351991891860962,
+        "encoder_grad_l2": 0.0782976746559143,
+        "adv": -0.033353980630636215,
+        "global_alignment": 2.7146546840667725,
+        "E1": 0.3277946412563324,
+        "E2": 0.34289678931236267
+      },
+      "exact_resume_replay": true,
+      "embedding_grad_nonzero_rows": 51,
+      "nominal_params": 5179207
+    }
+  ],
+  "limitations": "Known group and hash separation only; physical-design independence not independently established. Resume replay at initial state plus synthetic populated Adam; real CUDA recovery not exercised. Single seed, development-only."
+}

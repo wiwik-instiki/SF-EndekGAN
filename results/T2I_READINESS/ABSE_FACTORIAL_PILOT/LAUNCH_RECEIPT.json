@@ -1,0 +1,13 @@
+{
+  "status": "SUBMITTED_RUNNING_CONFIRMED",
+  "contract_sha256": "3e5500a48bcbb7ff0c33a5c300b87a44699da8945111b19de9ad70be6da3a21f",
+  "notebook_sha256": "e15e27594d2d7a2b3d940cfdb8238d3e004a150cac631e7441f4f2dee6139c81",
+  "notebook_bytes": 47515,
+  "kernel_id": "niluhwiwiksrirahayu/sf-endekgan-abse-factorial",
+  "kernel_submitted": true,
+  "total_updates": 1200,
+  "dataset_reused": true,
+  "kernel_version": 1,
+  "kernel_status": "RUNNING",
+  "last_checked": "2026-12-10T10:17:41+07:00"
+}
