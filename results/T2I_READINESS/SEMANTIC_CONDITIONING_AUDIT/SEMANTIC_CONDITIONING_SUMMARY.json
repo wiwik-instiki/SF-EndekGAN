@@ -1,0 +1,149 @@
+{
+  "status": "COMPLETE_CPU_DIAGNOSTIC",
+  "checkpoint_files_inventoried": 107,
+  "unique_checkpoint_hashes": 91,
+  "compatible_checkpoints_fully_audited": 45,
+  "legacy_inventory_only": 62,
+  "gradient_probe_count": 8,
+  "palette_binding_probe_count": 16,
+  "all_current_model_tensors_finite": true,
+  "optimizer_steps": 0,
+  "architecture_changed": false,
+  "test_accessed": false,
+  "ranges": {
+    "pilot": {
+      "count": 12,
+      "edit_embedding_relative_l2_range": [
+        0.0006286026909947395,
+        0.0036696670576930046
+      ],
+      "effective_rank_range": [
+        1.9619015455245972,
+        6.591402530670166
+      ],
+      "edit_to_noise_max": 0.021287054552806696
+    },
+    "main": {
+      "count": 17,
+      "edit_embedding_relative_l2_range": [
+        9.9070193755324e-06,
+        0.0038651013746857643
+      ],
+      "effective_rank_range": [
+        1.0759652853012085,
+        3.6400692462921143
+      ],
+      "edit_to_noise_max": 0.35618357444389553
+    },
+    "auxiliary": {
+      "count": 16,
+      "edit_embedding_relative_l2_range": [
+        1.9439783500274643e-05,
+        0.0033430454786866903
+      ],
+      "effective_rank_range": [
+        1.0460700988769531,
+        4.983755111694336
+      ],
+      "edit_to_noise_max": 0.1400140493915758
+    }
+  },
+  "arm_D_final_auxiliary": {
+    "checkpoint": "KAGGLE_AUXILIARY_DOCUMENTED_OUTPUT/auxiliary_comparison/auxiliary_then_endek/D/LATEST.pt",
+    "sha256": "5c162c5a4a5337f805640b190581e8cde808cc7f3d91988654243356bc3ec347",
+    "family": "auxiliary",
+    "regime": "auxiliary_then_endek",
+    "arm": "D",
+    "step": 1782,
+    "identity": "15c054e4b97ee6643c4f63c54822d240398ea3fd403a367ffbbd2ad3c72e59c6",
+    "vocab_size": 279,
+    "development_unique_encoded_prompts": 34,
+    "development_oov_tokens": 6,
+    "condition_norm_mean": 78.34214782714844,
+    "condition_centered_rms": 2.697535276412964,
+    "condition_effective_rank": 1.7947680950164795,
+    "edit_embedding_cosine_mean": 1.0,
+    "edit_embedding_relative_l2_mean": 0.0005597486742772162,
+    "cross_class_embedding_cosine_mean": 0.8336127996444702,
+    "pixel_edit_L1": 0.000163202581461519,
+    "pixel_noise_L1": 0.006810194347053766,
+    "pixel_class_roll_L1": 0.2219996452331543,
+    "pixel_zero_condition_L1": 0.20356999337673187,
+    "pixel_mean_condition_L1": 0.12701652944087982,
+    "pixel_10pct_condition_intervention_L1": 0.02965528517961502,
+    "edit_to_noise_ratio": 0.023964452869413906,
+    "condition_edit_rms": 0.0044027287513017654,
+    "condition_rms": 6.960142135620117,
+    "discriminator_edit_score_abs_delta": 0.00043642520904541016,
+    "image_text_diag_cosine_mean": 0.09217846393585205,
+    "image_text_edit_swap_cosine_mean": 0.09217843413352966,
+    "fc_cond_to_noise_weight_rms_ratio": 1.0125650442530894,
+    "adain_style_weight_rms_mean": 0.008732880931347609,
+    "tail_loss_means": {
+      "G": 3.849019603729248,
+      "D": 4.023891515731812,
+      "adv": 1.157815267369151,
+      "global_alignment": 2.1618661522865295,
+      "E1": 0.24399092495441438,
+      "E2": 0.28534726455807685
+    },
+    "loss_weights": {
+      "adv": 1,
+      "global_alignment": 1,
+      "E1_equivariance": 1.0,
+      "E2_ranking": 1.0
+    },
+    "all_model_tensors_finite": true,
+    "gradient_probe": {
+      "terms": {
+        "adv": {
+          "value": 0.362371027469635,
+          "condition_gradient_l2": 0.04401305690407753,
+          "active_weight": 1
+        },
+        "global_alignment": {
+          "value": 1.8152291774749756,
+          "condition_gradient_l2": 0.03139915689826012,
+          "active_weight": 1
+        },
+        "E1": {
+          "value": 0.34005969762802124,
+          "condition_gradient_l2": 0.008141843602061272,
+          "active_weight": 1.0
+        },
+        "E2": {
+          "value": 0.3310525119304657,
+          "condition_gradient_l2": 0.014749073423445225,
+          "active_weight": 1.0
+        }
+      },
+      "total_condition_gradient_l2": 0.055882230401039124,
+      "cosine_pairs": {
+        "adv__global_alignment": -0.1593804955482483,
+        "global_alignment__E1": 0.08682269603013992,
+        "global_alignment__E2": 0.025979820638895035,
+        "E1__E2": 0.3630429804325104
+      },
+      "scope": "one fixed 8-image development probe (four classes x two palettes); no optimizer, not training-batch gradients"
+    }
+  },
+  "arm_D_palette_binding": {
+    "arm": "D",
+    "regime": "auxiliary_then_endek",
+    "step": 1782,
+    "pos_rms": 0.013240189291536808,
+    "token_embedding_rms": 1.0034860372543335,
+    "pos_to_embedding_rms_ratio": 0.013194193840268733,
+    "actual_relative_delta_mean": 0.0005597486742772162,
+    "zero_pos_relative_delta_mean": 1.2154481510151527e-07,
+    "zero_pos_relative_delta_max": 1.642399354295776e-07
+  },
+  "principal_finding": "Palette edits preserve within-role token multisets; zero positional information makes encoder permutation invariant. Weak learned positional differentiation and masking of same-class negatives explain the observed color binding bottleneck; generator responds strongly to larger conditioning perturbations, so full conditioning blindness is contradicted.",
+  "secondary_findings": [
+    "Low effective rank and reduced noise sensitivity indicate representation/output concentration, not definitive proof of mode collapse.",
+    "Fixed-batch gradient magnitudes for ranking and equivariance are below adversarial and alignment magnitudes in final auxiliary D; not a universal causal estimate.",
+    "No explicit motif topology supervision, no frozen semantic teacher, weak labels and no explicit mismatched real-prompt hinge. Motif formation failure remains multifactorial."
+  ],
+  "decision": "STOP existing training recipe and any architecture change. HOLD paper superiority. GO design-only encoding/binding and objective diagnostic, verify synthetic controlled prompt pairs before authorizing any new Kaggle training.",
+  "limitations": "45 compatible RGB checkpoints evaluated from frozen weights. Other historical checkpoint files inventoried/hash only; not claimed mathematically comparable. One seed, development prompts only; fixed 4-class probe, eight gradient probes, 16 zero-position probes. No real image pixels used in this audit. No independent expert semantic validation."
+}

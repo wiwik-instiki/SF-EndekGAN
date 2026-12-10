@@ -1,0 +1,187 @@
+{
+  "status": "PERMUTATION_BINDING_DIAGNOSTIC",
+  "same_role_token_multisets": 37,
+  "total_pairs": 37,
+  "different_order_pairs": 37,
+  "records": [
+    {
+      "arm": "A",
+      "regime": "auxiliary_then_endek",
+      "step": 1782,
+      "pos_rms": 0.011048405431210995,
+      "token_embedding_rms": 1.0035589933395386,
+      "pos_to_embedding_rms_ratio": 0.011009223677469392,
+      "actual_relative_delta_mean": 0.0003561215416993946,
+      "zero_pos_relative_delta_mean": 1.4730080977187754e-07,
+      "zero_pos_relative_delta_max": 2.4274589804917923e-07
+    },
+    {
+      "arm": "B",
+      "regime": "auxiliary_then_endek",
+      "step": 1782,
+      "pos_rms": 0.011935192160308361,
+      "token_embedding_rms": 1.0032918453216553,
+      "pos_to_embedding_rms_ratio": 0.01189603226215991,
+      "actual_relative_delta_mean": 0.0033430454786866903,
+      "zero_pos_relative_delta_mean": 1.204561783652025e-07,
+      "zero_pos_relative_delta_max": 1.8133532364572602e-07
+    },
+    {
+      "arm": "C",
+      "regime": "auxiliary_then_endek",
+      "step": 1782,
+      "pos_rms": 0.011019833385944366,
+      "token_embedding_rms": 1.0034995079040527,
+      "pos_to_embedding_rms_ratio": 0.010981403876281723,
+      "actual_relative_delta_mean": 0.0006533482228405774,
+      "zero_pos_relative_delta_mean": 1.3166213364002033e-07,
+      "zero_pos_relative_delta_max": 2.023798231221008e-07
+    },
+    {
+      "arm": "D",
+      "regime": "auxiliary_then_endek",
+      "step": 1782,
+      "pos_rms": 0.013240189291536808,
+      "token_embedding_rms": 1.0034860372543335,
+      "pos_to_embedding_rms_ratio": 0.013194193840268733,
+      "actual_relative_delta_mean": 0.0005597486742772162,
+      "zero_pos_relative_delta_mean": 1.2154481510151527e-07,
+      "zero_pos_relative_delta_max": 1.642399354295776e-07
+    },
+    {
+      "arm": "A",
+      "regime": "matched_control",
+      "step": 1782,
+      "pos_rms": 0.008643224835395813,
+      "token_embedding_rms": 1.0040837526321411,
+      "pos_to_embedding_rms_ratio": 0.008608071600340264,
+      "actual_relative_delta_mean": 0.0029999271500855684,
+      "zero_pos_relative_delta_mean": 9.841362214046967e-08,
+      "zero_pos_relative_delta_max": 1.315062831963587e-07
+    },
+    {
+      "arm": "B",
+      "regime": "matched_control",
+      "step": 1782,
+      "pos_rms": 0.01539685856550932,
+      "token_embedding_rms": 1.0030145645141602,
+      "pos_to_embedding_rms_ratio": 0.015350583241996335,
+      "actual_relative_delta_mean": 0.0006061102612875402,
+      "zero_pos_relative_delta_mean": 9.980580983892651e-08,
+      "zero_pos_relative_delta_max": 1.4901844735959457e-07
+    },
+    {
+      "arm": "C",
+      "regime": "matched_control",
+      "step": 1782,
+      "pos_rms": 0.019103728234767914,
+      "token_embedding_rms": 1.0024104118347168,
+      "pos_to_embedding_rms_ratio": 0.01905779110953393,
+      "actual_relative_delta_mean": 0.0006283611292019486,
+      "zero_pos_relative_delta_mean": 1.0267506667105408e-07,
+      "zero_pos_relative_delta_max": 1.7616470415759977e-07
+    },
+    {
+      "arm": "D",
+      "regime": "matched_control",
+      "step": 1782,
+      "pos_rms": 0.01519531849771738,
+      "token_embedding_rms": 1.0034669637680054,
+      "pos_to_embedding_rms_ratio": 0.01514281889326895,
+      "actual_relative_delta_mean": 0.0006223860546015203,
+      "zero_pos_relative_delta_mean": 1.3107269580814318e-07,
+      "zero_pos_relative_delta_max": 2.1400089167400438e-07
+    },
+    {
+      "arm": "A",
+      "regime": "auxiliary_then_endek",
+      "step": 582,
+      "pos_rms": 0.006201682612299919,
+      "token_embedding_rms": 1.0038464069366455,
+      "pos_to_embedding_rms_ratio": 0.0061779198186554035,
+      "actual_relative_delta_mean": 4.298606654629111e-05,
+      "zero_pos_relative_delta_mean": 1.2411224759034667e-07,
+      "zero_pos_relative_delta_max": 2.3623358913482662e-07
+    },
+    {
+      "arm": "B",
+      "regime": "auxiliary_then_endek",
+      "step": 582,
+      "pos_rms": 0.006349243223667145,
+      "token_embedding_rms": 1.0042378902435303,
+      "pos_to_embedding_rms_ratio": 0.006322449377136563,
+      "actual_relative_delta_mean": 0.00015947465726640075,
+      "zero_pos_relative_delta_mean": 1.029065828106468e-07,
+      "zero_pos_relative_delta_max": 1.6841131866840442e-07
+    },
+    {
+      "arm": "C",
+      "regime": "auxiliary_then_endek",
+      "step": 582,
+      "pos_rms": 0.006170186679810286,
+      "token_embedding_rms": 1.0040335655212402,
+      "pos_to_embedding_rms_ratio": 0.006145398811051757,
+      "actual_relative_delta_mean": 0.00018878086120821536,
+      "zero_pos_relative_delta_mean": 1.341745843319586e-07,
+      "zero_pos_relative_delta_max": 2.0775658526872576e-07
+    },
+    {
+      "arm": "D",
+      "regime": "auxiliary_then_endek",
+      "step": 582,
+      "pos_rms": 0.006119114812463522,
+      "token_embedding_rms": 1.0038105249404907,
+      "pos_to_embedding_rms_ratio": 0.0060958862857373244,
+      "actual_relative_delta_mean": 0.0006464537000283599,
+      "zero_pos_relative_delta_mean": 1.298041922837001e-07,
+      "zero_pos_relative_delta_max": 2.398585365881445e-07
+    },
+    {
+      "arm": "A",
+      "regime": "matched_control",
+      "step": 582,
+      "pos_rms": 0.008421501144766808,
+      "token_embedding_rms": 1.0045851469039917,
+      "pos_to_embedding_rms_ratio": 0.008383063566807495,
+      "actual_relative_delta_mean": 1.9439783500274643e-05,
+      "zero_pos_relative_delta_mean": 8.187173250462365e-08,
+      "zero_pos_relative_delta_max": 1.3215856142778648e-07
+    },
+    {
+      "arm": "B",
+      "regime": "matched_control",
+      "step": 582,
+      "pos_rms": 0.0063339476473629475,
+      "token_embedding_rms": 1.003738522529602,
+      "pos_to_embedding_rms_ratio": 0.0063103562383958894,
+      "actual_relative_delta_mean": 0.00014283064228948206,
+      "zero_pos_relative_delta_mean": 1.118839492164625e-07,
+      "zero_pos_relative_delta_max": 1.7128634510754637e-07
+    },
+    {
+      "arm": "C",
+      "regime": "matched_control",
+      "step": 582,
+      "pos_rms": 0.006979669444262981,
+      "token_embedding_rms": 1.0035614967346191,
+      "pos_to_embedding_rms_ratio": 0.0069548995920761985,
+      "actual_relative_delta_mean": 0.00021872669458389282,
+      "zero_pos_relative_delta_mean": 1.1642589470284292e-07,
+      "zero_pos_relative_delta_max": 1.931771862473397e-07
+    },
+    {
+      "arm": "D",
+      "regime": "matched_control",
+      "step": 582,
+      "pos_rms": 0.006704369094222784,
+      "token_embedding_rms": 1.0036571025848389,
+      "pos_to_embedding_rms_ratio": 0.006679939868861801,
+      "actual_relative_delta_mean": 7.604920392623171e-05,
+      "zero_pos_relative_delta_mean": 1.19991952374221e-07,
+      "zero_pos_relative_delta_max": 1.730692247292609e-07
+    }
+  ],
+  "proof": "Without positions, transformer is permutation equivariant within nonpadding tokens; role pooling and global mean are invariant to within-role permutation. Cyclic RGB target edit only rearranges numeric tokens while role and token multiset remain unchanged. Thus without positional information encoder cannot distinguish these prompts. Learned position can in principle break symmetry; checkpoint magnitude and disposable zero-position inference quantify current dependence. This identifies a structural bottleneck for color binding, not all causes of motif generation failure.",
+  "optimizer_steps": 0,
+  "checkpoint_files_modified": false
+}

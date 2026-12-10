@@ -1,0 +1,842 @@
+{
+  "total_files": 107,
+  "unique_sha256": 91,
+  "audited_current_rgb": 45,
+  "inventory_only": 62,
+  "additional_outside_pilot": 33,
+  "files": [
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_AUXILIARY_DOCUMENTED_OUTPUT/auxiliary_comparison/auxiliary_then_endek/A/LATEST.pt",
+      "sha256": "09be9b1ee5e14b07b5c821d5fce2c85b790d63f1d5a257cf7942423ffeee08e6",
+      "bytes": 62036661,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_AUXILIARY_DOCUMENTED_OUTPUT/auxiliary_comparison/auxiliary_then_endek/A/PHASE1.pt",
+      "sha256": "6402f68fb42fda6f07f0b790f4bd6931fd0e2ba71870c47ac8d2c3bd09ba5176",
+      "bytes": 61922421,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_AUXILIARY_DOCUMENTED_OUTPUT/auxiliary_comparison/auxiliary_then_endek/B/LATEST.pt",
+      "sha256": "ed172df8a9d97a61f9a6b6565334066dc2c2145793185c76b26a74fe820c1897",
+      "bytes": 62036661,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_AUXILIARY_DOCUMENTED_OUTPUT/auxiliary_comparison/auxiliary_then_endek/B/PHASE1.pt",
+      "sha256": "aa9f4e1f71e4d10afc96e4086c75c68c96b8ad3266fa2fbd0605bbc5f60a540b",
+      "bytes": 61922421,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_AUXILIARY_DOCUMENTED_OUTPUT/auxiliary_comparison/auxiliary_then_endek/C/LATEST.pt",
+      "sha256": "ffb30033e56f88d4cc61d62eaec04d34808a7ce332ac839a960ca25c2e88e113",
+      "bytes": 62036661,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_AUXILIARY_DOCUMENTED_OUTPUT/auxiliary_comparison/auxiliary_then_endek/C/PHASE1.pt",
+      "sha256": "2d58d89650e4586e7a957972bf177074e8f68822da8fe8ab3d632c5c933a7fb2",
+      "bytes": 61922421,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_AUXILIARY_DOCUMENTED_OUTPUT/auxiliary_comparison/auxiliary_then_endek/D/LATEST.pt",
+      "sha256": "5c162c5a4a5337f805640b190581e8cde808cc7f3d91988654243356bc3ec347",
+      "bytes": 62031285,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_AUXILIARY_DOCUMENTED_OUTPUT/auxiliary_comparison/auxiliary_then_endek/D/PHASE1.pt",
+      "sha256": "97bfe53700dbe2d4b710a9eabe0a003556190e691b1c741b3b190e8c5972e6c1",
+      "bytes": 61920693,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_AUXILIARY_DOCUMENTED_OUTPUT/auxiliary_comparison/matched_control/A/LATEST.pt",
+      "sha256": "008e408ad1354963af92550e92ebdae3445c6e1cd2234495b24ed75f68384005",
+      "bytes": 62028853,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_AUXILIARY_DOCUMENTED_OUTPUT/auxiliary_comparison/matched_control/A/PHASE1.pt",
+      "sha256": "c72172d6a362b95a896813fb16390f1acecef8635b95f9643c8d18e8e0305346",
+      "bytes": 61915701,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_AUXILIARY_DOCUMENTED_OUTPUT/auxiliary_comparison/matched_control/B/LATEST.pt",
+      "sha256": "ea615e5e49ff07d6ab01dd5960f2961067f44969b29b34b1055b6d970bd84be6",
+      "bytes": 62028853,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_AUXILIARY_DOCUMENTED_OUTPUT/auxiliary_comparison/matched_control/B/PHASE1.pt",
+      "sha256": "1c20f0f18f3c354c8ed4a016777f17945ce51fec2d69ba7420ddb526a0afeef5",
+      "bytes": 61915701,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_AUXILIARY_DOCUMENTED_OUTPUT/auxiliary_comparison/matched_control/C/LATEST.pt",
+      "sha256": "d12ffef36faf9f73ce85efdc79744f5a05ea75d2f360f1f1c3187244e5f3469d",
+      "bytes": 62028853,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_AUXILIARY_DOCUMENTED_OUTPUT/auxiliary_comparison/matched_control/C/PHASE1.pt",
+      "sha256": "2924bbaba525a53b96f008b29ca808915f7dbbd3ae31368b4eadac3dfa9c6540",
+      "bytes": 61915701,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_AUXILIARY_DOCUMENTED_OUTPUT/auxiliary_comparison/matched_control/D/LATEST.pt",
+      "sha256": "1cf6e572e12c550524af2d4211698ab639e979da55bd1b2515104b5c7d4fda93",
+      "bytes": 62023541,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_AUXILIARY_DOCUMENTED_OUTPUT/auxiliary_comparison/matched_control/D/PHASE1.pt",
+      "sha256": "11a81b36baf25f82bce00f66c03a95259332f24442f8bb3f89ccad32e8b765bb",
+      "bytes": 61913973,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_MAIN_COMBINED_BALANCED_OUTPUT/main_comparison/pooled/A/LATEST.pt",
+      "sha256": "f01ee95d2df0a7a2e71235610ab21d9c7a33efad76ae435d0ff7b234c65c3625",
+      "bytes": 61961845,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_MAIN_COMBINED_BALANCED_OUTPUT/main_comparison/pooled/B/LATEST.pt",
+      "sha256": "3cc78971dc28369e0718906c011e19b2090f7fd3f69211d2a2b19e09b1f1c267",
+      "bytes": 61961845,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_MAIN_COMBINED_BALANCED_OUTPUT/main_comparison/pooled/C/LATEST.pt",
+      "sha256": "db5cd3309ad6348dd14858f475ea9c73f036868f0aae39c7c30019929bfb6395",
+      "bytes": 61961845,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_MAIN_COMBINED_BALANCED_OUTPUT/main_comparison/pooled/D/LATEST.pt",
+      "sha256": "52fafa4ae545dd9c62a0e641bc9ea8f8399a2d4cc45bca26606e62f97e94ece4",
+      "bytes": 61958261,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_MAIN_COMBINED_BALANCED_OUTPUT/main_comparison/primary/A/LATEST.pt",
+      "sha256": "90e607e61b7585d78d9276022e203a669987735e04b93646538df57930e6d677",
+      "bytes": 61961525,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_MAIN_COMBINED_BALANCED_OUTPUT/main_comparison/primary/B/LATEST.pt",
+      "sha256": "37c45ffcd0af1ddbd134a14aac6c59cbb68e8e492092b03ee417df09ec8d3d9c",
+      "bytes": 61961525,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_MAIN_COMBINED_BALANCED_OUTPUT/main_comparison/primary/C/LATEST.pt",
+      "sha256": "7fe022253c5a463f2245426697dae96be78438c391c73accd94ed2eddafd48d1",
+      "bytes": 61961525,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_MAIN_COMBINED_BALANCED_OUTPUT/main_comparison/primary/D/LATEST.pt",
+      "sha256": "d8bcb1ca109cea90a82760dd77ecc897570d0364910eeaaf6859bf4b4cb5b571",
+      "bytes": 61957941,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_MAIN_COMBINED_ERROR/main_comparison/primary/A/LATEST.pt",
+      "sha256": "a7ffccbe0a57c9ac674369b117cdcee9a1f8109a1837c46ec68a721bcd1bc5e9",
+      "bytes": 61830069,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_RGB_EXPLORATORY_V1_OUTPUT/pilot_ad/A/checkpoint_100.pt",
+      "sha256": "815661dab78094c4ad4bf1e63591bed71b8506657733eeb89ecdb9db7091b4ed",
+      "bytes": 61753925,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_RGB_EXPLORATORY_V1_OUTPUT/pilot_ad/A/checkpoint_200.pt",
+      "sha256": "8f0a8a640a4b71040ca600779c856d8c52ac38ff3a208e620d0dcaeb9d6afd7f",
+      "bytes": 61763269,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_RGB_EXPLORATORY_V1_OUTPUT/pilot_ad/A/checkpoint_300.pt",
+      "sha256": "cb04cc418732c0c117ea351d27a5096e987190f7aea85853e34ad988f5d51dd9",
+      "bytes": 61772613,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_RGB_EXPLORATORY_V1_OUTPUT/pilot_ad/B/checkpoint_100.pt",
+      "sha256": "49983aaa338a5c91e111e6ce32064fc1bfb6b4637b801aeb2530b687b4f41ac9",
+      "bytes": 61753925,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_RGB_EXPLORATORY_V1_OUTPUT/pilot_ad/B/checkpoint_200.pt",
+      "sha256": "4ab66a16b1e287dddbdb204363463284f7d6223089d7df39d5b3ab156008759b",
+      "bytes": 61763269,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_RGB_EXPLORATORY_V1_OUTPUT/pilot_ad/B/checkpoint_300.pt",
+      "sha256": "3cd6f899e2c55b57e27683acba23ceeefbfd419cd96e707afba752b4a7b653fd",
+      "bytes": 61772613,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_RGB_EXPLORATORY_V1_OUTPUT/pilot_ad/C/checkpoint_100.pt",
+      "sha256": "184afa7d2b5c164d456285b8de922f9041cacb17256191c19ecbdd90069ee95c",
+      "bytes": 61753925,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_RGB_EXPLORATORY_V1_OUTPUT/pilot_ad/C/checkpoint_200.pt",
+      "sha256": "93ca28a9f6d9250c9da6b16c01dd47eb83c20b1708620f18716e4692adc91a25",
+      "bytes": 61763269,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_RGB_EXPLORATORY_V1_OUTPUT/pilot_ad/C/checkpoint_300.pt",
+      "sha256": "1932ee9841390e8e2a18f7374db86e7b403f6dad92d5e3112e80e6472c851c98",
+      "bytes": 61772613,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_RGB_EXPLORATORY_V1_OUTPUT/pilot_ad/D/checkpoint_100.pt",
+      "sha256": "229ea287b113598fba7985c737bb6bd5414e520dbd9f15b6314b7948a73858cd",
+      "bytes": 61753605,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_RGB_EXPLORATORY_V1_OUTPUT/pilot_ad/D/checkpoint_200.pt",
+      "sha256": "a1102e0eebe34a50357033997f8b901dd6175cfcf3deec0f5fbc95b5e9ead3be",
+      "bytes": 61762629,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_RGB_EXPLORATORY_V1_OUTPUT/pilot_ad/D/checkpoint_300.pt",
+      "sha256": "57c4152177213297a50fcc283092ef6c132d964dbe72dfd216d5724583090a4e",
+      "bytes": 61771653,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_V10_PERIODIC_PRIVATE/parent_layout.pt",
+      "sha256": "08f5f75cacf7e955397c5762cc76edc60925f1ac9bee8b6057841ca52d76bd6d",
+      "bytes": 999413,
+      "scope": "legacy parent or topology/shape stage; not a matched RGB role-conditioning checkpoint",
+      "top_level_keys": [
+        "branch",
+        "steps",
+        "seed",
+        "config",
+        "state",
+        "vocab"
+      ]
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_V10_PERIODIC_PRIVATE/parent_shape.pt",
+      "sha256": "544c02ff09631f4b2d9e79869b3915528e9c4a924475faff01437240334db679",
+      "bytes": 3464715,
+      "scope": "legacy parent or topology/shape stage; not a matched RGB role-conditioning checkpoint",
+      "top_level_keys": [
+        "branch",
+        "steps",
+        "seed",
+        "config",
+        "state",
+        "vocab"
+      ]
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_V10_PERIODIC_PRIVATE/parent_texture.pt",
+      "sha256": "6e8587feafd9146c11da30f1e537e6bf2326418b4604e2ed8614357dee403597",
+      "bytes": 1074355,
+      "scope": "legacy parent or topology/shape stage; not a matched RGB role-conditioning checkpoint",
+      "top_level_keys": [
+        "branch",
+        "steps",
+        "seed",
+        "state",
+        "vocab",
+        "parent_shape_sha256",
+        "parent_layout_sha256"
+      ]
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_V11_ENVELOPE_PRIVATE/parent_v10.pt",
+      "sha256": "fac528cc3e5104ba00fe644458a422f76be19bad2401315c1ddde2c6f14f3f39",
+      "bytes": 3464971,
+      "scope": "legacy parent or topology/shape stage; not a matched RGB role-conditioning checkpoint",
+      "top_level_keys": [
+        "branch",
+        "steps",
+        "seed",
+        "vocab",
+        "state",
+        "parent_hashes"
+      ]
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_V11_ENVELOPE_PRIVATE/parent_v8.pt",
+      "sha256": "544c02ff09631f4b2d9e79869b3915528e9c4a924475faff01437240334db679",
+      "bytes": 3464715,
+      "scope": "legacy parent or topology/shape stage; not a matched RGB role-conditioning checkpoint",
+      "top_level_keys": [
+        "branch",
+        "steps",
+        "seed",
+        "config",
+        "state",
+        "vocab"
+      ]
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_V12_MORPH_PRIVATE/parent_topology.pt",
+      "sha256": "29dd662f9914aa5d0f1c9a69e04e2d2d69ed496bf611f46208e0c8236b8cc348",
+      "bytes": 3464929,
+      "scope": "legacy parent or topology/shape stage; not a matched RGB role-conditioning checkpoint",
+      "top_level_keys": [
+        "config",
+        "steps",
+        "seed",
+        "vocab",
+        "state",
+        "parent_sha256"
+      ]
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_V9_COMPONENTS_PRIVATE/parent_layout.pt",
+      "sha256": "08f5f75cacf7e955397c5762cc76edc60925f1ac9bee8b6057841ca52d76bd6d",
+      "bytes": 999413,
+      "scope": "legacy parent or topology/shape stage; not a matched RGB role-conditioning checkpoint",
+      "top_level_keys": [
+        "branch",
+        "steps",
+        "seed",
+        "config",
+        "state",
+        "vocab"
+      ]
+    },
+    {
+      "path": "07_PILOT_TRAINING/KAGGLE_V9_COMPONENTS_PRIVATE/parent_shape.pt",
+      "sha256": "544c02ff09631f4b2d9e79869b3915528e9c4a924475faff01437240334db679",
+      "bytes": 3464715,
+      "scope": "legacy parent or topology/shape stage; not a matched RGB role-conditioning checkpoint",
+      "top_level_keys": [
+        "branch",
+        "steps",
+        "seed",
+        "config",
+        "state",
+        "vocab"
+      ]
+    },
+    {
+      "path": "07_PILOT_TRAINING/LOCAL_GPU_BALANCED_FALLBACK/output/pooled/A/LATEST.pt",
+      "sha256": "b6ed65e6a04a93a63f7334bae87eb0ee103c0abbc4d265f0d2ac61c888fdb47f",
+      "bytes": 61961645,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/LOCAL_GPU_BALANCED_FALLBACK/output/pooled/B/LATEST.pt",
+      "sha256": "581a3f5c3ba07695cfac4950ee5338bb9f40ff8560c1b48cf15f28c958454ac1",
+      "bytes": 61961645,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/LOCAL_GPU_BALANCED_FALLBACK/output/pooled/C/LATEST.pt",
+      "sha256": "8782888bbc2722a8993708864af6dd650ade4edb565e374e5db46fcb1f149e34",
+      "bytes": 61961645,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/LOCAL_GPU_BALANCED_FALLBACK/output/pooled/D/LATEST.pt",
+      "sha256": "706f35c2a18a2bd189994e23c627c2888758c20974e2679bbdb8cae860376691",
+      "bytes": 61958061,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/LOCAL_GPU_BALANCED_FALLBACK/output/primary/A/LATEST.pt",
+      "sha256": "739e8fa5dad03f584aed820ad36b6b4a3ce3c5c73e3dc493ad7af4e60a1947e6",
+      "bytes": 61961325,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/LOCAL_GPU_BALANCED_FALLBACK/output/primary/B/LATEST.pt",
+      "sha256": "5bdb9aa3316be1cd112d65324acbcf049dff506cba07e38e2c4cf30b1f1a9e22",
+      "bytes": 61961325,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/LOCAL_GPU_BALANCED_FALLBACK/output/primary/C/LATEST.pt",
+      "sha256": "c8b0023a7e843bbd81a6c66b12062d03c779f450b84c16aa31b82a074aee9fbd",
+      "bytes": 61961325,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/LOCAL_GPU_BALANCED_FALLBACK/output/primary/D/LATEST.pt",
+      "sha256": "9b94b8c9ac0b4a99880006474e84dbda72c044e7ebea76e7dfe78dc184066a02",
+      "bytes": 61957677,
+      "scope": "verified compatible checkpoint"
+    },
+    {
+      "path": "07_PILOT_TRAINING/V13_A2_A3_MATCHED/v13_a2_a3_matched/a2/group_00.pt",
+      "sha256": "9396d4c22745042c187cf0336eac099db382e453460a77bf7fefb7623a8fde1b",
+      "bytes": 10864,
+      "scope": "legacy parent or topology/shape stage; not a matched RGB role-conditioning checkpoint",
+      "top_level_keys": [
+        "coeff",
+        "group",
+        "seed",
+        "steps"
+      ]
+    },
+    {
+      "path": "07_PILOT_TRAINING/V13_A2_A3_MATCHED/v13_a2_a3_matched/a2/group_01.pt",
+      "sha256": "969209d1214f0eb664bb8b49f84427c6608536e93a8c198dc43294f5a58733f0",
+      "bytes": 10864,
+      "scope": "legacy parent or topology/shape stage; not a matched RGB role-conditioning checkpoint",
+      "top_level_keys": [
+        "coeff",
+        "group",
+        "seed",
+        "steps"
+      ]
+    },
+    {
+      "path": "07_PILOT_TRAINING/V13_A2_A3_MATCHED/v13_a2_a3_matched/a2/group_02.pt",
+      "sha256": "0db3bc37c0ee0dd1476c2fb82a60954f151733a72592f1bd32e24647d4c47afa",
+      "bytes": 9712,
+      "scope": "legacy parent or topology/shape stage; not a matched RGB role-conditioning checkpoint",
+      "top_level_keys": [
+        "coeff",
+        "group",
+        "seed",
+        "steps"
+      ]
+    },
+    {
+      "path": "07_PILOT_TRAINING/V13_A2_A3_MATCHED/v13_a2_a3_matched/a2/group_03.pt",
+      "sha256": "d4eb728374f51ae071d52112c564092c8b9b3ed574eff07cc7a6c638f59bcb54",
+      "bytes": 9712,
+      "scope": "legacy parent or topology/shape stage; not a matched RGB role-conditioning checkpoint",
+      "top_level_keys": [
+        "coeff",
+        "group",
+        "seed",
+        "steps"
+      ]
+    },
+    {
+      "path": "07_PILOT_TRAINING/V13_A2_A3_MATCHED/v13_a2_a3_matched/a2/group_04.pt",
+      "sha256": "b2da6f7896cef7053ecab8e0183ea6c90aa2b574c5d913a0bd3b7d1cc3de6bf6",
+      "bytes": 9712,
+      "scope": "legacy parent or topology/shape stage; not a matched RGB role-conditioning checkpoint",
+      "top_level_keys": [
+        "coeff",
+        "group",
+        "seed",
+        "steps"
+      ]
+    },
+    {
+      "path": "07_PILOT_TRAINING/V13_A2_A3_MATCHED/v13_a2_a3_matched/a2/group_05.pt",
+      "sha256": "98d8e6f672373c9e7dab9ef1c0217fc8c404ec8f357f4b7db47b8110f6fbe77b",
+      "bytes": 9712,
+      "scope": "legacy parent or topology/shape stage; not a matched RGB role-conditioning checkpoint",
+      "top_level_keys": [
+        "coeff",
+        "group",
+        "seed",
+        "steps"
+      ]
+    },
+    {
+      "path": "07_PILOT_TRAINING/V13_A2_A3_MATCHED/v13_a2_a3_matched/a2/group_06.pt",
+      "sha256": "24db6de4ba355e649b30fb9a2fa1ee9ca7ccccc9408204e06633f99a38c9268e",
+      "bytes": 9712,
+      "scope": "legacy parent or topology/shape stage; not a matched RGB role-conditioning checkpoint",
+      "top_level_keys": [
+        "coeff",
+        "group",
+        "seed",
+        "steps"
+      ]
+    },
+    {
+      "path": "07_PILOT_TRAINING/V13_A2_A3_MATCHED/v13_a2_a3_matched/a3/group_00.pt",
+      "sha256": "c92cca4854468dcb97c2d3587da91e668da95b520ee00628af07aa88936e3d4e",
+      "bytes": 10864,
+      "scope": "legacy parent or topology/shape stage; not a matched RGB role-conditioning checkpoint",
+      "top_level_keys": [
+        "coeff",
+        "group",
+        "seed",
+        "steps"
+      ]
+    },
+    {
+      "path": "07_PILOT_TRAINING/V13_A2_A3_MATCHED/v13_a2_a3_matched/a3/group_01.pt",
+      "sha256": "57a662ff1ac905d39d26590c022c5ff019b7867ba4c66e6b9c71328a4990baed",
+      "bytes": 10864,
+      "scope": "legacy parent or topology/shape stage; not a matched RGB role-conditioning checkpoint",
+      "top_level_keys": [
+        "coeff",
+        "group",
+        "seed",
+        "steps"
+      ]
+    },
+    {
+      "path": "07_PILOT_TRAINING/V13_A2_A3_MATCHED/v13_a2_a3_matched/a3/group_02.pt",
+      "sha256": "d6d8f3f0724ce27dae6be31e8287836d95b31728f85cee96d933008df2ebe2d5",
+      "bytes": 9712,
+      "scope": "legacy parent or topology/shape stage; not a matched RGB role-conditioning checkpoint",
+      "top_level_keys": [
+        "coeff",
+        "group",
+        "seed",
+        "steps"
+      ]
+    },
+    {
+      "path": "07_PILOT_TRAINING/V13_A2_A3_MATCHED/v13_a2_a3_matched/a3/group_03.pt",
+      "sha256": "ea489a94de34f86f8c75c849f0287c68b5a62fcccc168cda4d7263258cc7b505",
+      "bytes": 9712,
+      "scope": "legacy parent or topology/shape stage; not a matched RGB role-conditioning checkpoint",
+      "top_level_keys": [
+        "coeff",
+        "group",
+        "seed",
+        "steps"
+      ]
+    },
+    {
+      "path": "07_PILOT_TRAINING/V13_A2_A3_MATCHED/v13_a2_a3_matched/a3/group_04.pt",
+      "sha256": "dce16d93f9daac4411ddb558a01c7bdba6aee7bd1486e8b81fc1f41809f213e4",
+      "bytes": 9712,
+      "scope": "legacy parent or topology/shape stage; not a matched RGB role-conditioning checkpoint",
+      "top_level_keys": [
+        "coeff",
+        "group",
+        "seed",
+        "steps"
+      ]
+    },
+    {
+      "path": "07_PILOT_TRAINING/V13_A2_A3_MATCHED/v13_a2_a3_matched/a3/group_05.pt",
+      "sha256": "68436f825f2a51f279cb4a8a243f6446cf6069ab4f1d2f2a9b8c9ed020e6b1b0",
+      "bytes": 9712,
+      "scope": "legacy parent or topology/shape stage; not a matched RGB role-conditioning checkpoint",
+      "top_level_keys": [
+        "coeff",
+        "group",
+        "seed",
+        "steps"
+      ]
+    },
+    {
+      "path": "07_PILOT_TRAINING/V13_A2_A3_MATCHED/v13_a2_a3_matched/a3/group_06.pt",
+      "sha256": "7361e1dc0a2dd9e80e86ffea11be50e731f34efbc9a390cef77e8694b83e17b2",
+      "bytes": 9712,
+      "scope": "legacy parent or topology/shape stage; not a matched RGB role-conditioning checkpoint",
+      "top_level_keys": [
+        "coeff",
+        "group",
+        "seed",
+        "steps"
+      ]
+    },
+    {
+      "path": "07_PILOT_TRAINING/V13_STAGE_A2/v13_stage_a2/group_00.pt",
+      "sha256": "9396d4c22745042c187cf0336eac099db382e453460a77bf7fefb7623a8fde1b",
+      "bytes": 10864,
+      "scope": "legacy parent or topology/shape stage; not a matched RGB role-conditioning checkpoint",
+      "top_level_keys": [
+        "coeff",
+        "group",
+        "seed",
+        "steps"
+      ]
+    },
+    {
+      "path": "07_PILOT_TRAINING/V13_STAGE_A2/v13_stage_a2/group_01.pt",
+      "sha256": "969209d1214f0eb664bb8b49f84427c6608536e93a8c198dc43294f5a58733f0",
+      "bytes": 10864,
+      "scope": "legacy parent or topology/shape stage; not a matched RGB role-conditioning checkpoint",
+      "top_level_keys": [
+        "coeff",
+        "group",
+        "seed",
+        "steps"
+      ]
+    },
+    {
+      "path": "07_PILOT_TRAINING/V13_STAGE_A2/v13_stage_a2/group_02.pt",
+      "sha256": "0db3bc37c0ee0dd1476c2fb82a60954f151733a72592f1bd32e24647d4c47afa",
+      "bytes": 9712,
+      "scope": "legacy parent or topology/shape stage; not a matched RGB role-conditioning checkpoint",
+      "top_level_keys": [
+        "coeff",
+        "group",
+        "seed",
+        "steps"
+      ]
+    },
+    {
+      "path": "07_PILOT_TRAINING/V13_STAGE_A2/v13_stage_a2/group_03.pt",
+      "sha256": "d4eb728374f51ae071d52112c564092c8b9b3ed574eff07cc7a6c638f59bcb54",
+      "bytes": 9712,
+      "scope": "legacy parent or topology/shape stage; not a matched RGB role-conditioning checkpoint",
+      "top_level_keys": [
+        "coeff",
+        "group",
+        "seed",
+        "steps"
+      ]
+    },
+    {
+      "path": "07_PILOT_TRAINING/V13_STAGE_A2/v13_stage_a2/group_04.pt",
+      "sha256": "b2da6f7896cef7053ecab8e0183ea6c90aa2b574c5d913a0bd3b7d1cc3de6bf6",
+      "bytes": 9712,
+      "scope": "legacy parent or topology/shape stage; not a matched RGB role-conditioning checkpoint",
+      "top_level_keys": [
+        "coeff",
+        "group",
+        "seed",
+        "steps"
+      ]
+    },
+    {
+      "path": "07_PILOT_TRAINING/V13_STAGE_A2/v13_stage_a2/group_05.pt",
+      "sha256": "98d8e6f672373c9e7dab9ef1c0217fc8c404ec8f357f4b7db47b8110f6fbe77b",
+      "bytes": 9712,
+      "scope": "legacy parent or topology/shape stage; not a matched RGB role-conditioning checkpoint",
+      "top_level_keys": [
+        "coeff",
+        "group",
+        "seed",
+        "steps"
+      ]
+    },
+    {
+      "path": "07_PILOT_TRAINING/V13_STAGE_A2/v13_stage_a2/group_06.pt",
+      "sha256": "24db6de4ba355e649b30fb9a2fa1ee9ca7ccccc9408204e06633f99a38c9268e",
+      "bytes": 9712,
+      "scope": "legacy parent or topology/shape stage; not a matched RGB role-conditioning checkpoint",
+      "top_level_keys": [
+        "coeff",
+        "group",
+        "seed",
+        "steps"
+      ]
+    },
+    {
+      "path": "01_PRETRAINED_MODELS/AttnGAN-COCO-mirror/coco_AttnGAN2.pth",
+      "sha256": "de9d2d6cc08ec48a1c88fc277a39776544bde3be58b3beede9a3bcc9d2edd832",
+      "bytes": 55482326,
+      "scope": "Other historical experiment outside 07_PILOT_TRAINING; inventory only, not validated as compatible RGB role model"
+    },
+    {
+      "path": "01_PRETRAINED_MODELS/AttnGAN-COCO-mirror/text_encoder100.pth",
+      "sha256": "24cf394756359d5cf019845396006639813404a9f9c8dd03b0874c694a0842d6",
+      "bytes": 34518861,
+      "scope": "Other historical experiment outside 07_PILOT_TRAINING; inventory only, not validated as compatible RGB role model"
+    },
+    {
+      "path": "01_PRETRAINED_MODELS/AttnGAN-official/eval/data/bird_AttnGAN2.pth",
+      "sha256": "9ad58882dfd41772e88a2f3404082d59fd65029acc98e0fcd9506adbe2227baa",
+      "bytes": 28494572,
+      "scope": "Other historical experiment outside 07_PILOT_TRAINING; inventory only, not validated as compatible RGB role model"
+    },
+    {
+      "path": "01_PRETRAINED_MODELS/AttnGAN-official/eval/data/text_encoder200.pth",
+      "sha256": "d7278a9b4801633eb42d43de67cba51746daf5143be532660bf1c15608690c01",
+      "bytes": 8302463,
+      "scope": "Other historical experiment outside 07_PILOT_TRAINING; inventory only, not validated as compatible RGB role model"
+    },
+    {
+      "path": "01_PRETRAINED_MODELS/RupaGen-Batik-V2/safety_checker/model.safetensors",
+      "sha256": "57ecdfa243b170f9b4cb3eefaf0f64552ef78fc0bf0eb1c5b9675308447184f6",
+      "bytes": 608016280,
+      "scope": "Other historical experiment outside 07_PILOT_TRAINING; inventory only, not validated as compatible RGB role model"
+    },
+    {
+      "path": "01_PRETRAINED_MODELS/RupaGen-Batik-V2/text_encoder/model.safetensors",
+      "sha256": "660c6f5b1abae9dc498ac2d21e1347d2abdb0cf6c0c0c8576cd796491d9a6cdd",
+      "bytes": 246144152,
+      "scope": "Other historical experiment outside 07_PILOT_TRAINING; inventory only, not validated as compatible RGB role model"
+    },
+    {
+      "path": "01_PRETRAINED_MODELS/RupaGen-Batik-V2/unet/diffusion_pytorch_model.safetensors",
+      "sha256": "228a67ee61c2432f4e6895cf87b32047028f2a12c2353f9a5f04c339c10c9bd7",
+      "bytes": 1720760936,
+      "scope": "Other historical experiment outside 07_PILOT_TRAINING; inventory only, not validated as compatible RGB role model"
+    },
+    {
+      "path": "01_PRETRAINED_MODELS/RupaGen-Batik-V2/vae/diffusion_pytorch_model.safetensors",
+      "sha256": "4fbcf0ebe55a0984f5a5e00d8c4521d52359af7229bb4d81890039d2aa16dd7c",
+      "bytes": 167335342,
+      "scope": "Other historical experiment outside 07_PILOT_TRAINING; inventory only, not validated as compatible RGB role model"
+    },
+    {
+      "path": "08_FULL_EXPERIMENT/GROUNDED_V4/sf_grounded_v4/checkpoint_step100.pt",
+      "sha256": "8ca60e96d70a597ce0b8ea0230d8edf7d5101ec2842f8e84768f93076190dddd",
+      "bytes": 39445657,
+      "scope": "Other historical experiment outside 07_PILOT_TRAINING; inventory only, not validated as compatible RGB role model"
+    },
+    {
+      "path": "08_FULL_EXPERIMENT/GROUNDED_V4/sf_grounded_v4/checkpoint_step500.pt",
+      "sha256": "66fa512ca1ac86e152c7f640d35baa71acef9d0d3a866d722b7a9661319fae83",
+      "bytes": 39445657,
+      "scope": "Other historical experiment outside 07_PILOT_TRAINING; inventory only, not validated as compatible RGB role model"
+    },
+    {
+      "path": "08_FULL_EXPERIMENT/HIERARCHICAL_V5/sf_hierarchical_v5/checkpoint_step100.pt",
+      "sha256": "907de28d29709afb74512c2d95cc918c01cd1df7c34a511020192e916fe6efc9",
+      "bytes": 42862025,
+      "scope": "Other historical experiment outside 07_PILOT_TRAINING; inventory only, not validated as compatible RGB role model"
+    },
+    {
+      "path": "08_FULL_EXPERIMENT/HIERARCHICAL_V5/sf_hierarchical_v5/checkpoint_step500.pt",
+      "sha256": "97805694b5d678df9bf543b716b12d12a139be761d0e74433c43348f76493d5c",
+      "bytes": 42862025,
+      "scope": "Other historical experiment outside 07_PILOT_TRAINING; inventory only, not validated as compatible RGB role model"
+    },
+    {
+      "path": "08_FULL_EXPERIMENT/MOTIF_GROUNDED_V6/sf_motif_grounded_v6/checkpoint_step100.pt",
+      "sha256": "23bb344e371f5aa17bc633998989f9d4e6b8b9eb398a37c9e42dfb1f73ff4f2d",
+      "bytes": 42862025,
+      "scope": "Other historical experiment outside 07_PILOT_TRAINING; inventory only, not validated as compatible RGB role model"
+    },
+    {
+      "path": "08_FULL_EXPERIMENT/MOTIF_GROUNDED_V6/sf_motif_grounded_v6/checkpoint_step500.pt",
+      "sha256": "6beca7dc5baa5e8991c6f59c1bb8952d11727d72ff0c18aa3a6ee51f6d4dde3b",
+      "bytes": 42862025,
+      "scope": "Other historical experiment outside 07_PILOT_TRAINING; inventory only, not validated as compatible RGB role model"
+    },
+    {
+      "path": "08_FULL_EXPERIMENT/TECHNICAL_PILOT_V3/sf_technical_pilot_v3/checkpoint_step100.pt",
+      "sha256": "10e5a21f75f00b1d9c1810173aba5dc3f95af5e102a07b2444f5292c4a47252f",
+      "bytes": 37979673,
+      "scope": "Other historical experiment outside 07_PILOT_TRAINING; inventory only, not validated as compatible RGB role model"
+    },
+    {
+      "path": "08_FULL_EXPERIMENT/TECHNICAL_PILOT_V3/sf_technical_pilot_v3/checkpoint_step500.pt",
+      "sha256": "c9e06707300c8a1507872101bdbe0b0761acca4d84d8a6dada10b754201012e2",
+      "bytes": 37979737,
+      "scope": "Other historical experiment outside 07_PILOT_TRAINING; inventory only, not validated as compatible RGB role model"
+    },
+    {
+      "path": "08_FULL_EXPERIMENT/V10_PERIODIC/v10_periodic/shape_step200.pt",
+      "sha256": "fac528cc3e5104ba00fe644458a422f76be19bad2401315c1ddde2c6f14f3f39",
+      "bytes": 3464971,
+      "scope": "Other historical experiment outside 07_PILOT_TRAINING; inventory only, not validated as compatible RGB role model"
+    },
+    {
+      "path": "08_FULL_EXPERIMENT/V10_PERIODIC_VERSION_RECOVERY/1/shape_step200.pt",
+      "sha256": "fac528cc3e5104ba00fe644458a422f76be19bad2401315c1ddde2c6f14f3f39",
+      "bytes": 3464971,
+      "scope": "Other historical experiment outside 07_PILOT_TRAINING; inventory only, not validated as compatible RGB role model"
+    },
+    {
+      "path": "08_FULL_EXPERIMENT/V11_ENVELOPE/v11_envelope/control_step200.pt",
+      "sha256": "091d04a539f7f7473f0a9c4c987ab6de2977e54cf7be99cfbc2800a403c80298",
+      "bytes": 3464879,
+      "scope": "Other historical experiment outside 07_PILOT_TRAINING; inventory only, not validated as compatible RGB role model"
+    },
+    {
+      "path": "08_FULL_EXPERIMENT/V11_ENVELOPE/v11_envelope/topology_step200.pt",
+      "sha256": "29dd662f9914aa5d0f1c9a69e04e2d2d69ed496bf611f46208e0c8236b8cc348",
+      "bytes": 3464929,
+      "scope": "Other historical experiment outside 07_PILOT_TRAINING; inventory only, not validated as compatible RGB role model"
+    },
+    {
+      "path": "08_FULL_EXPERIMENT/V12_MORPH/v12_morph/control_step200.pt",
+      "sha256": "cc9461dc3b8952f84f72a4fdc7085893b2f8d1b40e51234f17fc157ec3c2e74b",
+      "bytes": 3464879,
+      "scope": "Other historical experiment outside 07_PILOT_TRAINING; inventory only, not validated as compatible RGB role model"
+    },
+    {
+      "path": "08_FULL_EXPERIMENT/V12_MORPH/v12_morph/morph_step200.pt",
+      "sha256": "0e43d03ec844e4f3d5a119fe07c1ab9582bd6ec973b1c61e1f2a6f2534d4f03c",
+      "bytes": 3464779,
+      "scope": "Other historical experiment outside 07_PILOT_TRAINING; inventory only, not validated as compatible RGB role model"
+    },
+    {
+      "path": "08_FULL_EXPERIMENT/V7_COMPONENTS/v7_components/layout_step200.pt",
+      "sha256": "87991686de0a1e62a3dfbf84b5dea1fece21481ad0db679003077ea7145e2935",
+      "bytes": 999413,
+      "scope": "Other historical experiment outside 07_PILOT_TRAINING; inventory only, not validated as compatible RGB role model"
+    },
+    {
+      "path": "08_FULL_EXPERIMENT/V7_COMPONENTS/v7_components/shape_step200.pt",
+      "sha256": "456bb5eddc18d65e544c7741ec555b3d1a313bae073de52ecc6add3588aef411",
+      "bytes": 3308153,
+      "scope": "Other historical experiment outside 07_PILOT_TRAINING; inventory only, not validated as compatible RGB role model"
+    },
+    {
+      "path": "08_FULL_EXPERIMENT/V7_COMPONENTS/v7_components/texture_step200.pt",
+      "sha256": "3037613bff09032267496e07bb0221724fc061a947e69082d8f6805ed2cef5b9",
+      "bytes": 1423121,
+      "scope": "Other historical experiment outside 07_PILOT_TRAINING; inventory only, not validated as compatible RGB role model"
+    },
+    {
+      "path": "08_FULL_EXPERIMENT/V8_COMPONENTS/v8_components/expanded/layout_step200.pt",
+      "sha256": "5b2773cb7897da51c16bcd326a99d7aa21bcbe482bc9d2ddc8f5703a0b0223f9",
+      "bytes": 999413,
+      "scope": "Other historical experiment outside 07_PILOT_TRAINING; inventory only, not validated as compatible RGB role model"
+    },
+    {
+      "path": "08_FULL_EXPERIMENT/V8_COMPONENTS/v8_components/expanded/shape_step200.pt",
+      "sha256": "544c02ff09631f4b2d9e79869b3915528e9c4a924475faff01437240334db679",
+      "bytes": 3464715,
+      "scope": "Other historical experiment outside 07_PILOT_TRAINING; inventory only, not validated as compatible RGB role model"
+    },
+    {
+      "path": "08_FULL_EXPERIMENT/V8_COMPONENTS/v8_components/expanded/texture_step200.pt",
+      "sha256": "4fea2f86e98cdc8314ba79bdd816fc85ca127bf16e8bd346d873f839ec79052e",
+      "bytes": 1423185,
+      "scope": "Other historical experiment outside 07_PILOT_TRAINING; inventory only, not validated as compatible RGB role model"
+    },
+    {
+      "path": "08_FULL_EXPERIMENT/V8_COMPONENTS/v8_components/matched/layout_step200.pt",
+      "sha256": "08f5f75cacf7e955397c5762cc76edc60925f1ac9bee8b6057841ca52d76bd6d",
+      "bytes": 999413,
+      "scope": "Other historical experiment outside 07_PILOT_TRAINING; inventory only, not validated as compatible RGB role model"
+    },
+    {
+      "path": "08_FULL_EXPERIMENT/V8_COMPONENTS/v8_components/matched/shape_step200.pt",
+      "sha256": "992097d04841f13c77db119ff9bdf84e50e8fa147a7f92e07c6e05563f81b173",
+      "bytes": 3464715,
+      "scope": "Other historical experiment outside 07_PILOT_TRAINING; inventory only, not validated as compatible RGB role model"
+    },
+    {
+      "path": "08_FULL_EXPERIMENT/V8_COMPONENTS/v8_components/matched/texture_step200.pt",
+      "sha256": "0fb3142a918820dd20739507b8ef5675aee005f9fc365e3821edd0f099a97825",
+      "bytes": 1423185,
+      "scope": "Other historical experiment outside 07_PILOT_TRAINING; inventory only, not validated as compatible RGB role model"
+    },
+    {
+      "path": "08_FULL_EXPERIMENT/V9_FUSION/v9_fusion/shape_step200.pt",
+      "sha256": "7731e3c3a85e690db945c05a213d209c06e3dfa3825b572ae7080b303347a843",
+      "bytes": 3464907,
+      "scope": "Other historical experiment outside 07_PILOT_TRAINING; inventory only, not validated as compatible RGB role model"
+    },
+    {
+      "path": "08_FULL_EXPERIMENT/V9_FUSION/v9_fusion/texture_step200.pt",
+      "sha256": "6e8587feafd9146c11da30f1e537e6bf2326418b4604e2ed8614357dee403597",
+      "bytes": 1074355,
+      "scope": "Other historical experiment outside 07_PILOT_TRAINING; inventory only, not validated as compatible RGB role model"
+    }
+  ]
+}
