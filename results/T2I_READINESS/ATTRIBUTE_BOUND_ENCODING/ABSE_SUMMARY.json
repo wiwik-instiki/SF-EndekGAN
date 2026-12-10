@@ -1,0 +1,108 @@
+{
+  "status": "ABSE_REPRESENTATION_FEASIBILITY_PASS",
+  "cpu_checkpoint_count": 16,
+  "initialization_probes": 48,
+  "old_zero_position_separated_pairs": 0,
+  "bound_zero_position_separated_pairs": 1728,
+  "pair_tests": 1728,
+  "mean_embedding_delta_improved_probes": 48,
+  "arm_D_final_auxiliary": {
+    "old_relative_l2": 0.0005733736325055361,
+    "untrained_bound_relative_l2_mean": 0.023601703345775604,
+    "untrained_bound_relative_l2_range": [
+      0.01940879411995411,
+      0.029324254021048546
+    ],
+    "ratio_of_means": 41.16286834230684,
+    "zero_pos_untrained_bound_mean": 0.023329030722379684,
+    "frozen_objective": {
+      "arm": "D",
+      "regime": "auxiliary_then_endek",
+      "legacy_embedding": {
+        "old_mask": {
+          "correct": 2.494154691696167,
+          "swapped": 2.494154930114746,
+          "swap_penalty": 2.384185791015625e-07
+        },
+        "attribute_mask": {
+          "correct": 2.5742838382720947,
+          "swapped": 2.5742835998535156,
+          "swap_penalty": -2.384185791015625e-07
+        }
+      },
+      "untrained_bound_embedding_same_image_features": {
+        "old_mask": {
+          "correct": 2.4935355186462402,
+          "swapped": 2.4935336112976074,
+          "swap_penalty": -1.9073486328125e-06
+        },
+        "attribute_mask": {
+          "correct": 2.573671340942383,
+          "swapped": 2.573669195175171,
+          "swap_penalty": -2.1457672119140625e-06
+        }
+      },
+      "old_generated_edit_l1": 0.00018652637663763016,
+      "bound_generated_edit_l1_untrained": 0.006105028558522463,
+      "caution": "Counterfactual untrained lookup rows; not generation quality or learned semantic alignment."
+    }
+  },
+  "synthetic_objective": {
+    "ideal_distinct": {
+      "old": {
+        "correct": 7.331344022531994e-06,
+        "swapped": 2.5649492740631104,
+        "swap_penalty": 2.564941942719088
+      },
+      "attribute_mask": {
+        "correct": 7.927386832307093e-06,
+        "swapped": 14.285721778869629,
+        "swap_penalty": 14.285713851482797
+      }
+    },
+    "palette_collapsed": {
+      "old": {
+        "correct": 7.331344022531994e-06,
+        "swapped": 7.331344022531994e-06,
+        "swap_penalty": 0.0
+      },
+      "attribute_mask": {
+        "correct": 0.6931506991386414,
+        "swapped": 0.6931506991386414,
+        "swap_penalty": 0.0
+      }
+    }
+  },
+  "simplex": {
+    "total": 5151,
+    "old_unique_token_multisets": 884,
+    "bound_unique_token_multisets": 5151,
+    "old_collision_excess": 4267,
+    "bound_collision_excess": 0,
+    "eligible_cyclic_pairs": 4770,
+    "old_distinguished_eligible_cyclic_pairs": 0,
+    "bound_distinguished_eligible_cyclic_pairs": 4770,
+    "dev_eligible_pairs": 36
+  },
+  "vocabulary": {
+    "old": 279,
+    "bound": 582,
+    "added_rows": 303,
+    "added_trainable_parameters_if_released": 38784,
+    "unchanged_transformer_generator_discriminator": true,
+    "parameter_matched_old_control": "same expanded table with 303 unused rows",
+    "manifest_value_coverage_indicative": {
+      "merah": 101,
+      "hijau": 101,
+      "biru": 101
+    }
+  },
+  "decision": "GO only for preparation of bounded matched 2x2 Kaggle pilot and preflight. HOLD actual GPU execution until release contract, equal parameter budget, numeric target and sampling checks, and acceptance criteria are approved. No architecture block change, no claim of learned alignment.",
+  "limitations": [
+    "New embedding rows randomly initialized and not trained. Separation is representation capacity, not learned correctness, monotonic numeric reasoning or quality. Existing weights evaluated unchanged apart from disposable lookup expansion and zero-position counterfactual.",
+    "Fixed development prompts are diagnostic and not a held-out final evaluation. Three initialization seeds, not three training seeds.",
+    "Larger vocabulary adds 38,784 lookup parameters, not a new architectural block. Matched parameter control required.",
+    "Synthetic objective tests mechanism only. Frozen generated images need not satisfy target palette. No new loss weights selected; no GPU training authorized.",
+    "Manifest coverage only indicative because training runner recomputes palette from resized image. No test pixels accessed."
+  ]
+}

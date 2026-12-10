@@ -1,0 +1,54 @@
+{
+  "status": "DESIGN_ONLY_NOT_AUTHORIZED_FOR_TRAINING",
+  "goal": "Isolate attribute-binding and same-source counterfactual mask effects in existing Arm D",
+  "factors": {
+    "tokenization": [
+      "legacy",
+      "ABSE"
+    ],
+    "negative_mask": [
+      "legacy",
+      "attribute-aware"
+    ]
+  },
+  "cells": [
+    {
+      "name": "T0",
+      "tokenization": "legacy",
+      "negative_mask": "legacy"
+    },
+    {
+      "name": "T1",
+      "tokenization": "ABSE",
+      "negative_mask": "legacy"
+    },
+    {
+      "name": "T2",
+      "tokenization": "legacy",
+      "negative_mask": "attribute-aware"
+    },
+    {
+      "name": "T3",
+      "tokenization": "ABSE",
+      "negative_mask": "attribute-aware"
+    }
+  ],
+  "held_constant": [
+    "RoleSemanticStudent transformer, G, D, all loss coefficients, same embedding table capacity in all cells, same data/sampling/seed/update budget, fixed 300 Endek training sources, fixed development prompts, no official test, separate checkpoints"
+  ],
+  "parameter_control": "All cells expanded to 582 vocab entries plus pad/unknown; old token IDs unchanged, 303 unused rows in legacy controls. Report effective vs nominal trainable capacity.",
+  "proposed_budget": "First 4 cells x 300 updates, seed 42, diagnostic only; candidate not yet authorized. Do not reuse frozen untrained row output as a learned result.",
+  "preflight": [
+    "Recompute actual palette target after resize; validate integer simplex, eligibility and same-source edit TV >=0.20; keep ambiguous same-class alternatives masked.",
+    "Check embedding rows and parameter parity, token length, exact source hash and group separation.",
+    "Test random initialization and gradient flow, numerical stability, deterministic sampler/resume, no optimization in this preflight.",
+    "Fix numerical and visual acceptance gates before training; report actual palette error, within-source prompt swap margin, embedding separability, diversity, fixed reference comparison.",
+    "Use GPU Kaggle niluhwiwiksrirahayu only after approval; no local GPU."
+  ],
+  "stop_conditions": [
+    "No exact encoding collision on the eligible test pairs; if implementation fails, do not submit.",
+    "No claim of motif realism or learned semantics from initialization-only probe; no automatic scale-up."
+  ],
+  "test_access": false,
+  "optimizer_steps": 0
+}
