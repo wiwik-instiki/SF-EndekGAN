@@ -1,0 +1,19 @@
+{
+  "status": "LOCKED_EQUAL_GALLERY_DIAGNOSTIC",
+  "seeds": [
+    42,
+    123,
+    2025
+  ],
+  "fold_manifest_sha256": "3b2f121d7f30b7cc6e14eb302aa350e8bd8883fec48b2dec2c274d7bbc0da8d2",
+  "feature_bank_sha256": "edd21610b6714abb96398d5f54d47a59bddc9ef9d24631972480ac926423fec4",
+  "gallery_manifest_sha256": "951df256dfb6caa5558b39ad59d80f10b72dd43449432fa0b4ec6ef10d2fd441",
+  "gallery_policy": "Within each fold sample without replacement exactly min class training count from each class; same gallery for all descriptors; retain all validation sources. Fit normalization on full original training fold for both full and equal gallery to isolate reference availability, not normalization. Repeat 3 seed draws. No tuning.",
+  "methods": [
+    "legacy Euclidean",
+    "CTP pooled Euclidean",
+    "CTP Chamfer (contour/topology + patch matching)"
+  ],
+  "classifier": "3 nearest per class, mean squared distance; exact same decision rule as prior audit",
+  "scope": "Descriptive repeated gallery subsampling, not independent training seeds or causal proof. No development/test pixels or optimizer."
+}

@@ -1,0 +1,30 @@
+{
+  "train_sources": 295,
+  "unique_sha256": 295,
+  "recorded_source_groups": 295,
+  "fold_overlap_groups": 0,
+  "catalog_mapping_verified": 295,
+  "catalog_groups_with_other_views": 0,
+  "independent_design_verified_field": {
+    "False": 295
+  },
+  "source_medium": {
+    "": 295
+  },
+  "caption_provenance": {
+    "AI_VISUAL_DRAFT_NOT_HUMAN_VERIFIED": 247,
+    "AI_TECHNICAL_VISUAL_DRAFT": 48
+  },
+  "expert_template_rows": 332,
+  "template_status_counts": {
+    "PENDING": 332
+  },
+  "template_completed_with_reviewer_and_class": 0,
+  "additional_csv_files_in_review_folder": [],
+  "contact_sheets": 17,
+  "contact_sheet_hashes_match_previous": true,
+  "template_hash_match_previous": true,
+  "draft_key_hash_match_previous": true,
+  "unverified_development_group_rows": 37,
+  "limitations": "Template and folder audit only; no expert responses inferred outside folder. Catalog groups and exact hashes do not prove independent physical fabric designs or absence of near duplicates; no new near-duplicate search. Development only metadata from existing review key; no development/test image pixels."
+}

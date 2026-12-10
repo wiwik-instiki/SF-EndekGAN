@@ -1,0 +1,22 @@
+{
+  "status": "HOLD_GPU_EQUAL_GALLERY_COMPLETE",
+  "validated_OOF_configurations": 12,
+  "prediction_count": 3540,
+  "equal_gallery_prediction_count": 2655,
+  "seeds": [
+    42,
+    123,
+    2025
+  ],
+  "expert_records_pending": 332,
+  "independent_physical_design_verified": 0,
+  "decision": "Keep ABSE and existing structural diversity candidate; legacy is diagnostic baseline, no CTP replacement, no GAN training or architecture change. Stop repetitive descriptor selection on the same provisional labels. Prioritize independent expert review and lineage adjudication, then lock an independently labeled group evaluation before selecting any semantic objective.",
+  "findings": [
+    "Equal galleries reduce flora false positives for all three descriptors but reduce flora recall. CTP Chamfer recovers balanced accuracy yet remains below legacy; none establishes semantic validity.",
+    "Equalizing reference count also discards examples; not a pure causal estimate of class density. Three seeds reuse the same validation sources.",
+    "Recorded source groups are distinct but all 295 independent_design_verified flags false; source medium blank in all 295 catalog rows; 37 development group IDs unresolved in review key. No expert response in audited folder."
+  ],
+  "oof_sha256": "e81dbb711f91b13993d0f4dcdccd83a3000f3aeb90b1595a4004ed0607bbf316",
+  "gallery_sha256": "951df256dfb6caa5558b39ad59d80f10b72dd43449432fa0b4ec6ef10d2fd441",
+  "runner_sha256": "33ccc6312db58295c7a994978e822fe48ad515672c41ef93ebd3127d546946e3"
+}
