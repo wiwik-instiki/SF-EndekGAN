@@ -1,0 +1,105 @@
+{
+  "status": "COMPLETE_EXPLORATORY_LATENT_GAIN_PROBE",
+  "records": [
+    {
+      "cell": "T0",
+      "latent_scale": 1.0,
+      "palette_error": 0.6242757081433328,
+      "swap_margin": 2.5580169229212982e-05,
+      "diversity": 0.007964157902337368,
+      "structure_error": 1.9393738679938566e-05
+    },
+    {
+      "cell": "T0",
+      "latent_scale": 2.0,
+      "palette_error": 0.6241802083721391,
+      "swap_margin": -2.5718564692450013e-05,
+      "diversity": 0.01572509965086295,
+      "structure_error": 1.9590481685050557e-05
+    },
+    {
+      "cell": "T0",
+      "latent_scale": 4.0,
+      "palette_error": 0.6240556575908258,
+      "swap_margin": 4.5056246717160506e-05,
+      "diversity": 0.031351914748646854,
+      "structure_error": 1.9092256964770557e-05
+    },
+    {
+      "cell": "T1",
+      "latent_scale": 1.0,
+      "palette_error": 0.33214392383214103,
+      "swap_margin": 0.5475728413021748,
+      "diversity": 0.005550490069752945,
+      "structure_error": 0.01835405179642389
+    },
+    {
+      "cell": "T1",
+      "latent_scale": 2.0,
+      "palette_error": 0.3319784048411458,
+      "swap_margin": 0.5477308202112054,
+      "diversity": 0.01097782691839214,
+      "structure_error": 0.018396545404527075
+    },
+    {
+      "cell": "T1",
+      "latent_scale": 4.0,
+      "palette_error": 0.33195406722953746,
+      "swap_margin": 0.5478727325635296,
+      "diversity": 0.021755904985149437,
+      "structure_error": 0.01856220112613883
+    },
+    {
+      "cell": "T2",
+      "latent_scale": 1.0,
+      "palette_error": 0.6239824258712963,
+      "swap_margin": 3.8912753422036886e-05,
+      "diversity": 0.005562495977530554,
+      "structure_error": 2.036493632911297e-05
+    },
+    {
+      "cell": "T2",
+      "latent_scale": 2.0,
+      "palette_error": 0.6234733294910773,
+      "swap_margin": 2.3537778373245756e-05,
+      "diversity": 0.011000869684489463,
+      "structure_error": 2.0422261585358987e-05
+    },
+    {
+      "cell": "T2",
+      "latent_scale": 4.0,
+      "palette_error": 0.6237067129371021,
+      "swap_margin": 7.714717590864319e-05,
+      "diversity": 0.02193127468001089,
+      "structure_error": 2.1688761868049185e-05
+    },
+    {
+      "cell": "T3",
+      "latent_scale": 1.0,
+      "palette_error": 0.24519750235114976,
+      "swap_margin": 0.6522290446666719,
+      "diversity": 0.004579706129684947,
+      "structure_error": 0.022793554583582495
+    },
+    {
+      "cell": "T3",
+      "latent_scale": 2.0,
+      "palette_error": 0.24524779556248638,
+      "swap_margin": 0.6520308251176834,
+      "diversity": 0.009038033412692333,
+      "structure_error": 0.02280127370033687
+    },
+    {
+      "cell": "T3",
+      "latent_scale": 4.0,
+      "palette_error": 0.24503880398157413,
+      "swap_margin": 0.6520101302402438,
+      "diversity": 0.01772920030913841,
+      "structure_error": 0.022851630992365368
+    }
+  ],
+  "generated_images": 768,
+  "source_count": 8,
+  "source_selection": "First two eligible development sources per class; fixed prior noise seeds. Not whole development set.",
+  "limitations": "Posthoc inference stress test, scale 2 and 4 are out-of-training-distribution latent inputs. No evidence of learned improvement or acceptable morphology from diversity alone. No test access or optimizer steps."
+}

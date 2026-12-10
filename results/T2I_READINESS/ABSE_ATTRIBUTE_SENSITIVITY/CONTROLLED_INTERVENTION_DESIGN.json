@@ -1,0 +1,57 @@
+{
+  "morphology_phrases": {
+    "flora": "bunga kecil dan sulur",
+    "fauna": "burung hantu bermata besar",
+    "dekoratif": "belah ketupat bergerigi berlapis",
+    "geometris": "belah ketupat besar bertingkat"
+  },
+  "morphology_token_count": 4,
+  "layout_phrases": [
+    "kisi diagonal rapat",
+    "pita horizontal rapat",
+    "baris vertikal berselang"
+  ],
+  "layout_token_count": 3,
+  "palette_triplets": [
+    [
+      100,
+      0,
+      0
+    ],
+    [
+      0,
+      100,
+      0
+    ],
+    [
+      0,
+      0,
+      100
+    ]
+  ],
+  "minimum_training_token_support": 34,
+  "noise_ids": [
+    42,
+    123,
+    2025,
+    3407
+  ],
+  "grid_shape": [
+    4,
+    3,
+    3,
+    4
+  ],
+  "grad_batch_categories": [
+    "dekoratif",
+    "fauna",
+    "dekoratif",
+    "flora",
+    "geometris",
+    "geometris",
+    "flora",
+    "fauna"
+  ],
+  "grad_batch_eligible": 7,
+  "scope": "Synthetic cross-product of observed training phrases and observed palette plus cyclic variants. Fixed all other attributes for each contrast; combinations need not occur in real textiles. No development/test pixel use in grid. Gradient probe on one fixed training minibatch. Labels provisional."
+}

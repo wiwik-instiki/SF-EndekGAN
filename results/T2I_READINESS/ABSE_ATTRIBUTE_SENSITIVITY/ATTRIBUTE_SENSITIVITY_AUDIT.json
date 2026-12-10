@@ -1,0 +1,1909 @@
+{
+  "status": "COMPLETE_FROZEN_CPU_AUDIT",
+  "contract_sha256": "3e5500a48bcbb7ff0c33a5c300b87a44699da8945111b19de9ad70be6da3a21f",
+  "checkpoints": 12,
+  "generated_grid_images": 1728,
+  "optimizer_steps": 0,
+  "architecture_changed": false,
+  "test_accessed": false,
+  "design": {
+    "morphology_phrases": {
+      "flora": "bunga kecil dan sulur",
+      "fauna": "burung hantu bermata besar",
+      "dekoratif": "belah ketupat bergerigi berlapis",
+      "geometris": "belah ketupat besar bertingkat"
+    },
+    "morphology_token_count": 4,
+    "layout_phrases": [
+      "kisi diagonal rapat",
+      "pita horizontal rapat",
+      "baris vertikal berselang"
+    ],
+    "layout_token_count": 3,
+    "palette_triplets": [
+      [
+        100,
+        0,
+        0
+      ],
+      [
+        0,
+        100,
+        0
+      ],
+      [
+        0,
+        0,
+        100
+      ]
+    ],
+    "minimum_training_token_support": 34,
+    "noise_ids": [
+      42,
+      123,
+      2025,
+      3407
+    ],
+    "grid_shape": [
+      4,
+      3,
+      3,
+      4
+    ],
+    "grad_batch_categories": [
+      "dekoratif",
+      "fauna",
+      "dekoratif",
+      "flora",
+      "geometris",
+      "geometris",
+      "flora",
+      "fauna"
+    ],
+    "grad_batch_eligible": 7,
+    "scope": "Synthetic cross-product of observed training phrases and observed palette plus cyclic variants. Fixed all other attributes for each contrast; combinations need not occur in real textiles. No development/test pixel use in grid. Gradient probe on one fixed training minibatch. Labels provisional."
+  },
+  "records": [
+    {
+      "cell": "T0",
+      "step": 100,
+      "checkpoint_sha256": "4c5a418e532aac079623ab1c0d5a05cc1f9dcc771ff833904e817f823b40c90e",
+      "sensitivity": {
+        "morphology": {
+          "pixel_l1": 0.11492394976085052,
+          "edge_map_l1": 0.016818503999578144,
+          "output_palette_tv": 0.11117686121724546,
+          "embedding_relative_l2": 0.23447192491342625
+        },
+        "layout": {
+          "pixel_l1": 0.04801385663449764,
+          "edge_map_l1": 0.009064375888556242,
+          "output_palette_tv": 0.0587109811604023,
+          "embedding_relative_l2": 0.1385591651002566
+        },
+        "palette": {
+          "pixel_l1": 2.0457751285600048e-06,
+          "edge_map_l1": 5.371991752175139e-07,
+          "output_palette_tv": 1.4270655810832977e-05,
+          "embedding_relative_l2": 1.2974222348323869e-05
+        },
+        "noise": {
+          "pixel_l1": 0.0094610460412999,
+          "edge_map_l1": 0.004532565983633201,
+          "output_palette_tv": 0.00571842398494482
+        }
+      },
+      "cyclic_rgb_equivariance_pixel_l1": 0.08075668911139171,
+      "fc": {
+        "condition_centered_rms": 0.3092570900917053,
+        "noise_centered_rms": 0.3262745440006256,
+        "condition_to_noise_centered_rms": 0.947843145529344,
+        "condition_norm_mean": 39.85928726196289,
+        "embedding_effective_rank": 1.801193356513977,
+        "fc_condition_weight_rms": 0.03828198090195656,
+        "fc_noise_weight_rms": 0.038202401250600815
+      },
+      "gradient_probe": {
+        "adv": {
+          "loss": -0.08949185162782669,
+          "condition_gradient_l2": 0.009447180666029453,
+          "noise_gradient_l2": 0.00039900769479572773,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 5.544083614950068e-05,
+              "l2": 0.005816798657178879,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 2.7544645490706898e-05,
+              "l2": 0.0043181004002690315,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 5.0687962357187644e-05,
+              "l2": 0.004214117769151926,
+              "tokens": 54
+            }
+          }
+        },
+        "global_alignment": {
+          "loss": 1.9600532054901123,
+          "condition_gradient_l2": 0.03989527374505997,
+          "noise_gradient_l2": 0.0003783582360483706,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 0.00026285898638889194,
+              "l2": 0.027578910812735558,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 9.704616968519986e-05,
+              "l2": 0.015213671140372753,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 0.00016735063400119543,
+              "l2": 0.013913271017372608,
+              "tokens": 54
+            }
+          }
+        },
+        "E1": {
+          "loss": 0.14292743802070618,
+          "condition_gradient_l2": 0.0013345340266823769,
+          "noise_gradient_l2": 0.00016616302309557796,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 1.0005578587879427e-05,
+              "l2": 0.0010497753974050283,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 3.695675331982784e-06,
+              "l2": 0.0005793611635453999,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 6.661502993665636e-06,
+              "l2": 0.0005538270925171673,
+              "tokens": 54
+            }
+          }
+        },
+        "E2": {
+          "loss": 0.21900677680969238,
+          "condition_gradient_l2": 0.02138875052332878,
+          "noise_gradient_l2": 0.0009291726746596396,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 9.125153155764565e-05,
+              "l2": 0.009574021212756634,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 4.2492320062592626e-05,
+              "l2": 0.006661407183855772,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 9.704602416604757e-05,
+              "l2": 0.008068254217505455,
+              "tokens": 54
+            }
+          }
+        },
+        "total": {
+          "loss": 2.2324955463409424,
+          "condition_gradient_l2": 0.0442073754966259,
+          "noise_gradient_l2": 0.0010700272396206856,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 0.00025016238214448094,
+              "l2": 0.026246795430779457,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 9.263424726668745e-05,
+              "l2": 0.014522025361657143,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 0.00017913886404130608,
+              "l2": 0.014893325977027416,
+              "tokens": 54
+            }
+          }
+        }
+      },
+      "gradient_scope": "Frozen G/D/E evaluation mode, one fixed paired training batch; role gradient w.r.t. token activation (per-coordinate RMS), not optimizer contributions or causal proof."
+    },
+    {
+      "cell": "T0",
+      "step": 200,
+      "checkpoint_sha256": "a1df79b644f74a291ab471a57f85a65fb762d427f4eac6889c7572473612ab95",
+      "sensitivity": {
+        "morphology": {
+          "pixel_l1": 0.11428297674865462,
+          "edge_map_l1": 0.011557971631797651,
+          "output_palette_tv": 0.22722472025391957,
+          "embedding_relative_l2": 0.2123451492128273
+        },
+        "layout": {
+          "pixel_l1": 0.028693932729462784,
+          "edge_map_l1": 0.004113762678268055,
+          "output_palette_tv": 0.06146980309858918,
+          "embedding_relative_l2": 0.0911150686442852
+        },
+        "palette": {
+          "pixel_l1": 4.865187444617429e-06,
+          "edge_map_l1": 8.284533805635874e-07,
+          "output_palette_tv": 2.5366681560020272e-05,
+          "embedding_relative_l2": 1.9343045399485465e-05
+        },
+        "noise": {
+          "pixel_l1": 0.0037197614243874946,
+          "edge_map_l1": 0.0016269511931265395,
+          "output_palette_tv": 0.002130630367901176
+        }
+      },
+      "cyclic_rgb_equivariance_pixel_l1": 0.09142615646123886,
+      "fc": {
+        "condition_centered_rms": 0.4532269835472107,
+        "noise_centered_rms": 0.3264636695384979,
+        "condition_to_noise_centered_rms": 1.3882922537380973,
+        "condition_norm_mean": 70.77179718017578,
+        "embedding_effective_rank": 1.6830346584320068,
+        "fc_condition_weight_rms": 0.03832739219069481,
+        "fc_noise_weight_rms": 0.038227129727602005
+      },
+      "gradient_probe": {
+        "adv": {
+          "loss": 0.32185566425323486,
+          "condition_gradient_l2": 0.01823805458843708,
+          "noise_gradient_l2": 8.914036152418703e-05,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 0.00011822054511867464,
+              "l2": 0.012403582222759724,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 6.351813499350101e-05,
+              "l2": 0.009957568719983101,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 8.473991329083219e-05,
+              "l2": 0.007045143749564886,
+              "tokens": 54
+            }
+          }
+        },
+        "global_alignment": {
+          "loss": 1.9622325897216797,
+          "condition_gradient_l2": 0.02300095744431019,
+          "noise_gradient_l2": 0.00021844786533620209,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 0.00018329787417314947,
+              "l2": 0.019231433048844337,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 8.217236609198153e-05,
+              "l2": 0.012881942093372345,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 0.00012063709436915815,
+              "l2": 0.010029579512774944,
+              "tokens": 54
+            }
+          }
+        },
+        "E1": {
+          "loss": 0.21177305281162262,
+          "condition_gradient_l2": 0.0037828530184924603,
+          "noise_gradient_l2": 6.405518797691911e-05,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 2.7696807592292316e-05,
+              "l2": 0.002905920846387744,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 1.3725216376769822e-05,
+              "l2": 0.0021516659762710333,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 1.5291403542505577e-05,
+              "l2": 0.0012713032774627209,
+              "tokens": 54
+            }
+          }
+        },
+        "E2": {
+          "loss": 0.31276941299438477,
+          "condition_gradient_l2": 0.005297697149217129,
+          "noise_gradient_l2": 0.00023141439305618405,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 2.7397707526688464e-05,
+              "l2": 0.0028745403978973627,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 1.3171407772460952e-05,
+              "l2": 0.002064846456050873,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 1.7930638932739384e-05,
+              "l2": 0.0014907254371792078,
+              "tokens": 54
+            }
+          }
+        },
+        "total": {
+          "loss": 2.8086307048797607,
+          "condition_gradient_l2": 0.018628275021910667,
+          "noise_gradient_l2": 0.00031309376936405897,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 0.0001193102725665085,
+              "l2": 0.012517916969954967,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 4.56358575320337e-05,
+              "l2": 0.007154211401939392,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 0.00010543211828917265,
+              "l2": 0.008765460923314095,
+              "tokens": 54
+            }
+          }
+        }
+      },
+      "gradient_scope": "Frozen G/D/E evaluation mode, one fixed paired training batch; role gradient w.r.t. token activation (per-coordinate RMS), not optimizer contributions or causal proof."
+    },
+    {
+      "cell": "T0",
+      "step": 300,
+      "checkpoint_sha256": "dc9bb48c48e9c6edc961713dd396aedea443c86be216bf643ab58bd773fca81c",
+      "sensitivity": {
+        "morphology": {
+          "pixel_l1": 0.12307815537011872,
+          "edge_map_l1": 0.020776079244872864,
+          "output_palette_tv": 0.19619421024496356,
+          "embedding_relative_l2": 0.38678666468088824
+        },
+        "layout": {
+          "pixel_l1": 0.017787271024038393,
+          "edge_map_l1": 0.004524202396472295,
+          "output_palette_tv": 0.02499748890598615,
+          "embedding_relative_l2": 0.11572443693876266
+        },
+        "palette": {
+          "pixel_l1": 7.716923088689024e-06,
+          "edge_map_l1": 1.8494716111187397e-06,
+          "output_palette_tv": 4.738393424001212e-05,
+          "embedding_relative_l2": 3.793343057623133e-05
+        },
+        "noise": {
+          "pixel_l1": 0.00731114096318682,
+          "edge_map_l1": 0.002786558587104082,
+          "output_palette_tv": 0.005043662153184414
+        }
+      },
+      "cyclic_rgb_equivariance_pixel_l1": 0.08585005501906078,
+      "fc": {
+        "condition_centered_rms": 0.6702553033828735,
+        "noise_centered_rms": 0.32652899622917175,
+        "condition_to_noise_centered_rms": 2.0526670253580184,
+        "condition_norm_mean": 56.82291030883789,
+        "embedding_effective_rank": 1.341087818145752,
+        "fc_condition_weight_rms": 0.03837190568447113,
+        "fc_noise_weight_rms": 0.0382559560239315
+      },
+      "gradient_probe": {
+        "adv": {
+          "loss": 0.6863366961479187,
+          "condition_gradient_l2": 0.03456033766269684,
+          "noise_gradient_l2": 0.00048679084284231067,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 0.0001682644651737064,
+              "l2": 0.017654139548540115,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 9.652422886574641e-05,
+              "l2": 0.015131847001612186,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 0.00014900992391631007,
+              "l2": 0.01238845381885767,
+              "tokens": 54
+            }
+          }
+        },
+        "global_alignment": {
+          "loss": 2.035217046737671,
+          "condition_gradient_l2": 0.02488607168197632,
+          "noise_gradient_l2": 0.0003785525623243302,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 0.00016882142517715693,
+              "l2": 0.017712580040097237,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 0.00011116028326796368,
+              "l2": 0.017426300793886185,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 0.000123899633763358,
+              "l2": 0.010300819762051105,
+              "tokens": 54
+            }
+          }
+        },
+        "E1": {
+          "loss": 0.2542615234851837,
+          "condition_gradient_l2": 0.0034325583837926388,
+          "noise_gradient_l2": 0.00025113168521784246,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 2.7256783141638152e-05,
+              "l2": 0.0028597540222108364,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 1.8988410374731757e-05,
+              "l2": 0.0029767602682113647,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 1.620714283490088e-05,
+              "l2": 0.0013474365696310997,
+              "tokens": 54
+            }
+          }
+        },
+        "E2": {
+          "loss": 0.271833598613739,
+          "condition_gradient_l2": 0.008877432905137539,
+          "noise_gradient_l2": 0.0006293444894254208,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 6.081139508751221e-05,
+              "l2": 0.006380270700901747,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 4.285890463506803e-05,
+              "l2": 0.006718877237290144,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 3.785839362535626e-05,
+              "l2": 0.003147487761452794,
+              "tokens": 54
+            }
+          }
+        },
+        "total": {
+          "loss": 3.2476489543914795,
+          "condition_gradient_l2": 0.030560391023755074,
+          "noise_gradient_l2": 0.0007722398149780929,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 0.00012190909183118492,
+              "l2": 0.012790576554834843,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 7.325592741835862e-05,
+              "l2": 0.011484134010970592,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 0.00017311707779299468,
+              "l2": 0.014392685145139694,
+              "tokens": 54
+            }
+          }
+        }
+      },
+      "gradient_scope": "Frozen G/D/E evaluation mode, one fixed paired training batch; role gradient w.r.t. token activation (per-coordinate RMS), not optimizer contributions or causal proof."
+    },
+    {
+      "cell": "T1",
+      "step": 100,
+      "checkpoint_sha256": "73a5cbcb1d85e8684b325d5a18411fc9a514a9f695cdca91cabab095bce11823",
+      "sensitivity": {
+        "morphology": {
+          "pixel_l1": 0.10883447038941085,
+          "edge_map_l1": 0.015589510944361487,
+          "output_palette_tv": 0.05494906504948934,
+          "embedding_relative_l2": 0.3224126634498437
+        },
+        "layout": {
+          "pixel_l1": 0.03409857054551443,
+          "edge_map_l1": 0.0070891825792690115,
+          "output_palette_tv": 0.03607323641578356,
+          "embedding_relative_l2": 0.15783917903900146
+        },
+        "palette": {
+          "pixel_l1": 0.07291681932595868,
+          "edge_map_l1": 0.011879269169488301,
+          "output_palette_tv": 0.5536857132489482,
+          "embedding_relative_l2": 0.39249347895383835
+        },
+        "noise": {
+          "pixel_l1": 0.015370281723638376,
+          "edge_map_l1": 0.0055321022712936,
+          "output_palette_tv": 0.004141067736782134
+        }
+      },
+      "cyclic_rgb_equivariance_pixel_l1": 0.10212092846632004,
+      "fc": {
+        "condition_centered_rms": 0.4260557293891907,
+        "noise_centered_rms": 0.32607316970825195,
+        "condition_to_noise_centered_rms": 1.306626147040544,
+        "condition_norm_mean": 27.905977249145508,
+        "embedding_effective_rank": 2.4808120727539062,
+        "fc_condition_weight_rms": 0.03828563541173935,
+        "fc_noise_weight_rms": 0.03819948434829712
+      },
+      "gradient_probe": {
+        "adv": {
+          "loss": -0.11613153666257858,
+          "condition_gradient_l2": 0.021272974088788033,
+          "noise_gradient_l2": 0.0009170967387035489,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 8.627225179225206e-05,
+              "l2": 0.00905159953981638,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 8.082752174232155e-05,
+              "l2": 0.012671113014221191,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 8.907204755814746e-05,
+              "l2": 0.007405309937894344,
+              "tokens": 54
+            }
+          }
+        },
+        "global_alignment": {
+          "loss": 1.4341821670532227,
+          "condition_gradient_l2": 0.02845977619290352,
+          "noise_gradient_l2": 0.0004952450981363654,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 0.00014713553537148982,
+              "l2": 0.01543731614947319,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 0.00010170022869715467,
+              "l2": 0.015943272039294243,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 9.865838364930823e-05,
+              "l2": 0.008202304132282734,
+              "tokens": 54
+            }
+          }
+        },
+        "E1": {
+          "loss": 0.22169844806194305,
+          "condition_gradient_l2": 0.005899771116673946,
+          "noise_gradient_l2": 0.00043785845628008246,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 2.1857513274881057e-05,
+              "l2": 0.0022932686842978,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 2.2270998670137487e-05,
+              "l2": 0.0034913651179522276,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 1.797770346456673e-05,
+              "l2": 0.001494638272561133,
+              "tokens": 54
+            }
+          }
+        },
+        "E2": {
+          "loss": 0.09249144792556763,
+          "condition_gradient_l2": 0.013357345014810562,
+          "noise_gradient_l2": 0.000423907971708104,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 4.476510002859868e-05,
+              "l2": 0.004696710500866175,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 3.0419912945944816e-05,
+              "l2": 0.00476884888485074,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 4.4077085476601496e-05,
+              "l2": 0.0036644998472183943,
+              "tokens": 54
+            }
+          }
+        },
+        "total": {
+          "loss": 1.6322404146194458,
+          "condition_gradient_l2": 0.03532331436872482,
+          "noise_gradient_l2": 0.0012407251633703709,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 0.00014191454101819545,
+              "l2": 0.014889532700181007,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 0.00010340335575165227,
+              "l2": 0.016210267320275307,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 0.00011576809629332274,
+              "l2": 0.009624780155718327,
+              "tokens": 54
+            }
+          }
+        }
+      },
+      "gradient_scope": "Frozen G/D/E evaluation mode, one fixed paired training batch; role gradient w.r.t. token activation (per-coordinate RMS), not optimizer contributions or causal proof."
+    },
+    {
+      "cell": "T1",
+      "step": 200,
+      "checkpoint_sha256": "596b7b90ac13eb10bba54d96c82c896c5f85192b19ebdb13dbe8bd69dea59f8f",
+      "sensitivity": {
+        "morphology": {
+          "pixel_l1": 0.060843420874637864,
+          "edge_map_l1": 0.011061482781466717,
+          "output_palette_tv": 0.10455605674845476,
+          "embedding_relative_l2": 0.2459477142741283
+        },
+        "layout": {
+          "pixel_l1": 0.023161778536935646,
+          "edge_map_l1": 0.004724203841760755,
+          "output_palette_tv": 0.05661306902766228,
+          "embedding_relative_l2": 0.10077238082885742
+        },
+        "palette": {
+          "pixel_l1": 0.08105418264555435,
+          "edge_map_l1": 0.01069812306862635,
+          "output_palette_tv": 0.5777564340581497,
+          "embedding_relative_l2": 0.4642172620321314
+        },
+        "noise": {
+          "pixel_l1": 0.005107723098869125,
+          "edge_map_l1": 0.002128294960130006,
+          "output_palette_tv": 0.0019008515519089997
+        }
+      },
+      "cyclic_rgb_equivariance_pixel_l1": 0.11777457594871521,
+      "fc": {
+        "condition_centered_rms": 0.9091395735740662,
+        "noise_centered_rms": 0.3263317346572876,
+        "condition_to_noise_centered_rms": 2.7859367539869857,
+        "condition_norm_mean": 60.34482192993164,
+        "embedding_effective_rank": 1.9373990297317505,
+        "fc_condition_weight_rms": 0.0383220836520195,
+        "fc_noise_weight_rms": 0.03822292014956474
+      },
+      "gradient_probe": {
+        "adv": {
+          "loss": -0.15084204077720642,
+          "condition_gradient_l2": 0.03374679759144783,
+          "noise_gradient_l2": 0.0003491528332233429,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 0.00017027078138198704,
+              "l2": 0.017864640802145004,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 0.00013760656293015927,
+              "l2": 0.021572215482592583,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 0.00024482718436047435,
+              "l2": 0.02035455033183098,
+              "tokens": 54
+            }
+          }
+        },
+        "global_alignment": {
+          "loss": 1.7737451791763306,
+          "condition_gradient_l2": 0.023048004135489464,
+          "noise_gradient_l2": 0.00030873503419570625,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 0.00013043422950431705,
+              "l2": 0.013685029931366444,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 0.000110743181721773,
+              "l2": 0.01736091449856758,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 0.00011501060362206772,
+              "l2": 0.009561802260577679,
+              "tokens": 54
+            }
+          }
+        },
+        "E1": {
+          "loss": 0.19108949601650238,
+          "condition_gradient_l2": 0.004936865996569395,
+          "noise_gradient_l2": 0.0002004410489462316,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 1.748900285747368e-05,
+              "l2": 0.001834929222241044,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 3.397687032702379e-05,
+              "l2": 0.005326463375240564,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 2.1214775188127533e-05,
+              "l2": 0.0017637632554396987,
+              "tokens": 54
+            }
+          }
+        },
+        "E2": {
+          "loss": 0.07087390869855881,
+          "condition_gradient_l2": 0.0194315854460001,
+          "noise_gradient_l2": 0.00023431683075614274,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 7.238415128085762e-05,
+              "l2": 0.007594473659992218,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 0.0007170882308855653,
+              "l2": 0.11241602897644043,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 8.732267451705411e-05,
+              "l2": 0.0072598704136908054,
+              "tokens": 54
+            }
+          }
+        },
+        "total": {
+          "loss": 1.88486647605896,
+          "condition_gradient_l2": 0.03825529292225838,
+          "noise_gradient_l2": 0.0004774591652676463,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 0.00018425274174660444,
+              "l2": 0.019331617280840874,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 0.0007429981487803161,
+              "l2": 0.11647775024175644,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 0.00022863988124299794,
+              "l2": 0.019008763134479523,
+              "tokens": 54
+            }
+          }
+        }
+      },
+      "gradient_scope": "Frozen G/D/E evaluation mode, one fixed paired training batch; role gradient w.r.t. token activation (per-coordinate RMS), not optimizer contributions or causal proof."
+    },
+    {
+      "cell": "T1",
+      "step": 300,
+      "checkpoint_sha256": "1233d82a9bcaf964c4ccce5037625ee0dbe8a3301855bdcf6f34377c842cac86",
+      "sensitivity": {
+        "morphology": {
+          "pixel_l1": 0.0797393682684439,
+          "edge_map_l1": 0.014423267227054263,
+          "output_palette_tv": 0.17676912294700742,
+          "embedding_relative_l2": 0.32589055007944506
+        },
+        "layout": {
+          "pixel_l1": 0.028996609151363373,
+          "edge_map_l1": 0.005833932353804509,
+          "output_palette_tv": 0.054964382822314896,
+          "embedding_relative_l2": 0.10613396515448888
+        },
+        "palette": {
+          "pixel_l1": 0.09241623369355996,
+          "edge_map_l1": 0.014555692944365243,
+          "output_palette_tv": 0.6577810992797216,
+          "embedding_relative_l2": 0.6350545892491937
+        },
+        "noise": {
+          "pixel_l1": 0.005646417383104563,
+          "edge_map_l1": 0.0022416101613392434,
+          "output_palette_tv": 0.0017055453499779105
+        }
+      },
+      "cyclic_rgb_equivariance_pixel_l1": 0.10180764396985371,
+      "fc": {
+        "condition_centered_rms": 1.543708086013794,
+        "noise_centered_rms": 0.32660895586013794,
+        "condition_to_noise_centered_rms": 4.726472003648449,
+        "condition_norm_mean": 75.16983032226562,
+        "embedding_effective_rank": 1.8033415079116821,
+        "fc_condition_weight_rms": 0.038362812250852585,
+        "fc_noise_weight_rms": 0.03825272247195244
+      },
+      "gradient_probe": {
+        "adv": {
+          "loss": 0.05244264751672745,
+          "condition_gradient_l2": 0.020817844197154045,
+          "noise_gradient_l2": 0.00021502855815924704,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 0.0002774488821160048,
+              "l2": 0.02910965494811535,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 0.00014431605814024806,
+              "l2": 0.02262404002249241,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 0.00014605975593440235,
+              "l2": 0.012143179774284363,
+              "tokens": 54
+            }
+          }
+        },
+        "global_alignment": {
+          "loss": 1.6768056154251099,
+          "condition_gradient_l2": 0.020125893875956535,
+          "noise_gradient_l2": 0.00023698981385678053,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 0.00020326954836491495,
+              "l2": 0.021326839923858643,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 0.00014336645836010575,
+              "l2": 0.022475171834230423,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 0.00013913013390265405,
+              "l2": 0.011567060835659504,
+              "tokens": 54
+            }
+          }
+        },
+        "E1": {
+          "loss": 0.23569485545158386,
+          "condition_gradient_l2": 0.006201586686074734,
+          "noise_gradient_l2": 0.00020987444440834224,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 3.1540457712253556e-05,
+              "l2": 0.0033091939985752106,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 7.842841296223924e-05,
+              "l2": 0.012295009568333626,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 3.93675290979445e-05,
+              "l2": 0.0032729546073824167,
+              "tokens": 54
+            }
+          }
+        },
+        "E2": {
+          "loss": 0.10014072805643082,
+          "condition_gradient_l2": 0.014657752588391304,
+          "noise_gradient_l2": 0.00017682516772765666,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 5.1122784498147666e-05,
+              "l2": 0.005363751668483019,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 0.00024505038163624704,
+              "l2": 0.038415901362895966,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 5.630216037388891e-05,
+              "l2": 0.004680874291807413,
+              "tokens": 54
+            }
+          }
+        },
+        "total": {
+          "loss": 2.0650837421417236,
+          "condition_gradient_l2": 0.029489412903785706,
+          "noise_gradient_l2": 0.0003776795056182891,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 0.00013478701293934137,
+              "l2": 0.014141719788312912,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 0.00025902254856191576,
+              "l2": 0.04060625284910202,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 0.00013810726522933692,
+              "l2": 0.011482021771371365,
+              "tokens": 54
+            }
+          }
+        }
+      },
+      "gradient_scope": "Frozen G/D/E evaluation mode, one fixed paired training batch; role gradient w.r.t. token activation (per-coordinate RMS), not optimizer contributions or causal proof."
+    },
+    {
+      "cell": "T2",
+      "step": 100,
+      "checkpoint_sha256": "47f0a00836dc69913b5487efc0e047bb2371760490518368d4a4f6b042f66759",
+      "sensitivity": {
+        "morphology": {
+          "pixel_l1": 0.1048557465352739,
+          "edge_map_l1": 0.018309206798827898,
+          "output_palette_tv": 0.1378759799990803,
+          "embedding_relative_l2": 0.22911102262636027
+        },
+        "layout": {
+          "pixel_l1": 0.04379525097707907,
+          "edge_map_l1": 0.009625889671345552,
+          "output_palette_tv": 0.06162897994120916,
+          "embedding_relative_l2": 0.13766484210888544
+        },
+        "palette": {
+          "pixel_l1": 2.3957428917735038e-06,
+          "edge_map_l1": 6.913341223935277e-07,
+          "output_palette_tv": 1.4468510319905667e-05,
+          "embedding_relative_l2": 1.4187983348771619e-05
+        },
+        "noise": {
+          "pixel_l1": 0.011778809130191803,
+          "edge_map_l1": 0.004992324858903885,
+          "output_palette_tv": 0.0036477805891384683
+        }
+      },
+      "cyclic_rgb_equivariance_pixel_l1": 0.08305043478806813,
+      "fc": {
+        "condition_centered_rms": 0.3294212520122528,
+        "noise_centered_rms": 0.32608193159103394,
+        "condition_to_noise_centered_rms": 1.0102407404327052,
+        "condition_norm_mean": 43.029388427734375,
+        "embedding_effective_rank": 1.7650684118270874,
+        "fc_condition_weight_rms": 0.03827753663063049,
+        "fc_noise_weight_rms": 0.038206081837415695
+      },
+      "gradient_probe": {
+        "adv": {
+          "loss": 0.14349502325057983,
+          "condition_gradient_l2": 0.006895637605339289,
+          "noise_gradient_l2": 0.00019046899979002774,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 4.2923333239741623e-05,
+              "l2": 0.00450347363948822,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 2.085364940285217e-05,
+              "l2": 0.0032691708765923977,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 4.990059824194759e-05,
+              "l2": 0.004148657433688641,
+              "tokens": 54
+            }
+          }
+        },
+        "global_alignment": {
+          "loss": 2.135254383087158,
+          "condition_gradient_l2": 0.02843140810728073,
+          "noise_gradient_l2": 0.00040295658982358873,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 0.00018755598284769803,
+              "l2": 0.019678190350532532,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 7.738473505014554e-05,
+              "l2": 0.012131397612392902,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 0.0001357115397695452,
+              "l2": 0.011282846331596375,
+              "tokens": 54
+            }
+          }
+        },
+        "E1": {
+          "loss": 0.1755695343017578,
+          "condition_gradient_l2": 0.003020434407517314,
+          "noise_gradient_l2": 0.00017123484576586634,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 1.5889152564341202e-05,
+              "l2": 0.0016670740442350507,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 6.53426832286641e-06,
+              "l2": 0.0010243598371744156,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 1.2178333236079197e-05,
+              "l2": 0.0010124875698238611,
+              "tokens": 54
+            }
+          }
+        },
+        "E2": {
+          "loss": 0.3074955642223358,
+          "condition_gradient_l2": 0.011686348356306553,
+          "noise_gradient_l2": 0.000563955691177398,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 5.911384505452588e-05,
+              "l2": 0.00620216503739357,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 2.5016406652866863e-05,
+              "l2": 0.0039217546582221985,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 4.596426515490748e-05,
+              "l2": 0.0038213972002267838,
+              "tokens": 54
+            }
+          }
+        },
+        "total": {
+          "loss": 2.761814594268799,
+          "condition_gradient_l2": 0.028244156390428543,
+          "noise_gradient_l2": 0.000698840303812176,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 0.0001510076690465212,
+              "l2": 0.015843575820326805,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 6.289534212555736e-05,
+              "l2": 0.009859935380518436,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 0.00011418048961786553,
+              "l2": 0.009492787532508373,
+              "tokens": 54
+            }
+          }
+        }
+      },
+      "gradient_scope": "Frozen G/D/E evaluation mode, one fixed paired training batch; role gradient w.r.t. token activation (per-coordinate RMS), not optimizer contributions or causal proof."
+    },
+    {
+      "cell": "T2",
+      "step": 200,
+      "checkpoint_sha256": "63d70bcbe13abd27e9e4272024195d4a9ab0686a2c52d21605d780d90c9ec921",
+      "sensitivity": {
+        "morphology": {
+          "pixel_l1": 0.11853378541612376,
+          "edge_map_l1": 0.011978787971505275,
+          "output_palette_tv": 0.05703122956523051,
+          "embedding_relative_l2": 0.25944743243356544
+        },
+        "layout": {
+          "pixel_l1": 0.030773246971269447,
+          "edge_map_l1": 0.005078856134787202,
+          "output_palette_tv": 0.015428645846744379,
+          "embedding_relative_l2": 0.09074884404738744
+        },
+        "palette": {
+          "pixel_l1": 3.5058256647365247e-06,
+          "edge_map_l1": 8.786387487210353e-07,
+          "output_palette_tv": 1.303660822789728e-05,
+          "embedding_relative_l2": 1.912668934285951e-05
+        },
+        "noise": {
+          "pixel_l1": 0.004964367796977361,
+          "edge_map_l1": 0.0021501542845120034,
+          "output_palette_tv": 0.0020418258694310984
+        }
+      },
+      "cyclic_rgb_equivariance_pixel_l1": 0.11961686611175537,
+      "fc": {
+        "condition_centered_rms": 0.5345778465270996,
+        "noise_centered_rms": 0.32655417919158936,
+        "condition_to_noise_centered_rms": 1.6370265046078702,
+        "condition_norm_mean": 66.25528717041016,
+        "embedding_effective_rank": 1.4171494245529175,
+        "fc_condition_weight_rms": 0.03833087533712387,
+        "fc_noise_weight_rms": 0.038242291659116745
+      },
+      "gradient_probe": {
+        "adv": {
+          "loss": -1.3758918046951294,
+          "condition_gradient_l2": 0.0265267975628376,
+          "noise_gradient_l2": 0.0006805789307691157,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 0.00016906204109545797,
+              "l2": 0.017737820744514465,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 0.00012608530232682824,
+              "l2": 0.019766055047512054,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 0.00032902744715102017,
+              "l2": 0.027354827150702477,
+              "tokens": 54
+            }
+          }
+        },
+        "global_alignment": {
+          "loss": 2.1381683349609375,
+          "condition_gradient_l2": 0.014787341468036175,
+          "noise_gradient_l2": 0.0002616155834402889,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 0.00010619134991429746,
+              "l2": 0.011141489259898663,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 4.63511714769993e-05,
+              "l2": 0.007266347296535969,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 8.5256906459108e-05,
+              "l2": 0.007088125683367252,
+              "tokens": 54
+            }
+          }
+        },
+        "E1": {
+          "loss": 0.29662269353866577,
+          "condition_gradient_l2": 0.002308337716385722,
+          "noise_gradient_l2": 0.00015045434702187777,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 1.200495444209082e-05,
+              "l2": 0.0012595480075106025,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 7.432190159306629e-06,
+              "l2": 0.0011651243548840284,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 1.1649610314634629e-05,
+              "l2": 0.0009685304830782115,
+              "tokens": 54
+            }
+          }
+        },
+        "E2": {
+          "loss": 0.3541314899921417,
+          "condition_gradient_l2": 0.00705980509519577,
+          "noise_gradient_l2": 0.00021879319683648646,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 5.073029751656577e-05,
+              "l2": 0.005322572309523821,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 2.5369981813128106e-05,
+              "l2": 0.003977184649556875,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 3.576747258193791e-05,
+              "l2": 0.0029736522119492292,
+              "tokens": 54
+            }
+          }
+        },
+        "total": {
+          "loss": 1.4130306243896484,
+          "condition_gradient_l2": 0.026986822485923767,
+          "noise_gradient_l2": 0.0005976745742373168,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 0.00016694702208042145,
+              "l2": 0.017515916377305984,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 0.00010763080354081467,
+              "l2": 0.016872994601726532,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 0.0002877207298297435,
+              "l2": 0.023920653387904167,
+              "tokens": 54
+            }
+          }
+        }
+      },
+      "gradient_scope": "Frozen G/D/E evaluation mode, one fixed paired training batch; role gradient w.r.t. token activation (per-coordinate RMS), not optimizer contributions or causal proof."
+    },
+    {
+      "cell": "T2",
+      "step": 300,
+      "checkpoint_sha256": "0056542ff3e664dd875da8a6430b16200b4bbecd22e4444fbd74f38e44b405f9",
+      "sensitivity": {
+        "morphology": {
+          "pixel_l1": 0.09028947692907725,
+          "edge_map_l1": 0.016554564082374174,
+          "output_palette_tv": 0.2443445852647225,
+          "embedding_relative_l2": 0.36228709512700635
+        },
+        "layout": {
+          "pixel_l1": 0.019225613214075565,
+          "edge_map_l1": 0.0030028615534926453,
+          "output_palette_tv": 0.04485099079708258,
+          "embedding_relative_l2": 0.08596730977296829
+        },
+        "palette": {
+          "pixel_l1": 6.086123751932367e-06,
+          "edge_map_l1": 1.4215288501873147e-06,
+          "output_palette_tv": 8.171253527204196e-05,
+          "embedding_relative_l2": 3.995302176917903e-05
+        },
+        "noise": {
+          "pixel_l1": 0.005478576136132081,
+          "edge_map_l1": 0.0017160116112791002,
+          "output_palette_tv": 0.007800774726395805
+        }
+      },
+      "cyclic_rgb_equivariance_pixel_l1": 0.06423564751942952,
+      "fc": {
+        "condition_centered_rms": 0.7927895784378052,
+        "noise_centered_rms": 0.3264341354370117,
+        "condition_to_noise_centered_rms": 2.4286356491990735,
+        "condition_norm_mean": 65.74554443359375,
+        "embedding_effective_rank": 1.2153279781341553,
+        "fc_condition_weight_rms": 0.03838584944605827,
+        "fc_noise_weight_rms": 0.038267169147729874
+      },
+      "gradient_probe": {
+        "adv": {
+          "loss": 0.598296582698822,
+          "condition_gradient_l2": 0.009273375384509563,
+          "noise_gradient_l2": 0.000480791786685586,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 4.476909089135006e-05,
+              "l2": 0.004697129596024752,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 2.5402699975529686e-05,
+              "l2": 0.003982313442975283,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 5.1344984967727214e-05,
+              "l2": 0.00426874216645956,
+              "tokens": 54
+            }
+          }
+        },
+        "global_alignment": {
+          "loss": 2.3921031951904297,
+          "condition_gradient_l2": 0.012234758585691452,
+          "noise_gradient_l2": 0.0004341374442446977,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 6.867723277537152e-05,
+              "l2": 0.007205548696219921,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 3.020030453626532e-05,
+              "l2": 0.00473442068323493,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 4.7846515371929854e-05,
+              "l2": 0.003977884538471699,
+              "tokens": 54
+            }
+          }
+        },
+        "E1": {
+          "loss": 0.16149787604808807,
+          "condition_gradient_l2": 0.0009710846352390945,
+          "noise_gradient_l2": 0.00016677359235472977,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 7.096949047991075e-06,
+              "l2": 0.0007446049130521715,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 5.976342436042614e-06,
+              "l2": 0.0009368950268253684,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 4.3825129978358746e-06,
+              "l2": 0.0003643552481662482,
+              "tokens": 54
+            }
+          }
+        },
+        "E2": {
+          "loss": 0.29971542954444885,
+          "condition_gradient_l2": 0.007464367896318436,
+          "noise_gradient_l2": 0.0005085405427962542,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 3.016646769538056e-05,
+              "l2": 0.003165035741403699,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 1.8579530660645105e-05,
+              "l2": 0.0029126638546586037,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 3.622462827479467e-05,
+              "l2": 0.003011658787727356,
+              "tokens": 54
+            }
+          }
+        },
+        "total": {
+          "loss": 3.451613187789917,
+          "condition_gradient_l2": 0.015484660863876343,
+          "noise_gradient_l2": 0.0007140983361750841,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 5.9234040236333385e-05,
+              "l2": 0.0062147765420377254,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 2.5733264919836074e-05,
+              "l2": 0.004034135956317186,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 5.309917833073996e-05,
+              "l2": 0.004414582625031471,
+              "tokens": 54
+            }
+          }
+        }
+      },
+      "gradient_scope": "Frozen G/D/E evaluation mode, one fixed paired training batch; role gradient w.r.t. token activation (per-coordinate RMS), not optimizer contributions or causal proof."
+    },
+    {
+      "cell": "T3",
+      "step": 100,
+      "checkpoint_sha256": "053ba5aaa90e0d87f39990683fc5abac83f019e1bb91668c26247a08be2d147b",
+      "sensitivity": {
+        "morphology": {
+          "pixel_l1": 0.11934228749790539,
+          "edge_map_l1": 0.015489721146877855,
+          "output_palette_tv": 0.030204227504630882,
+          "embedding_relative_l2": 0.3112812985976537
+        },
+        "layout": {
+          "pixel_l1": 0.07263063515226047,
+          "edge_map_l1": 0.012400679911176363,
+          "output_palette_tv": 0.026768088961640995,
+          "embedding_relative_l2": 0.23556015888849893
+        },
+        "palette": {
+          "pixel_l1": 0.0772743724907438,
+          "edge_map_l1": 0.009883008082397282,
+          "output_palette_tv": 0.6109300780420502,
+          "embedding_relative_l2": 0.4726584553718567
+        },
+        "noise": {
+          "pixel_l1": 0.016245313609639805,
+          "edge_map_l1": 0.0052195582538843155,
+          "output_palette_tv": 0.004666311976810296
+        }
+      },
+      "cyclic_rgb_equivariance_pixel_l1": 0.10622518509626389,
+      "fc": {
+        "condition_centered_rms": 0.4393214285373688,
+        "noise_centered_rms": 0.32619553804397583,
+        "condition_to_noise_centered_rms": 1.346803917588051,
+        "condition_norm_mean": 26.055343627929688,
+        "embedding_effective_rank": 2.478757619857788,
+        "fc_condition_weight_rms": 0.038284607231616974,
+        "fc_noise_weight_rms": 0.03819120302796364
+      },
+      "gradient_probe": {
+        "adv": {
+          "loss": -0.14723701775074005,
+          "condition_gradient_l2": 0.01762280985713005,
+          "noise_gradient_l2": 0.0004767754871863872,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 7.048081170069054e-05,
+              "l2": 0.007394776213914156,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 6.622743239859119e-05,
+              "l2": 0.01038229651749134,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 8.339797204826027e-05,
+              "l2": 0.006933577358722687,
+              "tokens": 54
+            }
+          }
+        },
+        "global_alignment": {
+          "loss": 1.430532693862915,
+          "condition_gradient_l2": 0.03609833866357803,
+          "noise_gradient_l2": 0.0004900901112705469,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 0.00016483957006130368,
+              "l2": 0.017294803634285927,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 0.0001217627213918604,
+              "l2": 0.019088415428996086,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 0.0001496281911386177,
+              "l2": 0.012439856305718422,
+              "tokens": 54
+            }
+          }
+        },
+        "E1": {
+          "loss": 0.21120190620422363,
+          "condition_gradient_l2": 0.006080443970859051,
+          "noise_gradient_l2": 0.0005675733555108309,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 2.7733321985579096e-05,
+              "l2": 0.002909752307459712,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 2.130793836840894e-05,
+              "l2": 0.0033403881825506687,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 2.3680955564486794e-05,
+              "l2": 0.001968797529116273,
+              "tokens": 54
+            }
+          }
+        },
+        "E2": {
+          "loss": 0.14662854373455048,
+          "condition_gradient_l2": 0.0044771358370780945,
+          "noise_gradient_l2": 0.00015417468966916203,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 1.546233397675678e-05,
+              "l2": 0.0016222927952185273,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 1.0577295142866205e-05,
+              "l2": 0.0016581746749579906,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 1.4350255696626846e-05,
+              "l2": 0.001193057862110436,
+              "tokens": 54
+            }
+          }
+        },
+        "total": {
+          "loss": 1.641126036643982,
+          "condition_gradient_l2": 0.04068756476044655,
+          "noise_gradient_l2": 0.0009771203622221947,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 0.00018304162949789315,
+              "l2": 0.019204547628760338,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 0.00012669822899624705,
+              "l2": 0.01986214518547058,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 0.00016439182218164206,
+              "l2": 0.013667279854416847,
+              "tokens": 54
+            }
+          }
+        }
+      },
+      "gradient_scope": "Frozen G/D/E evaluation mode, one fixed paired training batch; role gradient w.r.t. token activation (per-coordinate RMS), not optimizer contributions or causal proof."
+    },
+    {
+      "cell": "T3",
+      "step": 200,
+      "checkpoint_sha256": "559e78e82118e7d77341b949e34b63541dd6916ddec99e24186869b2be77d423",
+      "sensitivity": {
+        "morphology": {
+          "pixel_l1": 0.06332461190565179,
+          "edge_map_l1": 0.010091336681701554,
+          "output_palette_tv": 0.030869681116503973,
+          "embedding_relative_l2": 0.20225952503581843
+        },
+        "layout": {
+          "pixel_l1": 0.03796648792922497,
+          "edge_map_l1": 0.006980151714136203,
+          "output_palette_tv": 0.04077969336261352,
+          "embedding_relative_l2": 0.11369311561187108
+        },
+        "palette": {
+          "pixel_l1": 0.08261046655631314,
+          "edge_map_l1": 0.013758314899556959,
+          "output_palette_tv": 0.6173924288402001,
+          "embedding_relative_l2": 0.5250819401505092
+        },
+        "noise": {
+          "pixel_l1": 0.004241031827405095,
+          "edge_map_l1": 0.002094854600727558,
+          "output_palette_tv": 0.0010191917050785075
+        }
+      },
+      "cyclic_rgb_equivariance_pixel_l1": 0.11385031541188557,
+      "fc": {
+        "condition_centered_rms": 1.075348973274231,
+        "noise_centered_rms": 0.32645606994628906,
+        "condition_to_noise_centered_rms": 3.2940082059162057,
+        "condition_norm_mean": 67.94050598144531,
+        "embedding_effective_rank": 1.7143834829330444,
+        "fc_condition_weight_rms": 0.0383259654045105,
+        "fc_noise_weight_rms": 0.038215555250644684
+      },
+      "gradient_probe": {
+        "adv": {
+          "loss": 0.0010921396315097809,
+          "condition_gradient_l2": 0.03276120498776436,
+          "noise_gradient_l2": 0.0003249377477914095,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 0.00015113357221707702,
+              "l2": 0.01585678569972515,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 0.00016429847164545208,
+              "l2": 0.025756632909178734,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 0.0002451212494634092,
+              "l2": 0.020378997549414635,
+              "tokens": 54
+            }
+          }
+        },
+        "global_alignment": {
+          "loss": 1.7816166877746582,
+          "condition_gradient_l2": 0.042016759514808655,
+          "noise_gradient_l2": 0.0003899828006979078,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 0.0001783046027412638,
+              "l2": 0.01870754361152649,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 0.00023661852173972875,
+              "l2": 0.03709404543042183,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 0.00018641223141457886,
+              "l2": 0.015498022548854351,
+              "tokens": 54
+            }
+          }
+        },
+        "E1": {
+          "loss": 0.1709854155778885,
+          "condition_gradient_l2": 0.005561071913689375,
+          "noise_gradient_l2": 0.00011486125731607899,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 2.8806434784200974e-05,
+              "l2": 0.003022342687472701,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 3.655623731901869e-05,
+              "l2": 0.005730824079364538,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 2.7740810764953494e-05,
+              "l2": 0.002306327922269702,
+              "tokens": 54
+            }
+          }
+        },
+        "E2": {
+          "loss": 0.07063864171504974,
+          "condition_gradient_l2": 0.015774548053741455,
+          "noise_gradient_l2": 0.0001189883187180385,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 6.880707951495424e-05,
+              "l2": 0.007219171617180109,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 0.0004215528315398842,
+              "l2": 0.06608571857213974,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 7.698942499700934e-05,
+              "l2": 0.006400780286639929,
+              "tokens": 54
+            }
+          }
+        },
+        "total": {
+          "loss": 2.0243330001831055,
+          "condition_gradient_l2": 0.054113637655973434,
+          "noise_gradient_l2": 0.0004222411662340164,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 0.00022703771537635475,
+              "l2": 0.023820573464035988,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 0.0007134161423891783,
+              "l2": 0.11184028536081314,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 0.00024690618738532066,
+              "l2": 0.020527392625808716,
+              "tokens": 54
+            }
+          }
+        }
+      },
+      "gradient_scope": "Frozen G/D/E evaluation mode, one fixed paired training batch; role gradient w.r.t. token activation (per-coordinate RMS), not optimizer contributions or causal proof."
+    },
+    {
+      "cell": "T3",
+      "step": 300,
+      "checkpoint_sha256": "4fa90c5d747ff235f823d500c9b9eec9db6ea42b50c6449b1e2bb86ec2d0cfb2",
+      "sensitivity": {
+        "morphology": {
+          "pixel_l1": 0.10716568800853565,
+          "edge_map_l1": 0.01839518129903202,
+          "output_palette_tv": 0.042517571205583714,
+          "embedding_relative_l2": 0.2588224895298481
+        },
+        "layout": {
+          "pixel_l1": 0.03915522495905558,
+          "edge_map_l1": 0.007830900140106678,
+          "output_palette_tv": 0.012579558106760183,
+          "embedding_relative_l2": 0.09234513590733211
+        },
+        "palette": {
+          "pixel_l1": 0.1050968982744962,
+          "edge_map_l1": 0.016913379717152566,
+          "output_palette_tv": 0.6449625372576216,
+          "embedding_relative_l2": 0.46558951726183295
+        },
+        "noise": {
+          "pixel_l1": 0.004256601600597302,
+          "edge_map_l1": 0.0020417114331697426,
+          "output_palette_tv": 0.0007651331834495068
+        }
+      },
+      "cyclic_rgb_equivariance_pixel_l1": 0.1192344178756078,
+      "fc": {
+        "condition_centered_rms": 1.4639065265655518,
+        "noise_centered_rms": 0.32664865255355835,
+        "condition_to_noise_centered_rms": 4.481593648470737,
+        "condition_norm_mean": 95.21379852294922,
+        "embedding_effective_rank": 1.9532685279846191,
+        "fc_condition_weight_rms": 0.03836485743522644,
+        "fc_noise_weight_rms": 0.03824671730399132
+      },
+      "gradient_probe": {
+        "adv": {
+          "loss": 0.17268866300582886,
+          "condition_gradient_l2": 0.0210153479129076,
+          "noise_gradient_l2": 0.0001404163340339437,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 9.633352601667866e-05,
+              "l2": 0.010107219219207764,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 0.00012022150622215122,
+              "l2": 0.018846804276108742,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 0.00014713207201566547,
+              "l2": 0.012232331559062004,
+              "tokens": 54
+            }
+          }
+        },
+        "global_alignment": {
+          "loss": 1.3970353603363037,
+          "condition_gradient_l2": 0.02328656241297722,
+          "noise_gradient_l2": 0.00013084930833429098,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 0.00012246740516275167,
+              "l2": 0.012849157676100731,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 0.00034115544985979795,
+              "l2": 0.053482022136449814,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 0.00013046186359133571,
+              "l2": 0.010846395045518875,
+              "tokens": 54
+            }
+          }
+        },
+        "E1": {
+          "loss": 0.24517811834812164,
+          "condition_gradient_l2": 0.00805842224508524,
+          "noise_gradient_l2": 8.530585182597861e-05,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 4.532374077825807e-05,
+              "l2": 0.004755322355777025,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 6.369326001731679e-05,
+              "l2": 0.009985020384192467,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 4.017191531602293e-05,
+              "l2": 0.0033398298546671867,
+              "tokens": 54
+            }
+          }
+        },
+        "E2": {
+          "loss": 0.028913749381899834,
+          "condition_gradient_l2": 0.001239383709616959,
+          "noise_gradient_l2": 3.710237433551811e-05,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 7.077064765326213e-06,
+              "l2": 0.0007425186922773719,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 4.480913503357442e-06,
+              "l2": 0.0007024608785286546,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 5.435888397187227e-06,
+              "l2": 0.00045193126425147057,
+              "tokens": 54
+            }
+          }
+        },
+        "total": {
+          "loss": 1.8438159227371216,
+          "condition_gradient_l2": 0.029074450954794884,
+          "noise_gradient_l2": 0.000216407046536915,
+          "role_gradients": {
+            "morphology": {
+              "per_coordinate_rms": 0.00011350360000506043,
+              "l2": 0.011908686719834805,
+              "tokens": 86
+            },
+            "layout": {
+              "per_coordinate_rms": 0.00041682025766931474,
+              "l2": 0.06534378975629807,
+              "tokens": 192
+            },
+            "palette": {
+              "per_coordinate_rms": 0.00013449807011056691,
+              "l2": 0.011181962676346302,
+              "tokens": 54
+            }
+          }
+        }
+      },
+      "gradient_scope": "Frozen G/D/E evaluation mode, one fixed paired training batch; role gradient w.r.t. token activation (per-coordinate RMS), not optimizer contributions or causal proof."
+    }
+  ],
+  "limitations": [
+    "One seed and synthetic cross-product of observed training phrases; not independent semantic evaluation. Pixel and RGB edge map differences are sensitivity proxies, not morphology correctness. Layout and morphology phrases have equal token length within each factor.",
+    "Gradient RMS measured in one batch and eval mode; relative gradients do not establish causal imbalance. FC contributions are preactivation centered variation, not direct output attribution.",
+    "No optimization or checkpoint modification; input palettes are limited to three cyclic variants, generalization not established."
+  ]
+}

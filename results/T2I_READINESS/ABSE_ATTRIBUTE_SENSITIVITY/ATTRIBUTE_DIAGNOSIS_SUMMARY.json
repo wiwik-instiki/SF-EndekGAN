@@ -1,0 +1,218 @@
+{
+  "status": "COMPLETE_CPU_ATTRIBUTE_DIAGNOSIS",
+  "checkpoints_verified": 12,
+  "grid_images_evaluated": 1728,
+  "latent_probe_images_evaluated": 768,
+  "optimizer_steps": 0,
+  "architecture_changed": false,
+  "test_accessed": false,
+  "T3_final": {
+    "cell": "T3",
+    "step": 300,
+    "checkpoint_sha256": "4fa90c5d747ff235f823d500c9b9eec9db6ea42b50c6449b1e2bb86ec2d0cfb2",
+    "sensitivity": {
+      "morphology": {
+        "pixel_l1": 0.10716568800853565,
+        "edge_map_l1": 0.01839518129903202,
+        "output_palette_tv": 0.042517571205583714,
+        "embedding_relative_l2": 0.2588224895298481
+      },
+      "layout": {
+        "pixel_l1": 0.03915522495905558,
+        "edge_map_l1": 0.007830900140106678,
+        "output_palette_tv": 0.012579558106760183,
+        "embedding_relative_l2": 0.09234513590733211
+      },
+      "palette": {
+        "pixel_l1": 0.1050968982744962,
+        "edge_map_l1": 0.016913379717152566,
+        "output_palette_tv": 0.6449625372576216,
+        "embedding_relative_l2": 0.46558951726183295
+      },
+      "noise": {
+        "pixel_l1": 0.004256601600597302,
+        "edge_map_l1": 0.0020417114331697426,
+        "output_palette_tv": 0.0007651331834495068
+      }
+    },
+    "cyclic_rgb_equivariance_pixel_l1": 0.1192344178756078,
+    "fc": {
+      "condition_centered_rms": 1.4639065265655518,
+      "noise_centered_rms": 0.32664865255355835,
+      "condition_to_noise_centered_rms": 4.481593648470737,
+      "condition_norm_mean": 95.21379852294922,
+      "embedding_effective_rank": 1.9532685279846191,
+      "fc_condition_weight_rms": 0.03836485743522644,
+      "fc_noise_weight_rms": 0.03824671730399132
+    },
+    "gradient_probe": {
+      "adv": {
+        "loss": 0.17268866300582886,
+        "condition_gradient_l2": 0.0210153479129076,
+        "noise_gradient_l2": 0.0001404163340339437,
+        "role_gradients": {
+          "morphology": {
+            "per_coordinate_rms": 9.633352601667866e-05,
+            "l2": 0.010107219219207764,
+            "tokens": 86
+          },
+          "layout": {
+            "per_coordinate_rms": 0.00012022150622215122,
+            "l2": 0.018846804276108742,
+            "tokens": 192
+          },
+          "palette": {
+            "per_coordinate_rms": 0.00014713207201566547,
+            "l2": 0.012232331559062004,
+            "tokens": 54
+          }
+        }
+      },
+      "global_alignment": {
+        "loss": 1.3970353603363037,
+        "condition_gradient_l2": 0.02328656241297722,
+        "noise_gradient_l2": 0.00013084930833429098,
+        "role_gradients": {
+          "morphology": {
+            "per_coordinate_rms": 0.00012246740516275167,
+            "l2": 0.012849157676100731,
+            "tokens": 86
+          },
+          "layout": {
+            "per_coordinate_rms": 0.00034115544985979795,
+            "l2": 0.053482022136449814,
+            "tokens": 192
+          },
+          "palette": {
+            "per_coordinate_rms": 0.00013046186359133571,
+            "l2": 0.010846395045518875,
+            "tokens": 54
+          }
+        }
+      },
+      "E1": {
+        "loss": 0.24517811834812164,
+        "condition_gradient_l2": 0.00805842224508524,
+        "noise_gradient_l2": 8.530585182597861e-05,
+        "role_gradients": {
+          "morphology": {
+            "per_coordinate_rms": 4.532374077825807e-05,
+            "l2": 0.004755322355777025,
+            "tokens": 86
+          },
+          "layout": {
+            "per_coordinate_rms": 6.369326001731679e-05,
+            "l2": 0.009985020384192467,
+            "tokens": 192
+          },
+          "palette": {
+            "per_coordinate_rms": 4.017191531602293e-05,
+            "l2": 0.0033398298546671867,
+            "tokens": 54
+          }
+        }
+      },
+      "E2": {
+        "loss": 0.028913749381899834,
+        "condition_gradient_l2": 0.001239383709616959,
+        "noise_gradient_l2": 3.710237433551811e-05,
+        "role_gradients": {
+          "morphology": {
+            "per_coordinate_rms": 7.077064765326213e-06,
+            "l2": 0.0007425186922773719,
+            "tokens": 86
+          },
+          "layout": {
+            "per_coordinate_rms": 4.480913503357442e-06,
+            "l2": 0.0007024608785286546,
+            "tokens": 192
+          },
+          "palette": {
+            "per_coordinate_rms": 5.435888397187227e-06,
+            "l2": 0.00045193126425147057,
+            "tokens": 54
+          }
+        }
+      },
+      "total": {
+        "loss": 1.8438159227371216,
+        "condition_gradient_l2": 0.029074450954794884,
+        "noise_gradient_l2": 0.000216407046536915,
+        "role_gradients": {
+          "morphology": {
+            "per_coordinate_rms": 0.00011350360000506043,
+            "l2": 0.011908686719834805,
+            "tokens": 86
+          },
+          "layout": {
+            "per_coordinate_rms": 0.00041682025766931474,
+            "l2": 0.06534378975629807,
+            "tokens": 192
+          },
+          "palette": {
+            "per_coordinate_rms": 0.00013449807011056691,
+            "l2": 0.011181962676346302,
+            "tokens": 54
+          }
+        }
+      }
+    },
+    "gradient_scope": "Frozen G/D/E evaluation mode, one fixed paired training batch; role gradient w.r.t. token activation (per-coordinate RMS), not optimizer contributions or causal proof."
+  },
+  "T3_noise_sensitivity_decline_percent": 73.79797212365615,
+  "T3_condition_to_noise_centered_FC_ratio": 4.481593648470737,
+  "T0_condition_to_noise_centered_FC_ratio": 2.0526670253580184,
+  "T3_latent_gain_probe": [
+    {
+      "cell": "T3",
+      "latent_scale": 1.0,
+      "palette_error": 0.24519750235114976,
+      "swap_margin": 0.6522290446666719,
+      "diversity": 0.004579706129684947,
+      "structure_error": 0.022793554583582495
+    },
+    {
+      "cell": "T3",
+      "latent_scale": 2.0,
+      "palette_error": 0.24524779556248638,
+      "swap_margin": 0.6520308251176834,
+      "diversity": 0.009038033412692333,
+      "structure_error": 0.02280127370033687
+    },
+    {
+      "cell": "T3",
+      "latent_scale": 4.0,
+      "palette_error": 0.24503880398157413,
+      "swap_margin": 0.6520101302402438,
+      "diversity": 0.01772920030913841,
+      "structure_error": 0.022851630992365368
+    }
+  ],
+  "T3_scale4_diversity_ratio": 3.871252828695814,
+  "findings": [
+    "T3 morphology and palette pixel responses comparable on extreme cyclic palette grid, disproving complete morphology blindness. Layout responds less. Changing morphology/layout also changes output palette despite fixed target, showing residual attribute entanglement.",
+    "Condition embedding effective rank 1.953 on 36 prompts; centered FC condition/noise variation ratio 4.482 vs 2.053 in T0, with near equal per-weight RMS. Condition amplitude/variation is a plausible mechanism, not proved sole cause.",
+    "T3 latent sensitivity declines from step100 to300; scaling latent 4x raises pixel diversity on 8 selected development prompts but leaves stripe-like motifs qualitatively unchanged. No validated fix from out-of-distribution inference.",
+    "Gradient probe does not support simple palette-gradient domination; T3 total layout per-coordinate RMS exceeds morphology and palette; ranking gradient small in this batch. Missing morphology/layout-specific supervision and weak captions remain plausible causes.",
+    "Fixed-layout/palette panels show several class prompts producing very similar patterns; green/blue targets often look similar. No proof of complete collapse."
+  ],
+  "visual_scope": "Unblinded AI review of T1/T3 fixed layout panels and T3 latent scale 1/4 panels; no new expert review.",
+  "panel_hashes": {
+    "T0_FIXED_LAYOUT_NOISE.jpg": "069cd1a625a78cd2ae7981cd668ba69839dc2a22baa797c849339e3dc847ad1f",
+    "T1_FIXED_LAYOUT_NOISE.jpg": "d21cb3fa2900ce3c2e223550e1cbd20a6db8b206397f450eccfdc97db06251e2",
+    "T2_FIXED_LAYOUT_NOISE.jpg": "76826249278caf65952fd167f4fe5dd3ff873a287abef5bc5e942c78967ba671",
+    "T3_FIXED_LAYOUT_NOISE.jpg": "fec5ce09fa76521ef736805ad80440d7213d173dd2b6061d1e0b16d3b2d08e34",
+    "T3_LATENT_SCALE_1.jpg": "d295852e353a6fa234e27544b5dfbee4c8c520fc1308ebcb2ccee19752fbfb32",
+    "T3_LATENT_SCALE_2.jpg": "85a8bbc456a988afd5f196e8e79715dcd4141a3f362c557a272a552508f5feb7",
+    "T3_LATENT_SCALE_4.jpg": "659240befa1f18e870d91211a45f8c75ec6e631d5ac589ee8af4051593429e44"
+  },
+  "retention": "Numeric aggregates for all 2,496 diagnostic generations, checkpoint hashes, deterministic source code and seven visual panels retained; full per-image diagnostic arrays were not persisted. Original Kaggle outputs/checkpoints remain unchanged.",
+  "decision": "GO design-only attribute-specific structure supervision and noise-diversity diagnostic preflight. HOLD full-scale and new training until descriptors discriminate actual motifs on independent source groups; retain ABSE, no architecture change.",
+  "limitations": [
+    "One seed and synthetic cross-product of observed training phrases; not independent semantic evaluation. Pixel and RGB edge map differences are sensitivity proxies, not morphology correctness. Layout and morphology phrases have equal token length within each factor.",
+    "Gradient RMS measured in one batch and eval mode; relative gradients do not establish causal imbalance. FC contributions are preactivation centered variation, not direct output attribution.",
+    "No optimization or checkpoint modification; input palettes are limited to three cyclic variants, generalization not established.",
+    "Posthoc inference stress test, scale 2 and 4 are out-of-training-distribution latent inputs. No evidence of learned improvement or acceptable morphology from diversity alone. No test access or optimizer steps.",
+    "The grid is based on pure dominant-channel palette endpoints; mixed-palette generalization not demonstrated. Four morphology phrases and three layout phrases do not represent all class semantics."
+  ]
+}

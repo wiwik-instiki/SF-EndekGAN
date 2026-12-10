@@ -1,0 +1,14 @@
+{
+  "status": "DESIGN_ONLY_NOT_AUTHORIZED_FOR_GPU",
+  "goal": "Preserve demonstrated ABSE palette binding while adding verifiable morphology/layout alignment and avoiding superficial pixel diversity. No change to E/G/D blocks or original checkpoint files.",
+  "stage_0_CPU_preflight": {
+    "data": "Use frozen train sources only to develop/calibrate descriptors, source-group held-out development for diagnostic evaluation. Human/expert review for ambiguous or unspecified layouts, no pseudo-label promotion. Separate morphology and layout reliability masks; no official test.",
+    "descriptors": "Candidate frozen RGB-channel-permutation-invariant edge/shape descriptors, spatial orientation/periodicity descriptors; compare against real source class/layout labels, palette-only cycles as positive invariance controls, controlled rotation with verified layout label change as sensitivity control. Validate retrieval against class-balanced chance, inspect examples and failure cases. No claim that gradients equal motif recognition.",
+    "noise": "Check structural diversity of fixed-prompt images in calibrated descriptor space, not just RGB L1. Use reference intra-category variation as calibration; avoid rewarding added noise or unrelated motif classes.",
+    "objective_candidate": "L_base + lambda_m * L_morph + lambda_l * L_layout + lambda_z * L_structural_diversity; keep original ABSE loss terms and structure guard, design descriptor-based contrastive positives/negatives only on verified labels; use fixed nonlearned descriptors or independently validated frozen descriptors, no added trainable blocks. Define bounded margin from real descriptor distances; normalize gradient scale and evaluate conflicts, no retroactive gate changes.",
+    "decision_gate": "HOLD if no reliable label support, descriptor cannot separate morphology/layout from palette, or synthetic perturbation gradients are degenerate. Fix measurable gates before any pilot; require palette retention, diversity and structure guard plus blinded morphology/layout review.",
+    "next_design": "After PASS and explicit authorization, matched T3 baseline and T3 plus structure objective and/or calibrated diversity objective, a small factorial pilot; equal seeds, 300 Endek sources, training budget and nominal parameter counts. GPU Kaggle niluhwiwiksrirahayu only, no automatic execution."
+  },
+  "optimizer_steps": 0,
+  "test_access": false
+}
