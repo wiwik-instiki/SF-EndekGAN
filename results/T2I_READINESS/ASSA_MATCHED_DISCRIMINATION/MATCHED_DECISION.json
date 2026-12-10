@@ -1,0 +1,77 @@
+{
+  "status": "HOLD_GPU_MATCHED_DIAGNOSTIC_COMPLETE",
+  "morphology_gates": {
+    "legacy/centroid": {
+      "layout_BA": false,
+      "layout_support": true,
+      "joint_rotation": false
+    },
+    "legacy/balanced3NN": {
+      "BA": true,
+      "flora": true,
+      "minimum_class_recall": true
+    },
+    "contour_topology/centroid": {
+      "BA": true,
+      "flora": false,
+      "minimum_class_recall": false
+    },
+    "contour_topology/balanced3NN": {
+      "BA": true,
+      "flora": true,
+      "minimum_class_recall": false
+    },
+    "CTP_pooled/centroid": {
+      "BA": true,
+      "flora": false,
+      "minimum_class_recall": false
+    },
+    "CTP_pooled/balanced3NN": {
+      "BA": true,
+      "flora": true,
+      "minimum_class_recall": false
+    },
+    "CTP_Chamfer/balanced3NN": {
+      "BA": true,
+      "flora": true,
+      "minimum_class_recall": false
+    },
+    "legacy/orbit_centroid": {
+      "layout_BA": false,
+      "layout_support": true,
+      "joint_rotation": false
+    },
+    "C4/centroid": {
+      "layout_BA": false,
+      "layout_support": true,
+      "joint_rotation": false
+    },
+    "C4/orbit_centroid": {
+      "layout_BA": false,
+      "layout_support": true,
+      "joint_rotation": false
+    }
+  },
+  "matched_3NN_comparison": {
+    "legacy_flora_recall": 0.8220338983050848,
+    "CTP_flora_recall": 0.8220338983050848,
+    "legacy_flora_FP": 78,
+    "CTP_flora_FP": 99,
+    "BA_difference_CTP_minus_legacy": -0.1071428571428572,
+    "macro_F1_difference_CTP_minus_legacy": -0.10752165300343886
+  },
+  "layout_gates_pass_all": false,
+  "expert_verified_rows": 0,
+  "expert_pending_rows": 332,
+  "oof_sha256": "9549349ded6b6d3ed1193ca6978c160422220eb38c131877d676011478f0756b",
+  "runner_sha256": "3a572baedd5554a883a6aa91b3358a0ee6bf79323cf2a369682ca602fdde2087",
+  "previous_invariance_and_gradient_checks": "Retained from preceding contour/topology preflight, not repeated or upgraded here.",
+  "decision": "HOLD S0-S3 and GPU. No new candidate selected for training. Retain ABSE and calibrated structural diversity as candidates. Legacy descriptor is strongest diagnostic comparator, not a validated semantic loss. Next actual action: independent expert annotation and lineage audit; lock new held-out validation before any further descriptor selection. If requested, controlled equal-gallery diagnostic may quantify residual density bias without claiming new semantic evidence.",
+  "limitations": [
+    "Matched classifier/normalization and split; pooled patch summaries differ from Chamfer correspondence, explicitly distinguished. Legacy original float32 features vs CTP float64 computation.",
+    "Three nearest neighbours per class equalizes vote counts, not distribution density. Larger classes can still have closer neighbours.",
+    "All labels provisional. Reused training source CV is exploratory, not independent confirmation. Orientation subset not expert verified. No GPU release.",
+    "Initial audit hit an integer dtype error in one_hot; corrected to torch.long before successful rerun, no changes to evaluation thresholds or folds.",
+    "No significance claims or independent expert labels; same source CV used for exploratory comparisons."
+  ]
+}

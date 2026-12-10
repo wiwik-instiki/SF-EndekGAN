@@ -1,0 +1,28 @@
+{
+  "status": "LOCKED_MATCHED_DIAGNOSTIC",
+  "fold_manifest_sha256": "3b2f121d7f30b7cc6e14eb302aa350e8bd8883fec48b2dec2c274d7bbc0da8d2",
+  "feature_bank_sha256": "edd21610b6714abb96398d5f54d47a59bddc9ef9d24631972480ac926423fec4",
+  "legacy_source_sha256": "d79ca35c1cbfbbc424c62aaa521f5cbf51c67f855b3f05f7b513d5e6abd18d4a",
+  "contour_source_sha256": "7729a3ebaabf7927c0af7b70077faa51936dedfcd2513ac941ecf578afdabb72",
+  "classifiers": [
+    "nearest centroid",
+    "class-balanced 3-NN (three nearest per class, uniform priors)"
+  ],
+  "normalization": "training fold coordinate mean and population SD floor 0.02, squared Euclidean mean; patch Chamfer supplementary under same balanced 3-NN",
+  "CTP_vector": "78 contour/topology coordinates plus per-coordinate mean and population SD across 16 patches (48 additional coordinates); no learned feature weighting",
+  "orientation": "both legacy and C4 descriptors evaluated using same nearest centroid, four-rotation train augmentation and orbit-averaged class scores; also unaugmented centroid for comparison. Same directional subset.",
+  "gates": {
+    "morph_BA_min": 0.45,
+    "flora_recall_min": 0.5,
+    "minimum_class_recall": 0.4,
+    "layout_BA_min": 0.6,
+    "layout_min_support": 3,
+    "joint_rotation_min": 0.7,
+    "permutation_max": 1e-05,
+    "layout_equivariance_max": 1e-08,
+    "gradient_min": 1e-09,
+    "independent_expert_labels_required": true,
+    "scope": "New candidate engineering gates fixed before CV. Previous gates not changed. No reuse of development pixels for model selection; 5 folds inside primary training only. No official test."
+  },
+  "scope": "fixed diagnostic comparisons, no candidate selection or tuning; repeated CV on provisional labels; no development or official test pixels; no GAN optimization"
+}
