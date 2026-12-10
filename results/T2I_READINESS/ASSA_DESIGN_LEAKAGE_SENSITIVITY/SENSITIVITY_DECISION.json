@@ -1,0 +1,567 @@
+{
+  "status": "HOLD_GPU_SENSITIVITY_COMPLETE",
+  "prediction_configurations_verified": 21,
+  "predictions_verified": 6195,
+  "old_fold_reproduction_exact": true,
+  "official_manifest_hashes_unchanged": true,
+  "results_highlights": {
+    "legacy_3NN": {
+      "old": {
+        "BA": 0.5674132364810331,
+        "macro_F1": 0.6010489043575281,
+        "accuracy": 0.6203389830508474,
+        "recall": [
+          0.8220338983050848,
+          0.5476190476190477,
+          0.5,
+          0.4
+        ],
+        "precision": [
+          0.5542857142857143,
+          0.6571428571428571,
+          0.6716417910447762,
+          1.0
+        ],
+        "flora_FP": 78,
+        "flora_FPR": 0.4406779661016949,
+        "flora_FP_by_class": [
+          16,
+          43,
+          19
+        ],
+        "confusion": [
+          [
+            97,
+            8,
+            13,
+            0
+          ],
+          [
+            16,
+            23,
+            3,
+            0
+          ],
+          [
+            43,
+            2,
+            45,
+            0
+          ],
+          [
+            19,
+            2,
+            6,
+            18
+          ]
+        ],
+        "macro_margin": 0.0055971037338769306,
+        "candidate_correct": 8,
+        "other_correct": 175
+      },
+      "purged_old": {
+        "BA": 0.5646354587032554,
+        "macro_F1": 0.5971945105585659,
+        "accuracy": 0.6169491525423729,
+        "recall": [
+          0.8220338983050848,
+          0.5476190476190477,
+          0.4888888888888889,
+          0.4
+        ],
+        "precision": [
+          0.5511363636363636,
+          0.6388888888888888,
+          0.676923076923077,
+          1.0
+        ],
+        "flora_FP": 79,
+        "flora_FPR": 0.4463276836158192,
+        "flora_FP_by_class": [
+          16,
+          44,
+          19
+        ],
+        "confusion": [
+          [
+            97,
+            9,
+            12,
+            0
+          ],
+          [
+            16,
+            23,
+            3,
+            0
+          ],
+          [
+            44,
+            2,
+            44,
+            0
+          ],
+          [
+            19,
+            2,
+            6,
+            18
+          ]
+        ],
+        "macro_margin": 0.0019396437516066845,
+        "candidate_correct": 6,
+        "other_correct": 176,
+        "changed_predictions": 5,
+        "candidate_changed": 2,
+        "correct_to_wrong": 3,
+        "wrong_to_correct": 2,
+        "delta_vs_old": {
+          "BA": -0.002777777777777768,
+          "macro_F1": -0.003854393798962241,
+          "flora_FP": 1,
+          "macro_margin": -0.003657459982270246,
+          "flora_recall": 0.0
+        }
+      },
+      "proposed": {
+        "BA": 0.5287933817594835,
+        "macro_F1": 0.5596101861777717,
+        "accuracy": 0.5966101694915255,
+        "recall": [
+          0.8389830508474576,
+          0.47619047619047616,
+          0.4666666666666667,
+          0.3333333333333333
+        ],
+        "precision": [
+          0.5351351351351351,
+          0.625,
+          0.6774193548387096,
+          0.9375
+        ],
+        "flora_FP": 86,
+        "flora_FPR": 0.4858757062146893,
+        "flora_FP_by_class": [
+          17,
+          46,
+          23
+        ],
+        "confusion": [
+          [
+            99,
+            7,
+            12,
+            0
+          ],
+          [
+            17,
+            20,
+            4,
+            1
+          ],
+          [
+            46,
+            2,
+            42,
+            0
+          ],
+          [
+            23,
+            3,
+            4,
+            15
+          ]
+        ],
+        "macro_margin": 0.009635507389934815,
+        "candidate_correct": 6,
+        "other_correct": 170,
+        "changed_predictions": 47,
+        "candidate_changed": 2,
+        "correct_to_wrong": 25,
+        "wrong_to_correct": 18,
+        "delta_vs_old": {
+          "BA": -0.03861985472154961,
+          "macro_F1": -0.04143871817975642,
+          "flora_FP": 8,
+          "macro_margin": 0.0040384036560578845,
+          "flora_recall": 0.016949152542372836
+        }
+      }
+    },
+    "CTP_pooled_3NN": {
+      "old": {
+        "BA": 0.4937247780468119,
+        "macro_F1": 0.5230714463093918,
+        "accuracy": 0.5559322033898305,
+        "recall": [
+          0.7796610169491526,
+          0.42857142857142855,
+          0.43333333333333335,
+          0.3333333333333333
+        ],
+        "precision": [
+          0.5227272727272727,
+          0.5806451612903226,
+          0.5416666666666666,
+          0.9375
+        ],
+        "flora_FP": 84,
+        "flora_FPR": 0.4745762711864407,
+        "flora_FP_by_class": [
+          20,
+          47,
+          17
+        ],
+        "confusion": [
+          [
+            92,
+            7,
+            19,
+            0
+          ],
+          [
+            20,
+            18,
+            4,
+            0
+          ],
+          [
+            47,
+            3,
+            39,
+            1
+          ],
+          [
+            17,
+            3,
+            10,
+            15
+          ]
+        ],
+        "macro_margin": -0.023921588522753705,
+        "candidate_correct": 8,
+        "other_correct": 156
+      },
+      "purged_old": {
+        "BA": 0.48751008878127516,
+        "macro_F1": 0.5164065670824998,
+        "accuracy": 0.5491525423728814,
+        "recall": [
+          0.788135593220339,
+          0.42857142857142855,
+          0.4,
+          0.3333333333333333
+        ],
+        "precision": [
+          0.5138121546961326,
+          0.5806451612903226,
+          0.5373134328358209,
+          0.9375
+        ],
+        "flora_FP": 88,
+        "flora_FPR": 0.4971751412429379,
+        "flora_FP_by_class": [
+          21,
+          50,
+          17
+        ],
+        "confusion": [
+          [
+            93,
+            7,
+            18,
+            0
+          ],
+          [
+            21,
+            18,
+            3,
+            0
+          ],
+          [
+            50,
+            3,
+            36,
+            1
+          ],
+          [
+            17,
+            3,
+            10,
+            15
+          ]
+        ],
+        "macro_margin": -0.027817963266955202,
+        "candidate_correct": 7,
+        "other_correct": 155,
+        "changed_predictions": 5,
+        "candidate_changed": 1,
+        "correct_to_wrong": 3,
+        "wrong_to_correct": 1,
+        "delta_vs_old": {
+          "BA": -0.006214689265536755,
+          "macro_F1": -0.006664879226892073,
+          "flora_FP": 4,
+          "macro_margin": -0.0038963747442014966,
+          "flora_recall": 0.008474576271186418
+        }
+      },
+      "proposed": {
+        "BA": 0.4949219800914716,
+        "macro_F1": 0.5176751015578213,
+        "accuracy": 0.5661016949152542,
+        "recall": [
+          0.8050847457627118,
+          0.4523809523809524,
+          0.45555555555555555,
+          0.26666666666666666
+        ],
+        "precision": [
+          0.536723163841808,
+          0.5757575757575758,
+          0.5694444444444444,
+          0.9230769230769231
+        ],
+        "flora_FP": 82,
+        "flora_FPR": 0.4632768361581921,
+        "flora_FP_by_class": [
+          19,
+          45,
+          18
+        ],
+        "confusion": [
+          [
+            95,
+            8,
+            15,
+            0
+          ],
+          [
+            19,
+            19,
+            4,
+            0
+          ],
+          [
+            45,
+            3,
+            41,
+            1
+          ],
+          [
+            18,
+            3,
+            12,
+            12
+          ]
+        ],
+        "macro_margin": -0.015065754451588254,
+        "candidate_correct": 8,
+        "other_correct": 159,
+        "changed_predictions": 49,
+        "candidate_changed": 0,
+        "correct_to_wrong": 21,
+        "wrong_to_correct": 24,
+        "delta_vs_old": {
+          "BA": 0.0011972020446596732,
+          "macro_F1": -0.005396344751570581,
+          "flora_FP": -2,
+          "macro_margin": 0.008855834071165452,
+          "flora_recall": 0.025423728813559254
+        }
+      }
+    },
+    "CTP_Chamfer_3NN": {
+      "old": {
+        "BA": 0.46027037933817594,
+        "macro_F1": 0.49352725135408926,
+        "accuracy": 0.5389830508474577,
+        "recall": [
+          0.8220338983050848,
+          0.2857142857142857,
+          0.37777777777777777,
+          0.35555555555555557
+        ],
+        "precision": [
+          0.49489795918367346,
+          0.7058823529411765,
+          0.53125,
+          0.8888888888888888
+        ],
+        "flora_FP": 99,
+        "flora_FPR": 0.559322033898305,
+        "flora_FP_by_class": [
+          27,
+          53,
+          19
+        ],
+        "confusion": [
+          [
+            97,
+            3,
+            18,
+            0
+          ],
+          [
+            27,
+            12,
+            3,
+            0
+          ],
+          [
+            53,
+            1,
+            34,
+            2
+          ],
+          [
+            19,
+            1,
+            9,
+            16
+          ]
+        ],
+        "macro_margin": -0.02066990689754789,
+        "candidate_correct": 8,
+        "other_correct": 151
+      },
+      "purged_old": {
+        "BA": 0.456833467850417,
+        "macro_F1": 0.48921343963114006,
+        "accuracy": 0.535593220338983,
+        "recall": [
+          0.8305084745762712,
+          0.2857142857142857,
+          0.35555555555555557,
+          0.35555555555555557
+        ],
+        "precision": [
+          0.49246231155778897,
+          0.7058823529411765,
+          0.5245901639344263,
+          0.8888888888888888
+        ],
+        "flora_FP": 101,
+        "flora_FPR": 0.5706214689265536,
+        "flora_FP_by_class": [
+          27,
+          55,
+          19
+        ],
+        "confusion": [
+          [
+            98,
+            3,
+            17,
+            0
+          ],
+          [
+            27,
+            12,
+            3,
+            0
+          ],
+          [
+            55,
+            1,
+            32,
+            2
+          ],
+          [
+            19,
+            1,
+            9,
+            16
+          ]
+        ],
+        "macro_margin": -0.024591522183036885,
+        "candidate_correct": 7,
+        "other_correct": 151,
+        "changed_predictions": 3,
+        "candidate_changed": 1,
+        "correct_to_wrong": 2,
+        "wrong_to_correct": 1,
+        "delta_vs_old": {
+          "BA": -0.0034369114877589313,
+          "macro_F1": -0.004313811722949201,
+          "flora_FP": 2,
+          "macro_margin": -0.003921615285488997,
+          "flora_recall": 0.008474576271186418
+        }
+      },
+      "proposed": {
+        "BA": 0.4621267150928168,
+        "macro_F1": 0.48686931153050617,
+        "accuracy": 0.5525423728813559,
+        "recall": [
+          0.8389830508474576,
+          0.30952380952380953,
+          0.43333333333333335,
+          0.26666666666666666
+        ],
+        "precision": [
+          0.518324607329843,
+          0.5909090909090909,
+          0.5735294117647058,
+          0.8571428571428571
+        ],
+        "flora_FP": 92,
+        "flora_FPR": 0.519774011299435,
+        "flora_FP_by_class": [
+          25,
+          48,
+          19
+        ],
+        "confusion": [
+          [
+            99,
+            4,
+            15,
+            0
+          ],
+          [
+            25,
+            13,
+            3,
+            1
+          ],
+          [
+            48,
+            2,
+            39,
+            1
+          ],
+          [
+            19,
+            3,
+            11,
+            12
+          ]
+        ],
+        "macro_margin": -0.01489152912724659,
+        "candidate_correct": 8,
+        "other_correct": 155,
+        "changed_predictions": 53,
+        "candidate_changed": 0,
+        "correct_to_wrong": 20,
+        "wrong_to_correct": 24,
+        "delta_vs_old": {
+          "BA": 0.0018563357546408366,
+          "macro_F1": -0.006657939823583092,
+          "flora_FP": -7,
+          "macro_margin": 0.005778377770301298,
+          "flora_recall": 0.016949152542372836
+        }
+      }
+    }
+  },
+  "findings": [
+    "Legacy 3NN remains superior to CTP with identical head across all three conditions. Nearest centroid legacy also remains highest BA on proposed folds (54.56% vs 51.84% CTP pooled and 53.92% contour/topology).",
+    "Purged old split removes eight training reference occurrences and preserves validation fold composition. All 3NN BA changes are negative, small (0.28 to 0.62 percentage points). Legacy candidate correctness falls from 8/8 to 6/8; noncandidate correctness rises from 175 to176. Full regrouping changes many other predictions (47 for Legacy 3NN). Full split differences cannot be attributed solely to suspected design overlap.",
+    "No expert-confirmed pairs. No independently validated semantic labels. No official holdout leakage claim."
+  ],
+  "decision": "Retain ABSE; retain Legacy as diagnostic baseline and structural diversity as candidate, not validated semantic losses. HOLD GPU, S0-S3, split adoption and further descriptor selection on repeated provisional labels. Next action: expert adjudication of four pairs and 332 annotation records; approve design grouping and lock an independent evaluation protocol before further training.",
+  "limitations": "Provisional group membership not ground truth. Same sources and labels reused. Regrouping changes other train references; purging is more targeted but may change normalization and gallery density. No inference of leakage causality or independent validation. No hyperparameter search. All labels remain provisional. No expert adjudication performed; only potential within-training CV leakage, not official holdout leakage.",
+  "private_oof_sha256": "32638a66d6d65e77b03091f37a66553d23eae2698a02b88aace58cc40402385f",
+  "runner_sha256": "4275b9dd304ddd8eaf89df77b576ecc9ca7efcd5c66a51514accf1bb23b5b434"
+}

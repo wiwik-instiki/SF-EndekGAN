@@ -1,0 +1,24 @@
+{
+  "status": "LOCKED_DIAGNOSTIC",
+  "scope": "295 primary training sources, 291 provisional design groups, four suspected pairs only. No development/test pixels.",
+  "conditions": {
+    "old": "original source-group folds",
+    "purged_old": "same old validation folds, remove any training reference sharing a provisional group with a validation source; refit normalization on remaining train references",
+    "proposed": "proposed 291-group five folds, no group overlap"
+  },
+  "classifiers": [
+    "nearest centroid",
+    "per-class 3 nearest neighbors with mean squared distance"
+  ],
+  "normalization": "train fold coordinate mean, population SD floor .02; same rule as matched diagnostic",
+  "descriptors": [
+    "Legacy 72",
+    "Contour/topology 78",
+    "CTP pooled 126",
+    "CTP Chamfer (3NN only)"
+  ],
+  "old_fold_sha256": "3b2f121d7f30b7cc6e14eb302aa350e8bd8883fec48b2dec2c274d7bbc0da8d2",
+  "proposed_fold_sha256": "6179c0da14df1311105602d7a3bc390ff87f3291409cdb25dd1ede5b167bc544",
+  "feature_bank_sha256": "edd21610b6714abb96398d5f54d47a59bddc9ef9d24631972480ac926423fec4",
+  "limits": "Provisional group membership not ground truth. Same sources and labels reused. Regrouping changes other train references; purging is more targeted but may change normalization and gallery density. No inference of leakage causality or independent validation. No hyperparameter search."
+}
