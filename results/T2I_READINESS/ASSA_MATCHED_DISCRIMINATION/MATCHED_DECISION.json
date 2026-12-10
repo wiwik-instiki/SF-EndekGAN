@@ -2,9 +2,9 @@
   "status": "HOLD_GPU_MATCHED_DIAGNOSTIC_COMPLETE",
   "morphology_gates": {
     "legacy/centroid": {
-      "layout_BA": false,
-      "layout_support": true,
-      "joint_rotation": false
+      "BA": true,
+      "flora": false,
+      "minimum_class_recall": false
     },
     "legacy/balanced3NN": {
       "BA": true,
@@ -35,21 +35,6 @@
       "BA": true,
       "flora": true,
       "minimum_class_recall": false
-    },
-    "legacy/orbit_centroid": {
-      "layout_BA": false,
-      "layout_support": true,
-      "joint_rotation": false
-    },
-    "C4/centroid": {
-      "layout_BA": false,
-      "layout_support": true,
-      "joint_rotation": false
-    },
-    "C4/orbit_centroid": {
-      "layout_BA": false,
-      "layout_support": true,
-      "joint_rotation": false
     }
   },
   "matched_3NN_comparison": {
@@ -73,5 +58,27 @@
     "All labels provisional. Reused training source CV is exploratory, not independent confirmation. Orientation subset not expert verified. No GPU release.",
     "Initial audit hit an integer dtype error in one_hot; corrected to torch.long before successful rerun, no changes to evaluation thresholds or folds.",
     "No significance claims or independent expert labels; same source CV used for exploratory comparisons."
-  ]
+  ],
+  "layout_gates": {
+    "legacy/centroid": {
+      "layout_BA": false,
+      "layout_support": true,
+      "joint_rotation": false
+    },
+    "legacy/orbit_centroid": {
+      "layout_BA": false,
+      "layout_support": true,
+      "joint_rotation": false
+    },
+    "C4/centroid": {
+      "layout_BA": false,
+      "layout_support": true,
+      "joint_rotation": false
+    },
+    "C4/orbit_centroid": {
+      "layout_BA": false,
+      "layout_support": true,
+      "joint_rotation": false
+    }
+  }
 }
