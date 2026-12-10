@@ -1,0 +1,102 @@
+{
+  "status": "COMPLETE_SCREEN_NOT_EXPERT_ADJUDICATED",
+  "pairs": [
+    {
+      "review_id": "L0001",
+      "provisional_class": "dekoratif",
+      "hash_hamming": 0,
+      "correlation": 0.999021958904592,
+      "multiscale_ssim_aggregate": 0.9991033886990436,
+      "rotation_quarterturn": 2,
+      "ssim_by_scale": [
+        0.998044441063127,
+        0.9994801244973484,
+        0.999786466533139
+      ],
+      "reciprocal_matches": 332,
+      "affine_inliers": 331,
+      "inlier_fraction": 0.9969879518072289,
+      "inlier_hull_min_fraction": 0.8770937303834576,
+      "tier": "STRONG",
+      "AI_visual_observation": "Nearly identical decorative repeat and color scheme after half-turn."
+    },
+    {
+      "review_id": "L0002",
+      "provisional_class": "dekoratif",
+      "hash_hamming": 2,
+      "correlation": 0.9906792639088072,
+      "multiscale_ssim_aggregate": 0.9666429991238622,
+      "rotation_quarterturn": 3,
+      "ssim_by_scale": [
+        0.9306905950851216,
+        0.9785878885517015,
+        0.9917293541801537
+      ],
+      "reciprocal_matches": 269,
+      "affine_inliers": 266,
+      "inlier_fraction": 0.9888475836431226,
+      "inlier_hull_min_fraction": 0.7863455302547182,
+      "tier": "STRONG",
+      "AI_visual_observation": "Closely matching decorative rows and border pattern after quarter-turn."
+    },
+    {
+      "review_id": "L0003",
+      "provisional_class": "flora",
+      "hash_hamming": 8,
+      "correlation": 0.9487811005252218,
+      "multiscale_ssim_aggregate": 0.9549636622786631,
+      "rotation_quarterturn": 0,
+      "ssim_by_scale": [
+        0.939221745203727,
+        0.9612330137543218,
+        0.9646365690195094
+      ],
+      "reciprocal_matches": 234,
+      "affine_inliers": 228,
+      "inlier_fraction": 0.9743589743589743,
+      "inlier_hull_min_fraction": 0.8223686571824502,
+      "tier": "STRONG",
+      "AI_visual_observation": "Nearly identical floral cluster arrangement with small framing variation."
+    },
+    {
+      "review_id": "L0004",
+      "provisional_class": "flora",
+      "hash_hamming": 12,
+      "correlation": 0.4655317613174932,
+      "multiscale_ssim_aggregate": 0.22964481538204612,
+      "rotation_quarterturn": 1,
+      "ssim_by_scale": [
+        0.10393703305239017,
+        0.23758174602312276,
+        0.49044075197873166
+      ],
+      "reciprocal_matches": 209,
+      "affine_inliers": 203,
+      "inlier_fraction": 0.9712918660287081,
+      "inlier_hull_min_fraction": 0.716296233295483,
+      "tier": "STRONG",
+      "AI_visual_observation": "Closely matching floral branches and repeat pattern after rotation; global unregistered similarity is low."
+    }
+  ],
+  "all_four_panels_inspected": "Unblinded AI visual screening; not expert verification.",
+  "artifact_sha256": {
+    "COARSE_PAIR_MATRICES_PRIVATE.npz": "bed0e94a4908eca855c3b77bf35a941afcd3d3c730db02aaf4ee340273b469bf",
+    "EXPERT_PAIR_REVIEW_PRIVATE/PAIR_KEY_PRIVATE.csv": "9a09ab185cf9a8ec5baf3adfca6668748c5f6c2a093965e9b669fd46a99d9b6d",
+    "EXPERT_PAIR_REVIEW_PRIVATE/PAIR_REVIEW_TEMPLATE.csv": "a57aea59fcbf3b9b8f7a0d353402174135e65c4872046a45419c001c084a10c7",
+    "EXPERT_PAIR_REVIEW_PRIVATE/PAIR_SHEETS/L0001.jpg": "483a10a65bc0c759b15d78a492fe618ab5cbc84b66371954d070a55e47d67dba",
+    "EXPERT_PAIR_REVIEW_PRIVATE/PAIR_SHEETS/L0002.jpg": "7c5a0faf9e14ed3a53ab1cbf758f02a6540d0862c8ae46b7dc0d8fd18c912a35",
+    "EXPERT_PAIR_REVIEW_PRIVATE/PAIR_SHEETS/L0003.jpg": "bf9c21b630d75dc5a1f2977d0203fd3183ff2f1828c41ee41b7540954bfa92e9",
+    "EXPERT_PAIR_REVIEW_PRIVATE/PAIR_SHEETS/L0004.jpg": "a2ef52b321fde9602b7b78f51049e0c3a6aea787b1349015d3da3153c3d1d7c1",
+    "EXPERT_PAIR_REVIEW_PRIVATE/REVIEW_PROTOCOL.txt": "25f30726fa21126061ad4ed7d05accf58555b4894f672d044e3915f9a0356e84",
+    "LINEAGE_PROTOCOL.json": "022714cdab3c8a955a6638604eba3f2bc2dc7e7678dc95d093a043527fe6b09b",
+    "LINEAGE_SUMMARY.json": "b8d4c80219242ec9c492a0e21e7dc5c1aa9c239536464ccb3fde2dff6f5a0321",
+    "PAIR_SCORES_PRIVATE.json": "fa2b502ff5417b27c4a9713fba45a40873f784dc76354c1f33e044a268e9e285",
+    "PROVISIONAL_DESIGN_GROUP_SPLIT_PRIVATE.json": "6179c0da14df1311105602d7a3bc390ff87f3291409cdb25dd1ede5b167bc544",
+    "SCREEN_COUNTS.json": "12d9ffad9d35081067e90c7308a576878bb5eea63bb4499572bd3e2a96e825ca",
+    "SYNTHETIC_ROTATION_SANITY.json": "d1872eb589ac47c5ef93d455de74b0bd8cf9c1b342a7abf9e03e176760c46243"
+  },
+  "official_manifest_hashes_unchanged": true,
+  "candidate_fold_group_overlap": 0,
+  "decision": "GO for expert adjudication of four pairs; HOLD design-group split adoption and S0-S3 GPU. Retain ABSE and structural diversity candidate. If experts confirm groups, repeat fixed morphology comparisons using approved grouped folds, label provenance and no test access.",
+  "limitations": "Heuristic screening, not calibrated identity classifier. Grayscale, resampling, repeated motifs, perspective, crop and illumination can cause misses/false matches. Candidate same design not evidence same physical textile. No fine matching for non-shortlisted pairs, no measured real-world recall, no expert-verified identity. Development/train or test/train overlap not evaluated. Initial symmetry assertion failed because resize/DCT comparison with only one side rotated was not symmetric. Corrected to all 16 orientation combinations before successful screen; thresholds unchanged. SSIM aggregate is geometric mean of single-scale scores, not standard MS-SSIM. No claim of complete duplicate detection."
+}

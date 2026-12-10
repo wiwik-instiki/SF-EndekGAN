@@ -1,0 +1,81 @@
+{
+  "status": "COMPLETE_CPU_TRAIN_LINEAGE_SCREEN",
+  "sources": 295,
+  "all_pairs": 43365,
+  "shortlist": 1374,
+  "strong_edges": 4,
+  "borderline_edges": 0,
+  "candidate_pairs": 4,
+  "provisional_groups": 291,
+  "nontrivial_clusters": 4,
+  "sources_in_nontrivial_clusters": 8,
+  "cluster_sizes": {
+    "2": 4
+  },
+  "cross_class_strong_edges": 0,
+  "strong_edges_cross_old_cv_folds": 4,
+  "candidate_review_rows": 4,
+  "expert_verified_pairs": 0,
+  "proposed_fold_group_overlap": 0,
+  "proposed_fold_sizes": [
+    {
+      "train": 236,
+      "validation": 59,
+      "validation_classes": {
+        "flora": 24,
+        "fauna": 8,
+        "dekoratif": 18,
+        "geometris": 9
+      }
+    },
+    {
+      "train": 237,
+      "validation": 58,
+      "validation_classes": {
+        "flora": 24,
+        "fauna": 8,
+        "dekoratif": 17,
+        "geometris": 9
+      }
+    },
+    {
+      "train": 236,
+      "validation": 59,
+      "validation_classes": {
+        "flora": 23,
+        "fauna": 9,
+        "dekoratif": 18,
+        "geometris": 9
+      }
+    },
+    {
+      "train": 236,
+      "validation": 59,
+      "validation_classes": {
+        "flora": 23,
+        "fauna": 9,
+        "dekoratif": 19,
+        "geometris": 8
+      }
+    },
+    {
+      "train": 235,
+      "validation": 60,
+      "validation_classes": {
+        "flora": 24,
+        "fauna": 8,
+        "dekoratif": 18,
+        "geometris": 10
+      }
+    }
+  ],
+  "rotation_sanity": 12,
+  "official_split_unchanged": true,
+  "development_pixels_accessed": false,
+  "test_accessed": false,
+  "gpu_used": false,
+  "optimizer_steps": 0,
+  "architecture_changed": false,
+  "limitations": "Heuristic screening, not calibrated identity classifier. Grayscale, resampling, repeated motifs, perspective, crop and illumination can cause misses/false matches. Candidate same design not evidence same physical textile. No fine matching for non-shortlisted pairs, no measured real-world recall, no expert-verified identity. Development/train or test/train overlap not evaluated.",
+  "decision": "HOLD S0-S3 GPU; retain ABSE and structural diversity candidate. Adjudicate pair flags and verify lineage before approving new design-group split."
+}

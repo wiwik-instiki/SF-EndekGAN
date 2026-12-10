@@ -1,0 +1,7 @@
+{
+  "sources": 295,
+  "all_pairs": 43365,
+  "shortlist": 1374,
+  "hash_threshold_pairs": 4,
+  "corr_threshold_pairs": 3
+}

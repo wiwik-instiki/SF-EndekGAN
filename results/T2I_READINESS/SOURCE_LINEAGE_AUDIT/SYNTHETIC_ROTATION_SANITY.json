@@ -1,0 +1,77 @@
+{
+  "cases": [
+    {
+      "rotation_hash": 0,
+      "rotation_multiscale": 1.0,
+      "inliers": 370,
+      "coverage": 0.8205501624726004
+    },
+    {
+      "rotation_hash": 0,
+      "rotation_multiscale": 1.0,
+      "inliers": 375,
+      "coverage": 0.7786530236917878
+    },
+    {
+      "rotation_hash": 0,
+      "rotation_multiscale": 1.0,
+      "inliers": 187,
+      "coverage": 0.8341132692384295
+    },
+    {
+      "rotation_hash": 0,
+      "rotation_multiscale": 1.0,
+      "inliers": 373,
+      "coverage": 0.8370514211883909
+    },
+    {
+      "rotation_hash": 0,
+      "rotation_multiscale": 1.0,
+      "inliers": 366,
+      "coverage": 0.7883884422798556
+    },
+    {
+      "rotation_hash": 0,
+      "rotation_multiscale": 1.0,
+      "inliers": 324,
+      "coverage": 0.8084066598852817
+    },
+    {
+      "rotation_hash": 0,
+      "rotation_multiscale": 1.0,
+      "inliers": 400,
+      "coverage": 0.8182317013400955
+    },
+    {
+      "rotation_hash": 0,
+      "rotation_multiscale": 1.0,
+      "inliers": 357,
+      "coverage": 0.8813214691296343
+    },
+    {
+      "rotation_hash": 0,
+      "rotation_multiscale": 1.0,
+      "inliers": 380,
+      "coverage": 0.8028325591304417
+    },
+    {
+      "rotation_hash": 0,
+      "rotation_multiscale": 1.0,
+      "inliers": 171,
+      "coverage": 0.8189594335606705
+    },
+    {
+      "rotation_hash": 0,
+      "rotation_multiscale": 1.0,
+      "inliers": 187,
+      "coverage": 0.8977472112062809
+    },
+    {
+      "rotation_hash": 0,
+      "rotation_multiscale": 1.0,
+      "inliers": 353,
+      "coverage": 0.8956721735282009
+    }
+  ],
+  "scope": "Exact 90 degree rotation positives only; not validation on distinct real fabric identity."
+}

@@ -1,0 +1,14 @@
+{
+  "scope": "295 primary training photographs only; all unordered pairs coarse screen. No development/test image access.",
+  "hash": "63-bit DCT pHash excluding DC, minimum Hamming over all 16 orientation pairs",
+  "screen": "all pairs low-resolution grayscale centered correlation max over all 16 orientation pairs; shortlist union Hamming <=10 or corr >=0.90 or top 3 neighbors per metric per source",
+  "fine": "maximum over C4 of geometric mean of max(0,SSIM) at 128,64,32 (multiscale SSIM aggregate, NOT canonical MS-SSIM); SIFT rotation-invariant local patches, reciprocal Lowe ratio 0.75, affine partial RANSAC, spatial inlier coverage",
+  "candidate": "aligned strong: hamming <=10 and multiscale >=0.72 OR correlation >=0.90 and multiscale >=0.72; geometric strong: >=12 reciprocal affine inliers, fraction >=0.60 and min convex hull area fraction >=0.10; review borderline if multiscale >=0.60 and hamming <=14, or >=8 inliers, fraction >=0.5 and coverage >=0.06",
+  "clustering": "connected components on strong edges ONLY, all borderline edges retained for review; transitive merge not verified. No official change.",
+  "limits": "Heuristic screening, not calibrated identity classifier. Grayscale, resampling, repeated motifs, perspective, crop and illumination can cause misses/false matches. Candidate same design not evidence same physical textile.",
+  "protected_manifest_sha256": {
+    "DEVELOPMENT_PRIVATE.json": "a3d2322c74f6f738e6a29716357ac963ae397e7d2b19efbfe9075ad788c013c1",
+    "POOLED_TRAIN_PRIVATE.json": "9c27095fb64b83a66144ac82938bd13d89b0c2e33fbeaddf485bfee37e65afff",
+    "PRIMARY_TRAIN_PRIVATE.json": "7e8eed7e8041da2371d0d4fe0be021a72fd1882dc82fdee9b5ee9b120e002c7d"
+  }
+}
