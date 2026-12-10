@@ -1,0 +1,18 @@
+{
+  "status": "PASS_CHROME_HEADLESS_AND_CSV_SCHEMA",
+  "real_images_embedded": 340,
+  "checks": [
+    "login",
+    "required fields",
+    "confirm and navigation",
+    "edit resets confirmation",
+    "pair display and confirm",
+    "CSV serializes and passes coordinator validator",
+    "reviewer isolation",
+    "localStorage persistence",
+    "backup validation",
+    "CSV formula mitigation",
+    "agreement calculation"
+  ],
+  "limitations": "Headless Chrome interaction smoke test; no actual expert responses, no manual visual/usability review, no real download dialog or cross-device testing. Temporary profile and synthetic CSV discarded. No production labels or split changed."
+}

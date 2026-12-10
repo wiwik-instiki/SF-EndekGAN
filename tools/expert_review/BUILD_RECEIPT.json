@@ -1,0 +1,18 @@
+{
+  "status": "BUILT_PRIVATE_OFFLINE_PACKAGE",
+  "dataset_id": "5dcb869f55fbb0a6f5a1",
+  "morphology_images": 332,
+  "pairs": 4,
+  "image_entries": 340,
+  "source_hash_checks": 340,
+  "input_key_hashes": {
+    "morphology": "8592528bb40719d96afd7965499f9fa54fd01cf8bcbc93f655851ff2848c24e0",
+    "pairs": "9a09ab185cf9a8ec5baf3adfca6668748c5f6c2a093965e9b669fd46a99d9b6d"
+  },
+  "html_sha256": "2b7a1fc6e8f071f8c7e05365be2581769b3e3098eacf4d43f4232af7d02e8058",
+  "zip_sha256": "05f925a75f0208ce3e0780401f5941b1329e4446f5c901df208d6f8dc80092ee",
+  "zip_bytes": 23266735,
+  "no_AI_label_fields_in_embedded_data": true,
+  "no_test_images": true,
+  "expert_verified_rows": 0
+}
