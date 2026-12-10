@@ -1,0 +1,42 @@
+{
+  "status": "AUXILIARY_KAGGLE_SUBMITTED",
+  "catalog": 4422,
+  "internet_excluded": 1726,
+  "development_dhash_group_excluded": 23,
+  "flagged_groups": 5,
+  "retained": 2673,
+  "by_dataset": {
+    "WoofNET": 1871,
+    "Bali2026": 352,
+    "EndekGAN40": 155,
+    "Primary": 295
+  },
+  "by_class": {
+    "geometris": 1163,
+    "dekoratif": 1070,
+    "flora": 370,
+    "fauna": 70
+  },
+  "sampling_groups": 611,
+  "phase1_updates": 582,
+  "phase2_updates": 1200,
+  "target_runs": 8,
+  "target_updates": 14256,
+  "contract_sha256": "15c054e4b97ee6643c4f63c54822d240398ea3fd403a367ffbbd2ad3c72e59c6",
+  "bundle_sha256": "2e2463e5412a6db65309c0808ad45c040df6e401cba8beecc17589650045aa50",
+  "bundle_bytes": 251988432,
+  "bundle_files": 2985,
+  "notebook_sha256": "7522ab6f7c64b3e9491f86161ec001d26678a4b8566c626cf3573af09165081e",
+  "kernel_id": "niluhwiwiksrirahayu/sf-endekgan-auxiliary-documented",
+  "dataset_uploaded": true,
+  "kernel_submitted": true,
+  "checkpoint_policy": "latest every 100 steps, phase1 and final retained, logs + NPZ + PNG ZIP all arms; original completed local run untouched",
+  "test_sealed": true,
+  "architecture_changed": false,
+  "last_checked": "2026-12-10T08:41:16+07:00",
+  "compact_notebook_sha256": "910baa83429bacab77c3c133d9a6a65f6fdc882306a0c5e0eed89d50c2d7b3bb",
+  "original_notebook_sha256": "7522ab6f7c64b3e9491f86161ec001d26678a4b8566c626cf3573af09165081e",
+  "transport_change_only": true,
+  "kernel_version": 1,
+  "kernel_status": "RUNNING"
+}

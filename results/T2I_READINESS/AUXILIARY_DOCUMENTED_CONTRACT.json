@@ -1,0 +1,59 @@
+{
+  "status": "APPROVED_DOCUMENTED_SOURCE_AUXILIARY",
+  "seed": 42,
+  "arms": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "steps_per_run": 1782,
+  "max_updates": 14256,
+  "max_session_seconds": 6900,
+  "noise_ids": [
+    42,
+    123,
+    2025,
+    3407
+  ],
+  "test_access": false,
+  "phase1_updates": 582,
+  "phase2_updates": 1200,
+  "regimes": {
+    "matched_control": "300 Endek images for 1782 updates",
+    "auxiliary_then_endek": "2673 documented-source views for 582 updates then same 300 Endek images for 1200 updates"
+  },
+  "manifest_sha256": {
+    "POOLED_TRAIN_PRIVATE.json": "9c27095fb64b83a66144ac82938bd13d89b0c2e33fbeaddf485bfee37e65afff",
+    "DEVELOPMENT_PRIVATE.json": "a3d2322c74f6f738e6a29716357ac963ae397e7d2b19efbfe9075ad788c013c1",
+    "FULL_CATALOG_WEAK_CAPTION_PRIVATE.json": "d6c8dc4c8353d629b85ca46dc29a94fc81974e8ac5d2833930186b9d1946de59",
+    "BALANCED_COVERAGE_EPOCH_PRIVATE.json": "93fe676f3308fa9d70e8dca79ec7514a3e74fb3e1253148dc0870631d58b69fc"
+  },
+  "code_sha256": {
+    "class_aware_sampler.py": "fe2655a9be1028e3031e2435a0481b399f0b0eea4b3f6806e108db5e8af78d98",
+    "independent_rgb_evaluator.py": "886faa3b2f7898856dfdec964975f5e87376e2241e43f454564f8b188972c09b",
+    "run_documented_auxiliary.py": "3faced9372403ac5d546ef3d0b712f71e8c821e0a5b75db0c288dc2d8e6144d1",
+    "sf_endekgan_candidate.py": "7dba530b9bd4e93b1fd1a7c1c661dfc8dc4220a1be948c7f99d2357559655ec4",
+    "sf_endekgan_role_alignment.py": "ae0bc3e3d2c26bf82115b64638647d49a50ff893fd9d9ea5b1d713b3ec78dbda"
+  },
+  "common_vocab": "Shared vocabulary fitted only on retained auxiliary and pooled training rows; identical for both regimes.",
+  "metrics": "unchanged RGB technical evaluator, fixed 37 development rows and same four noise seeds",
+  "architecture_changed": false,
+  "semantic_evaluation": "HOLD",
+  "release_condition": "User GO for auxiliary after suitability review, private Kaggle only. Repository CC BY 4.0 and documented direct-photo sources; third-party web images excluded. No assertion of independently verified rights or designs.",
+  "limitations": [
+    "Mixed textiles, weak class captions, 40x40 EndekGAN images used only as auxiliary; CC BY repository license does not establish underlying cultural or third-party rights independently.",
+    "D4 dHash screen against development; no official test pixels. Near-duplicate physical lineage not proven.",
+    "Single seed technical diagnostic, not final paper or semantic evidence."
+  ],
+  "phase2_sampling": "Both regimes reset to same seed 43 at update 583. Optimizers continuous.",
+  "parent_contract_sha256": "4e8e8ccb516a714c05960fdd000a75affa464b63c20786a786c0b08dfb57e276",
+  "source_screen": {
+    "catalog": 4422,
+    "internet_excluded": 1726,
+    "development_dhash_group_excluded": 23,
+    "flagged_groups": 5,
+    "test_pixels_accessed": false,
+    "remaining": 2673
+  }
+}

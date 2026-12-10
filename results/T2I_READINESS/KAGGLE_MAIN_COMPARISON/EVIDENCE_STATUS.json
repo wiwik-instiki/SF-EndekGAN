@@ -1,0 +1,9 @@
+{
+  "status": "REMOTE_COMPLETE_NUMERIC_OUTPUTS_SAVED",
+  "runs": 8,
+  "updates": 9600,
+  "generated_images_reported": 2368,
+  "numeric_logs_verified": 8,
+  "binary_download_verification": "PENDING",
+  "limitations": "Binary outputs not yet verified; results from Kaggle receipt only. Full checkpoints and arrays remain in private Kaggle and local download destination. No mixing with local GPU results."
+}

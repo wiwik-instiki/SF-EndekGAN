@@ -1,0 +1,22 @@
+{
+  "WoofNET": {
+    "authors": "I Made Krisna Dwipa Jaya; I Gusti Agung Gede Arya Kadyanan",
+    "doi": "10.17632/bfc856t5mf.1",
+    "license": "CC BY 4.0",
+    "scope": "phone camera views hp1/hp2 only"
+  },
+  "Bali2026": {
+    "authors": "Rahmat Taufik RL Bau; mukhlis latief; Mursidah Waty; Sri Nilawaty Lahay",
+    "doi": "10.17632/nc54kz78wp.1",
+    "license": "CC BY 4.0",
+    "scope": "mixed traditional textile auxiliary"
+  },
+  "EndekGAN40": {
+    "authors": "Nengah Widya Utami",
+    "doi": "10.17632/9jwns77cg5.1",
+    "license": "CC BY 4.0",
+    "scope": "low resolution auxiliary"
+  },
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "changes": "AI provisional class labels, derived numeric RGB targets, archive augmentation grouping, resize in training; no expert annotation claim"
+}
