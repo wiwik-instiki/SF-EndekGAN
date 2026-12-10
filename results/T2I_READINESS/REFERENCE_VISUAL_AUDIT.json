@@ -1,0 +1,65 @@
+{
+  "status": "PREVIOUS_MAIN_VISUAL_REFERENCE_AUDIT",
+  "selection": "First development source per category, fixed noise seed 42, Arm D; local and Kaggle primary/pooled. Original and edited panels. 32 generated views; four references. No official test.",
+  "panel_sha256": {
+    "REFERENCE_VS_MAIN_EDITED.jpg": "b2420b4fc1357ca14b715fe52345b1756a616e4b909a29a1214afdc23426648b",
+    "REFERENCE_VS_MAIN_ORIGINAL.jpg": "2ceda75baa829bd2f7e9a230796a8eeec07ef99536c3478742aab0d1fd8ca147"
+  },
+  "pixel_diagnostics_arm_D": {
+    "local_primary": {
+      "source_npz_sha256": "2edf5082377fbcc0c6c6dccf1323842fc5c2657cdac40d5ca90b7dc553a9ce16",
+      "original_edited_mean_pixel_L1": 9.662659431342036e-05,
+      "exact_equal_pairs": 0,
+      "pairs": 148,
+      "unique_original_at_each_noise": [
+        34,
+        34,
+        34,
+        34
+      ]
+    },
+    "local_pooled": {
+      "source_npz_sha256": "3d4e253fe42ed5eb0d5d59341510cbf41ef69d126c1de588dc79c8e41d6c23cf",
+      "original_edited_mean_pixel_L1": 7.422326598316431e-05,
+      "exact_equal_pairs": 0,
+      "pairs": 148,
+      "unique_original_at_each_noise": [
+        34,
+        34,
+        34,
+        34
+      ]
+    },
+    "kaggle_primary": {
+      "source_npz_sha256": "b6630a7cbe5f94593b8a91f7676590a0cb020eb28f42d106cd943225c6ee8016",
+      "original_edited_mean_pixel_L1": 0.00017502513946965337,
+      "exact_equal_pairs": 0,
+      "pairs": 148,
+      "unique_original_at_each_noise": [
+        34,
+        34,
+        34,
+        34
+      ]
+    },
+    "kaggle_pooled": {
+      "source_npz_sha256": "a47e10acf08c1483c8f0f3c6e8a613fddbf02d1fc780f871fde2963ba0a95354",
+      "original_edited_mean_pixel_L1": 0.0002308210969204083,
+      "exact_equal_pairs": 0,
+      "pairs": 148,
+      "unique_original_at_each_noise": [
+        34,
+        34,
+        34,
+        34
+      ]
+    }
+  },
+  "observations": [
+    "Authentic reference examples show recognizable floral and fauna forms, repeating ornamental details, and geometric lattice structure.",
+    "Corresponding generated images from both hardware environments show coarse colored textures, repeated artifacts and blurred structures; no clear visual correspondence to the reference motif classes in this fixed sample.",
+    "Original and edited images look nearly identical in fixed samples. Do not infer prompt alignment or morphology preservation from low structure error."
+  ],
+  "limitations": "Unblinded AI qualitative inspection of four fixed development prompts; not expert judgment, not quantitative fidelity or semantic evaluation. Text-to-image need not reproduce individual reference images pixel-for-pixel. The auxiliary result is not available and not evaluated here.",
+  "decision": "Continue the active Kaggle auxiliary experiment unchanged; no architecture modification or new training."
+}
