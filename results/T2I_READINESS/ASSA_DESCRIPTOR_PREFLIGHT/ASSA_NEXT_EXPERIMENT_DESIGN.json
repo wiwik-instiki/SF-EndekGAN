@@ -1,0 +1,42 @@
+{
+  "status": "HOLD_GPU_DESIGN_ONLY",
+  "current_gates": {
+    "channel_permutation": true,
+    "morphology_discrimination": true,
+    "layout_discrimination": true,
+    "layout_support": false,
+    "rotation_consistency": false,
+    "shuffle_sensitivity": true,
+    "finite_nonzero_gradient": true,
+    "expert_label_validation": false
+  },
+  "critical_failures": [
+    "Flora recall 2/14; descriptor uses multiscale edge statistics rather than object-level topology.",
+    "Layout support horizontal 4, vertical 2, diagonal 7; rotation joint correctness 2/6.",
+    "All detailed captions are provisional AI drafts, not independent expert labels."
+  ],
+  "proposed_next_preflight": [
+    "Verify original motif categories and directional labels with textile expert; create independently reviewed source-level annotations and retain unspecified/ambiguous masks. Freeze source groups, avoid repeatedly tuning on existing development set.",
+    "Evaluate candidate shape-aware descriptors such as multiscale contour topology and patch correspondence on training-source group splits; rotation-equivariant orientation features for layout; only evaluate locked candidate on separate source groups. No official test access.",
+    "Calibrate structural diversity on matched semantic descriptions and use upper/lower bounds rather than unbounded noise reward; verify on controlled perturbation pairs and inspect visual artifacts.",
+    "Freeze balanced per-class and minimum recall, support, rotation, palette invariance and gradient criteria before next evaluation; pre-existing gates unchanged. Require independent visual review."
+  ],
+  "conditional_factorial": {
+    "cells": {
+      "S0": "ABSE T3 baseline",
+      "S1": "T3 + validated morphology/layout alignment",
+      "S2": "T3 + validated structural diversity",
+      "S3": "T3 + both"
+    },
+    "held_constant": "Same 300 Endek training sources and verified masks, model blocks, initial state and nominal parameter capacity, same paired data and noise draws, budget, palette loss; if second noise sample needed, match compute and draws in all cells. Lock loss weights before GPU.",
+    "execution": "NOT AUTHORIZED; only after descriptor and independent label checks pass; Kaggle only, no laptop GPU. Prefer at least 3 training seeds for confirmatory results; single seed only diagnostic.",
+    "acceptance": "Retain previous ABSE palette gains, pass prior diversity and structure guards, improve validated class/layout metrics and blinded visual judgment. No test access until final protocol."
+  },
+  "provenance": {
+    "runner_sha256": "d79ca35c1cbfbbc424c62aaa521f5cbf51c67f855b3f05f7b513d5e6abd18d4a",
+    "primary_manifest_sha256": "7e8eed7e8041da2371d0d4fe0be021a72fd1882dc82fdee9b5ee9b120e002c7d",
+    "development_manifest_sha256": "a3d2322c74f6f738e6a29716357ac963ae397e7d2b19efbfe9075ad788c013c1",
+    "gate_sha256": "e04ff63bb75141ea746aa19a0e9d833101216e3ed073654b911742c3a0289727"
+  },
+  "limitations": "No model optimization, descriptors and class prototypes computed only on primary training sources. No independent human annotations. Raw feature matrices and prototype arrays not persisted, reproducible via script. No model block changes."
+}

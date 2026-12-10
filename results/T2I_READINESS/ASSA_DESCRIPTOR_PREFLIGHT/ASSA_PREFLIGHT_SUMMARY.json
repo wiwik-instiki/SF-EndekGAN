@@ -1,0 +1,202 @@
+{
+  "status": "COMPLETE_CPU_DESCRIPTOR_PREFLIGHT",
+  "gates": {
+    "channel_permutation": true,
+    "morphology_discrimination": true,
+    "layout_discrimination": true,
+    "layout_support": false,
+    "rotation_consistency": false,
+    "shuffle_sensitivity": true,
+    "finite_nonzero_gradient": true,
+    "expert_label_validation": false
+  },
+  "all_pass": false,
+  "synthetic_prototype_checks": {
+    "morph": {
+      "correct": 1.0894410610198975,
+      "swapped": 1.5380858182907104,
+      "correct_margin": 0.23768097162246704,
+      "swapped_margin": -0.44864487648010254
+    },
+    "layout": {
+      "correct": 0.9554364085197449,
+      "swapped": 1.1823416948318481,
+      "correct_margin": 0.15776076912879944,
+      "swapped_margin": -0.22690530121326447
+    }
+  },
+  "gradient_probes": [
+    {
+      "step": 100,
+      "sha256": "053ba5aaa90e0d87f39990683fc5abac83f019e1bb91668c26247a08be2d147b",
+      "loss_gradients": {
+        "base": {
+          "loss": 1.641126036643982,
+          "condition_grad_l2": 0.04068758711218834,
+          "noise_grad_l2": 0.0009771205950528383,
+          "image_grad_l2": 0.010313108563423157
+        },
+        "morph": {
+          "loss": 1.3699661493301392,
+          "condition_grad_l2": 0.028016850352287292,
+          "noise_grad_l2": 0.0029713623225688934,
+          "image_grad_l2": 0.01849052682518959
+        },
+        "layout": {
+          "loss": 1.441551685333252,
+          "condition_grad_l2": 0.004096038173884153,
+          "noise_grad_l2": 0.0016729645431041718,
+          "image_grad_l2": 0.010306415148079395
+        },
+        "diversity": {
+          "loss": 0.784134566783905,
+          "condition_grad_l2": 0.004644753877073526,
+          "noise_grad_l2": 0.008040050975978374,
+          "image_grad_l2": 0.038923073559999466
+        },
+        "palette_ranking": {
+          "loss": 0.14662854373455048,
+          "condition_grad_l2": 0.004477168899029493,
+          "noise_grad_l2": 0.00015416700625792146,
+          "image_grad_l2": 0.0015985198551788926
+        },
+        "equivariance": {
+          "loss": 0.21120190620422363,
+          "condition_grad_l2": 0.006080483086407185,
+          "noise_grad_l2": 0.000567575974855572,
+          "image_grad_l2": 0.0024116672575473785
+        }
+      },
+      "condition_gradient_cosine_to_base": {
+        "morph": 0.2056136280298233,
+        "layout": 0.21485941112041473,
+        "diversity": 0.05051341652870178,
+        "palette_ranking": 0.10773926228284836,
+        "equivariance": -0.0675925686955452
+      },
+      "generated_structural_diversity_mean": 0.07712770253419876,
+      "generated_structural_diversity_below_q25": 8,
+      "morphology_prototype_margin": -0.2685052752494812,
+      "layout_prototype_margin": -0.9990550875663757,
+      "layout_eligible_count": 5
+    },
+    {
+      "step": 200,
+      "sha256": "559e78e82118e7d77341b949e34b63541dd6916ddec99e24186869b2be77d423",
+      "loss_gradients": {
+        "base": {
+          "loss": 2.0243327617645264,
+          "condition_grad_l2": 0.054113663733005524,
+          "noise_grad_l2": 0.0004222413699608296,
+          "image_grad_l2": 0.018473545089364052
+        },
+        "morph": {
+          "loss": 1.5558722019195557,
+          "condition_grad_l2": 0.006712968926876783,
+          "noise_grad_l2": 0.0008663770859129727,
+          "image_grad_l2": 0.01799650862812996
+        },
+        "layout": {
+          "loss": 1.2728002071380615,
+          "condition_grad_l2": 0.001523784245364368,
+          "noise_grad_l2": 0.000423258519731462,
+          "image_grad_l2": 0.007365139666944742
+        },
+        "diversity": {
+          "loss": 0.8326182961463928,
+          "condition_grad_l2": 0.0012184352381154895,
+          "noise_grad_l2": 0.0024792158510535955,
+          "image_grad_l2": 0.04256109893321991
+        },
+        "palette_ranking": {
+          "loss": 0.07063861191272736,
+          "condition_grad_l2": 0.015774553641676903,
+          "noise_grad_l2": 0.00011898833326995373,
+          "image_grad_l2": 0.0053460500203073025
+        },
+        "equivariance": {
+          "loss": 0.1709854155778885,
+          "condition_grad_l2": 0.005561082158237696,
+          "noise_grad_l2": 0.00011486123548820615,
+          "image_grad_l2": 0.0024116672575473785
+        }
+      },
+      "condition_gradient_cosine_to_base": {
+        "morph": 0.011650205589830875,
+        "layout": 0.008272850885987282,
+        "diversity": 0.006413598544895649,
+        "palette_ranking": 0.5494025349617004,
+        "equivariance": 0.22651438415050507
+      },
+      "generated_structural_diversity_mean": 0.028643976897001266,
+      "generated_structural_diversity_below_q25": 8,
+      "morphology_prototype_margin": -0.520287275314331,
+      "layout_prototype_margin": -0.4656347334384918,
+      "layout_eligible_count": 5
+    },
+    {
+      "step": 300,
+      "sha256": "4fa90c5d747ff235f823d500c9b9eec9db6ea42b50c6449b1e2bb86ec2d0cfb2",
+      "loss_gradients": {
+        "base": {
+          "loss": 1.8438160419464111,
+          "condition_grad_l2": 0.02907448448240757,
+          "noise_grad_l2": 0.0002164129982702434,
+          "image_grad_l2": 0.011257920414209366
+        },
+        "morph": {
+          "loss": 1.201216697692871,
+          "condition_grad_l2": 0.005836942698806524,
+          "noise_grad_l2": 0.0006518526352010667,
+          "image_grad_l2": 0.015700098127126694
+        },
+        "layout": {
+          "loss": 1.1352030038833618,
+          "condition_grad_l2": 0.0012893148232251406,
+          "noise_grad_l2": 0.0002367052366025746,
+          "image_grad_l2": 0.007794762495905161
+        },
+        "diversity": {
+          "loss": 0.8368406295776367,
+          "condition_grad_l2": 0.001048174686729908,
+          "noise_grad_l2": 0.0018754387274384499,
+          "image_grad_l2": 0.0527719184756279
+        },
+        "palette_ranking": {
+          "loss": 0.028913749381899834,
+          "condition_grad_l2": 0.0012393835932016373,
+          "noise_grad_l2": 3.710236705956049e-05,
+          "image_grad_l2": 0.0009857186814770103
+        },
+        "equivariance": {
+          "loss": 0.24517813324928284,
+          "condition_grad_l2": 0.008058455772697926,
+          "noise_grad_l2": 8.530163177056238e-05,
+          "image_grad_l2": 0.0024116672575473785
+        }
+      },
+      "condition_gradient_cosine_to_base": {
+        "morph": -0.1083831936120987,
+        "layout": -0.0012268110876902938,
+        "diversity": 0.21039637923240662,
+        "palette_ranking": -0.03631749376654625,
+        "equivariance": 0.22801601886749268
+      },
+      "generated_structural_diversity_mean": 0.024421676993370056,
+      "generated_structural_diversity_below_q25": 8,
+      "morphology_prototype_margin": -0.12243640422821045,
+      "layout_prototype_margin": -0.15440261363983154,
+      "layout_eligible_count": 5
+    }
+  ],
+  "optimizer_steps": 0,
+  "architecture_changed": false,
+  "test_accessed": false,
+  "decision": "HOLD GPU factorial; evaluate and repair failed descriptor/label checks before release. No new training.",
+  "limitations": [
+    "Morphology proxy is class-level nearest centroid using texture statistics, not individual motif shape. Layout labels reduced to coarse orientation from provisional captions.",
+    "Exact channel permutation invariance does not imply arbitrary recoloring invariance; spatial shuffle adds boundary artifacts.",
+    "Gradient probes are one batch, eval mode; no causal or training benefit claim. Diversity band uses distinct sources with possibly different prompts; not a final target.",
+    "Development set reused, no independent human validation or physical-design lineage confirmation."
+  ]
+}

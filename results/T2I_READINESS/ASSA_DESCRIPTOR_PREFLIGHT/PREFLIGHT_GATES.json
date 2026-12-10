@@ -1,0 +1,11 @@
+{
+  "permutation_max_abs": 1e-05,
+  "morphology_balanced_accuracy_min": 0.45,
+  "layout_balanced_accuracy_min": 0.6,
+  "layout_min_dev_per_class": 3,
+  "rotation_correct_fraction_min": 0.7,
+  "layout_shuffle_median_ratio_min": 10.0,
+  "gradient_min": 1e-09,
+  "provenance_required": "Human/expert-verified morphology and layout labels for independent semantic claim and GPU release",
+  "scope": "Engineering feasibility thresholds, not literature standards or statistical significance. No test access."
+}

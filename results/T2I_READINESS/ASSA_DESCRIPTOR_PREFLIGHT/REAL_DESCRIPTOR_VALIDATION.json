@@ -1,0 +1,185 @@
+{
+  "morphology": {
+    "balanced_accuracy": 0.5925324675324676,
+    "accuracy": 0.5135135135135135,
+    "counts": [
+      14,
+      6,
+      11,
+      6
+    ],
+    "recall": [
+      0.14285714285714285,
+      0.6666666666666666,
+      0.7272727272727273,
+      0.8333333333333334
+    ],
+    "confusion": [
+      [
+        2,
+        2,
+        8,
+        2
+      ],
+      [
+        0,
+        4,
+        2,
+        0
+      ],
+      [
+        1,
+        0,
+        8,
+        2
+      ],
+      [
+        0,
+        0,
+        1,
+        5
+      ]
+    ],
+    "permutation_p_exploratory": 0.0005
+  },
+  "layout": {
+    "balanced_accuracy": 0.6428571428571429,
+    "accuracy": 0.5384615384615384,
+    "counts": [
+      4,
+      2,
+      7
+    ],
+    "recall": [
+      0.5,
+      1.0,
+      0.42857142857142855
+    ],
+    "confusion": [
+      [
+        2,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        0
+      ],
+      [
+        3,
+        1,
+        3
+      ]
+    ],
+    "permutation_p_exploratory": 0.037
+  },
+  "perturbations": {
+    "permutations": [
+      {
+        "perm": [
+          0,
+          2,
+          1
+        ],
+        "max_abs": [
+          1.6689300537109375e-06,
+          5.602836608886719e-06
+        ]
+      },
+      {
+        "perm": [
+          1,
+          0,
+          2
+        ],
+        "max_abs": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "perm": [
+          1,
+          2,
+          0
+        ],
+        "max_abs": [
+          2.384185791015625e-06,
+          5.632638931274414e-06
+        ]
+      },
+      {
+        "perm": [
+          2,
+          0,
+          1
+        ],
+        "max_abs": [
+          1.6689300537109375e-06,
+          5.602836608886719e-06
+        ]
+      },
+      {
+        "perm": [
+          2,
+          1,
+          0
+        ],
+        "max_abs": [
+          2.384185791015625e-06,
+          5.632638931274414e-06
+        ]
+      }
+    ],
+    "max_permutation_error": 5.632638931274414e-06,
+    "channel_gain_offset_median_distance": [
+      0.15521672368049622,
+      0.14087751507759094
+    ],
+    "block_shuffle_median_distance": [
+      0.35570570826530457,
+      0.41921266913414
+    ],
+    "rotation_median_distance": [
+      0.08922918885946274,
+      0.7338613867759705
+    ],
+    "rotation": {
+      "n": 6,
+      "original_correct": 0.6666666865348816,
+      "rotated_expected_correct": 0.5,
+      "flip_both_correct": 0.3333333432674408
+    }
+  },
+  "calibration": {
+    "pairs": 1923,
+    "q25": 0.8612622618675232,
+    "q75": 1.3901559114456177,
+    "median": 1.0916105508804321,
+    "scope": "Train source pairs with same provisional class and coarse orientation; not identical text or independent physical design. Bounded descriptor distances only."
+  },
+  "train_layout_counts": {
+    "-1": 123,
+    "0": 52,
+    "2": 95,
+    "1": 25
+  },
+  "dev_layout_counts": {
+    "-1": 24,
+    "2": 7,
+    "0": 4,
+    "1": 2
+  },
+  "dimensions": [
+    72,
+    114
+  ],
+  "train": 295,
+  "development": 37,
+  "caption_provenance": {
+    "WEAK_CATEGORY_ONLY_LAYOUT_UNSPECIFIED": 21,
+    "AI_TECHNICAL_VISUAL_DRAFT": 16
+  },
+  "source_hash_overlap": 0
+}
