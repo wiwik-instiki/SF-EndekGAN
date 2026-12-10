@@ -1,0 +1,15 @@
+{
+  "scope": "Unblinded AI inspection of fixed first development source per class and noise 42; original and edited panels; prior Kaggle pooled and auxiliary Arm D plus T0-T3. No official test.",
+  "observations": [
+    "T0 and T2 produce nearly unchanged colors on edit and very similar coarse textures across classes.",
+    "T1 and T3 visibly change color in response to cyclic palette edit; repeated stripe/checker-like patterns remain nearly identical across motif classes.",
+    "Reference floral/faunal forms, decorative ornament and geometric lattice are not reproduced as recognizable motif forms in these fixed samples. Prior outputs also lack clear motif formation.",
+    "No claim that T3 is visually superior overall; lower diversity and higher edge-consistency error fail frozen gates."
+  ],
+  "panel_sha256": {
+    "REFERENCE_ABSE_EDITED.jpg": "bfe5b01c3e1e92b31cf662f3196e575edfa368deb9bd2881c5686c8e00f28c03",
+    "REFERENCE_ABSE_ORIGINAL.jpg": "7731360f2bbe0f608f6bf6d664b74dc36dfba7418f65a71f96b7badb3b09e39b"
+  },
+  "limitations": "Exploratory sample, not independent expert assessment. Reference match is not pixel copying objective. Prior run budgets and vocabularies differ.",
+  "decision": "HOLD full-scale training. GO CPU diagnosis of morphology/layout sensitivity and noise diversity with controlled palette held constant. No automatic retraining or architecture modification."
+}
