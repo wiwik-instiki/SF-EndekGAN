@@ -1,0 +1,10 @@
+{
+  "status": "PASS_LOCAL_RESET_ISOLATION_SMOKE",
+  "reset_current_reviewer": true,
+  "other_reviewer_unchanged": true,
+  "wrong_key_rejected": true,
+  "valid_key_decrypts": true,
+  "morphology_display": true,
+  "pair_display": true,
+  "scope": "Chrome headless loopback HTTP secure context; public Pages deployment not yet verified. Key and synthetic test stayed local."
+}
