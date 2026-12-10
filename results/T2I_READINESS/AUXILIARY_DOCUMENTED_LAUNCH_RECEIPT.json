@@ -1,5 +1,5 @@
 {
-  "status": "AUXILIARY_KAGGLE_SUBMITTED",
+  "status": "COMPLETE_ALL_OUTPUTS_VERIFIED",
   "catalog": 4422,
   "internet_excluded": 1726,
   "development_dhash_group_excluded": 23,
@@ -33,10 +33,10 @@
   "checkpoint_policy": "latest every 100 steps, phase1 and final retained, logs + NPZ + PNG ZIP all arms; original completed local run untouched",
   "test_sealed": true,
   "architecture_changed": false,
-  "last_checked": "2026-12-10T08:41:16+07:00",
+  "last_checked": "2026-12-10T09:48:40+07:00",
   "compact_notebook_sha256": "910baa83429bacab77c3c133d9a6a65f6fdc882306a0c5e0eed89d50c2d7b3bb",
   "original_notebook_sha256": "7522ab6f7c64b3e9491f86161ec001d26678a4b8566c626cf3573af09165081e",
   "transport_change_only": true,
   "kernel_version": 1,
-  "kernel_status": "RUNNING"
+  "kernel_status": "COMPLETE"
 }

@@ -1,0 +1,23 @@
+{
+  "status": "COMPLETE_ALL_OUTPUTS_VERIFIED",
+  "completed_runs": 8,
+  "updates": 14256,
+  "remote_files": 60,
+  "remote_bytes": 1182891977,
+  "checkpoint_hashes_verified": 16,
+  "npz_hashes_verified": 8,
+  "png_archive_hashes_verified": 8,
+  "png_images_extracted_and_pixel_matched_to_npz": 2368,
+  "max_metric_recalculation_abs_diff": 0,
+  "panel_sha256": {
+    "REFERENCE_AUXILIARY_EDITED.jpg": "6bc185b2e127a44502cea8feb8bcea93d5401f55e6bacea3564bf87dccf97bea",
+    "REFERENCE_AUXILIARY_ORIGINAL.jpg": "0bf236a3544087d761f5f2e4bdc9bcdcdf1e79373ea761c47724b6554f6a0045"
+  },
+  "qualitative_observations": [
+    "Four fixed development prompts, noise seed 42, Arm D; compared authentic references, prior 295/300 Kaggle runs, matched control and auxiliary. Floral/fauna shapes not recognizable; decorative and geometric motifs remain coarse textures; original and edited outputs look almost identical.",
+    "Auxiliary does not deliver overall improvement over matched control: D palette error +14.17%, edit-structure error +18.84%, pixel diversity +3.46%, gradient distribution distance +1.60%, edit magnitude +13.00% but absolute normalized magnitude only 0.000169."
+  ],
+  "decision": "STOP this auxiliary training contract and architecture changes. HOLD paper superiority and semantic claims. GO CPU-only failure analysis of saved checkpoints, text encoding and conditioning sensitivity before any new experiment.",
+  "limitations": "Single seed development diagnostic; gradient distribution distance is not motif fidelity. No blinded human/expert evaluation, no holdout use. Checkpoint hashes verified without loading tensors. Only phase1/final checkpoint files retained by runner; previous overwritten periodic LATEST versions unavailable. Prior comparisons have different budgets/vocabularies.",
+  "test_accessed": false
+}

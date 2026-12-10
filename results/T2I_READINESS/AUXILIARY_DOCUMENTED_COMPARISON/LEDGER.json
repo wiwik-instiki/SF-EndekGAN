@@ -1,0 +1,15 @@
+{
+  "release_sha256": "15c054e4b97ee6643c4f63c54822d240398ea3fd403a367ffbbd2ad3c72e59c6",
+  "attempted_updates": 14256,
+  "completed_runs": [
+    "matched_control:A",
+    "matched_control:B",
+    "matched_control:C",
+    "matched_control:D",
+    "auxiliary_then_endek:A",
+    "auxiliary_then_endek:B",
+    "auxiliary_then_endek:C",
+    "auxiliary_then_endek:D"
+  ],
+  "gpu_seconds": 1591.946095010012
+}
