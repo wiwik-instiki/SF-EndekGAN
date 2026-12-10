@@ -306,3 +306,6 @@ CPU-only comparison of original folds, purged original folds, and proposed 291 d
 
 ## Endek Expert Review offline annotation instrument
 Private offline reviewer package built from the existing 332 blinded morphology/layout records and four near-duplicate pairs (340 verified image entries). Reviewer-specific local progress, backup/restore, explicit confirmation, CSV export and coordinator staging/paired agreement validation. Chrome headless interaction and CSV schema smoke test PASS; no expert records yet, no production labels or splits changed. Code and documentation in tools/expert_review; actual images, distributable HTML/ZIP and reviewer data remain private on the coordinator laptop. ID is not authentication; backups required.
+
+## GitHub Pages reviewer portal
+Encrypted dataset and reviewer portal in docs/; enable Pages from main /docs. AES-256-GCM ciphertext only; access key and full private link are kept outside Git. Reviewer responses remain browser-local; CSV and JSON exports must be returned to the coordinator. No automatic expert verification or GPU release.

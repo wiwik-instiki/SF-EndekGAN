@@ -1,0 +1,8 @@
+{
+  "status": "PASS_LOCAL_WEBCRYPTO_BROWSER_SMOKE",
+  "wrong_key_rejected": true,
+  "valid_key_decrypts": true,
+  "morphology_display": true,
+  "pair_display": true,
+  "scope": "Chrome headless loopback HTTP secure context; public Pages deployment not yet verified. Key and synthetic test stayed local."
+}

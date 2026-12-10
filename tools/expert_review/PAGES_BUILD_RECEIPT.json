@@ -1,0 +1,14 @@
+{
+  "status": "ENCRYPTED_PAGES_BUILD_READY",
+  "dataset_id": "5dcb869f55fbb0a6f5a1",
+  "morphology_images": 332,
+  "pairs": 4,
+  "algorithm": "AES-256-GCM; random 256-bit key, random 96-bit nonce; ciphertext includes 128-bit authentication tag",
+  "ciphertext_sha256": "e86b7f83dcb6840f917b699799f039e9a0cabc04b3ce8a705dcc0e7350a7363b",
+  "ciphertext_bytes": 30753953,
+  "plaintext_roundtrip_verified": true,
+  "key_not_in_public_files": true,
+  "public_page_has_no_embedded_photos": true,
+  "review_responses_browser_only": true,
+  "access_limitations": "Shared capability key; not per-reviewer authentication. Key recipients can save photos; revocation not retroactive. Public encrypted file remains in Git history. HTTPS and trusted app source required."
+}
