@@ -1,0 +1,301 @@
+{
+  "status": "COMPLETE_CPU_GROUP_CV",
+  "morphology": {
+    "legacy_centroid": {
+      "BA": 0.5596045197740113,
+      "accuracy": 0.49830508474576274,
+      "recall": [
+        0.3050847457627119,
+        0.6666666666666666,
+        0.5777777777777777,
+        0.6888888888888889
+      ],
+      "counts": [
+        118,
+        42,
+        90,
+        45
+      ],
+      "confusion": [
+        [
+          36,
+          37,
+          33,
+          12
+        ],
+        [
+          8,
+          28,
+          4,
+          2
+        ],
+        [
+          16,
+          12,
+          52,
+          10
+        ],
+        [
+          3,
+          3,
+          8,
+          31
+        ]
+      ]
+    },
+    "contour_topology": {
+      "BA": 0.4572235673930589,
+      "accuracy": 0.5288135593220339,
+      "recall": [
+        0.8050847457627118,
+        0.35714285714285715,
+        0.35555555555555557,
+        0.3111111111111111
+      ],
+      "counts": [
+        118,
+        42,
+        90,
+        45
+      ],
+      "confusion": [
+        [
+          95,
+          7,
+          16,
+          0
+        ],
+        [
+          26,
+          15,
+          1,
+          0
+        ],
+        [
+          53,
+          3,
+          32,
+          2
+        ],
+        [
+          20,
+          2,
+          9,
+          14
+        ]
+      ]
+    },
+    "contour_topology_patch": {
+      "BA": 0.46027037933817594,
+      "accuracy": 0.5389830508474577,
+      "recall": [
+        0.8220338983050848,
+        0.2857142857142857,
+        0.37777777777777777,
+        0.35555555555555557
+      ],
+      "counts": [
+        118,
+        42,
+        90,
+        45
+      ],
+      "confusion": [
+        [
+          97,
+          3,
+          18,
+          0
+        ],
+        [
+          27,
+          12,
+          3,
+          0
+        ],
+        [
+          53,
+          1,
+          34,
+          2
+        ],
+        [
+          19,
+          1,
+          9,
+          16
+        ]
+      ]
+    }
+  },
+  "layout": {
+    "BA": 0.5089878542510121,
+    "accuracy": 0.4941860465116279,
+    "recall": [
+      0.6153846153846154,
+      0.48,
+      0.43157894736842106
+    ],
+    "counts": [
+      52,
+      25,
+      95
+    ],
+    "confusion": [
+      [
+        32,
+        9,
+        11
+      ],
+      [
+        2,
+        12,
+        11
+      ],
+      [
+        24,
+        30,
+        41
+      ]
+    ]
+  },
+  "joint_rotation_HV": 0.5714285714285714,
+  "HV_count": 77,
+  "layout_equivariance_max": 4.718447854656915e-16,
+  "palette_permutation_max": 6.661338147750939e-16,
+  "permutation_images": 1475,
+  "feature_dimensions": [
+    78,
+    60,
+    [
+      16,
+      24
+    ]
+  ],
+  "perturbations": {
+    "shuffle_median_raw_morph_rms": 0.02383513493882054,
+    "shuffle_median_layout_rms": 0.008377902633972298,
+    "gain_median_raw_morph_rms": 0.009027059061880975,
+    "gain_median_layout_rms": 0.0035442428831734987
+  },
+  "gradient": {
+    "loss": 0.00032287946669384837,
+    "image_gradient_norm": 0.00019267921743448824,
+    "finite": true
+  },
+  "gates": {
+    "morph_BA": true,
+    "flora_recall": true,
+    "minimum_class_recall": false,
+    "layout_BA": false,
+    "layout_support": true,
+    "joint_rotation": false,
+    "palette_permutation": true,
+    "layout_equivariance": true,
+    "gradient": true,
+    "independent_expert_labels": false
+  },
+  "folds": [
+    {
+      "fold": 0,
+      "train": 236,
+      "validation": 59,
+      "overlap_groups": 0,
+      "validation_class_counts": [
+        24,
+        8,
+        18,
+        9
+      ],
+      "layout_counts": [
+        10,
+        3,
+        21
+      ]
+    },
+    {
+      "fold": 1,
+      "train": 235,
+      "validation": 60,
+      "overlap_groups": 0,
+      "validation_class_counts": [
+        24,
+        8,
+        18,
+        10
+      ],
+      "layout_counts": [
+        9,
+        3,
+        21
+      ]
+    },
+    {
+      "fold": 2,
+      "train": 237,
+      "validation": 58,
+      "overlap_groups": 0,
+      "validation_class_counts": [
+        24,
+        8,
+        18,
+        8
+      ],
+      "layout_counts": [
+        10,
+        4,
+        20
+      ]
+    },
+    {
+      "fold": 3,
+      "train": 237,
+      "validation": 58,
+      "overlap_groups": 0,
+      "validation_class_counts": [
+        23,
+        9,
+        18,
+        8
+      ],
+      "layout_counts": [
+        13,
+        6,
+        15
+      ]
+    },
+    {
+      "fold": 4,
+      "train": 235,
+      "validation": 60,
+      "overlap_groups": 0,
+      "validation_class_counts": [
+        23,
+        9,
+        18,
+        10
+      ],
+      "layout_counts": [
+        10,
+        9,
+        18
+      ]
+    }
+  ],
+  "source_count": 295,
+  "known_groups": 295,
+  "development_pixels_used_for_metrics": false,
+  "development_photos_used_only_for_private_expert_sheets": true,
+  "test_accessed": false,
+  "optimizer_steps": 0,
+  "architecture_changed": false,
+  "expert_review_rows": 332,
+  "expert_verified_rows": 0,
+  "limitations": [
+    "Source groups from existing lineage catalog; not independent physical designs. CV labels provisional, not expert ground truth. No official development metrics used for tuning this candidate.",
+    "Contour statistics and soft Euler of probabilistic occupied pixels are topology proxies, not verified motif segmentation or persistent homology. Chamfer matches local patch descriptors, not explicit geometric correspondence.",
+    "Rotation equivariance exact by construction for periodic differences and 90-degree rotations; not arbitrary angles. Arbitrary recoloring not invariant.",
+    "Gradient probe on four real images only, not generator or training efficacy; structural diversity objective retained as candidate, not released.",
+    "New candidate fixed classifier and distance; no tuning on held-out folds. CV is exploratory and cannot replace final expert review."
+  ]
+}

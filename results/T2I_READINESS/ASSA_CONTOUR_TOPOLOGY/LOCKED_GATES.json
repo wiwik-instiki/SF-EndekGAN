@@ -1,0 +1,13 @@
+{
+  "morph_BA_min": 0.45,
+  "flora_recall_min": 0.5,
+  "minimum_class_recall": 0.4,
+  "layout_BA_min": 0.6,
+  "layout_min_support": 3,
+  "joint_rotation_min": 0.7,
+  "permutation_max": 1e-05,
+  "layout_equivariance_max": 1e-08,
+  "gradient_min": 1e-09,
+  "independent_expert_labels_required": true,
+  "scope": "New candidate engineering gates fixed before CV. Previous gates not changed. No reuse of development pixels for model selection; 5 folds inside primary training only. No official test."
+}

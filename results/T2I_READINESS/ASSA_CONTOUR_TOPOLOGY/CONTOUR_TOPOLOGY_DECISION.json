@@ -1,0 +1,68 @@
+{
+  "status": "HOLD_GPU_DESCRIPTOR_AND_EXPERT_REVIEW",
+  "gates_pass": 6,
+  "gates_total": 10,
+  "CV_flora_recall_old": 0.3050847457627119,
+  "CV_flora_recall_new": 0.8220338983050848,
+  "CV_flora_precision_old": 0.5714285714285714,
+  "CV_flora_precision_new": 0.49489795918367346,
+  "CV_balanced_accuracy_old": 0.5596045197740113,
+  "CV_balanced_accuracy_new": 0.46027037933817594,
+  "Euler_binary_sanity": {
+    "cases": [
+      "one solid component",
+      "two separate components",
+      "one ring",
+      "empty"
+    ],
+    "expected": [
+      1,
+      2,
+      0,
+      0
+    ],
+    "actual": [
+      1.0,
+      2.0,
+      0.0,
+      0.0
+    ]
+  },
+  "expert_review": {
+    "rows": 332,
+    "contact_sheets": 17,
+    "verified_rows": 0,
+    "protocol_sha256": "0239d34a0cdc99c3e881d895b9a38a400a7bd293a8f689959be1ca073f1f6159",
+    "template_sha256": "e752d9f6ebfc5993b4edd9cacf94b0669e17b625ed12ecd809842689f58a1c6c",
+    "private_key_sha256": "8592528bb40719d96afd7965499f9fa54fd01cf8bcbc93f655851ff2848c24e0",
+    "sheet_sha256": {
+      "SHEET_01.jpg": "eb72a7a150fdf59ba5d6c2ed173db21a5b0badc5369b8f57250626eb2691d998",
+      "SHEET_02.jpg": "ca3432d70b6c277491ca498760b10bdac17b9c6bc1fff278f4fd4c0e8713d2a8",
+      "SHEET_03.jpg": "476030831a7ef662b8b42b21df19f94cb61262a0c4b60a5e5ea968d726ffeb92",
+      "SHEET_04.jpg": "16daaf4590641968c1dfdd68a71ab2027c4c75015963ae08a1c07f0bd10d5779",
+      "SHEET_05.jpg": "f22209d7109e0daaa2cf2edcb62a67338ca9de7f43c347ddad3a87fc157af299",
+      "SHEET_06.jpg": "2863911ce11594b5dd065fc94691ddf3ceac3ab5d1bea53b045951e1676a4a36",
+      "SHEET_07.jpg": "4982f9b25197fbe77685bb66b576f783b6c4465ddf4ed3f66fc2871e7aa817b2",
+      "SHEET_08.jpg": "d6a04bf92117ecb444d7b8cb777841bf079d35040b7276ee12e97338c54cfad6",
+      "SHEET_09.jpg": "61d4bb9076a0619eb75fd203c9683c20148d53bb02c3de3954d113723ae5bf79",
+      "SHEET_10.jpg": "805fa027d4523f0794a6d5a571c103ec64c65f60351b61dbc1ab28852e286046",
+      "SHEET_11.jpg": "9d0fd214604992970bfc55f1e7a387a4772d6e49682884d988d7fd6a21f80bfb",
+      "SHEET_12.jpg": "3acdff17ce77830a9783c819b00c48202913bbde1811aad73d36ce70c25f7898",
+      "SHEET_13.jpg": "0da395bfb3b6f3bf4dff9f4c44ca24429680704962e5c6cd084ee766edf50623",
+      "SHEET_14.jpg": "5deb341b752876a864ebe07c76506369c9851fc309129342fed9208fe875a371",
+      "SHEET_15.jpg": "1760c731deff0ba825a5a5e1dda2d40535ae2a93e7d929d7fef3115e86c8a6b9",
+      "SHEET_16.jpg": "4b79b42cd44f6f4473f81585818c2e86c511c93d693f612b5e1f176cb3336b86",
+      "SHEET_17.jpg": "7be874fd158a8e49ee9a94bbb2ad4f1c0c51498e6cb5a9ad751c42f2c4754042"
+    }
+  },
+  "private_feature_bank_sha256": "edd21610b6714abb96398d5f54d47a59bddc9ef9d24631972480ac926423fec4",
+  "private_fold_manifest_sha256": "3b2f121d7f30b7cc6e14eb302aa350e8bd8883fec48b2dec2c274d7bbc0da8d2",
+  "runner_sha256": "7729a3ebaabf7927c0af7b70077faa51936dedfcd2513ac941ecf578afdabb72",
+  "decision": "HOLD S0-S3 GPU. Retain ABSE and existing diversity objective as candidate. Prioritize independent review of 332 images, resolve uncertain layouts, verify physical source lineage; no claim of descriptor superiority. Next evaluate class-balanced morphology and orientation-specific geometry with a prespecified group validation protocol after review, and compare with legacy classifier under same head to isolate descriptor effects. No further tuning on existing 37 development images.",
+  "limitations": [
+    "Recall flora increases at cost of precision and other classes; class imbalance and classifier change (centroid versus 3-NN) confound descriptor-only effect.",
+    "Exact 90-degree layout equivariance is not accuracy. Gradient test on four input images is not validation of generator objective.",
+    "No actual expert review completed. Private source images, mapping and feature arrays retained local; only aggregate results and protocol published.",
+    "No optimizer steps, no model block changes, no official test access."
+  ]
+}
