@@ -1,0 +1,151 @@
+{
+  "status": "ALL_REMOTE_OUTPUTS_DOWNLOADED",
+  "remote_files": 36,
+  "files": {
+    "main_comparison/COMPARISON_RECEIPT.json": {
+      "bytes": 32375,
+      "sha256": "f1a3ff88d2b531a90be4e47922a442f9aa96ebaa6710d07a09477928d2074aa8"
+    },
+    "main_comparison/LEDGER.json": {
+      "bytes": 314,
+      "sha256": "50f619e15b2e114a54da3c349e619a2f635c114aecf0d7cbd5852405b234505c"
+    },
+    "main_comparison/pooled/A/CHECKPOINT_RECEIPT.json": {
+      "bytes": 195,
+      "sha256": "e396e38ac38b267e431ffa3c7fe4fd219ae10ad3741546b5647401b56382e034"
+    },
+    "main_comparison/pooled/A/GENERATED_PRIVATE.npz": {
+      "bytes": 12913452,
+      "sha256": "516cd88a8b2b9e6c5094368d1e81156e830cc605668f75830ef29f2f30f81864"
+    },
+    "main_comparison/pooled/A/LATEST.pt": {
+      "bytes": 61961845,
+      "sha256": "f01ee95d2df0a7a2e71235610ab21d9c7a33efad76ae435d0ff7b234c65c3625"
+    },
+    "main_comparison/pooled/A/RUN_LOG.json": {
+      "bytes": 282924,
+      "sha256": "fe131e42c601619e0bf70433b1e242f8d7705707e7ca250a11bcfea717cde9e4"
+    },
+    "main_comparison/pooled/B/CHECKPOINT_RECEIPT.json": {
+      "bytes": 195,
+      "sha256": "c8d1c9275942ecf645bff1acadc7181f4fea3970c64216be6de0a3e0578e40d0"
+    },
+    "main_comparison/pooled/B/GENERATED_PRIVATE.npz": {
+      "bytes": 13551217,
+      "sha256": "78bc5d412b6cbb40030ec27922826b75a5808246a2db2803c51051c4785068b0"
+    },
+    "main_comparison/pooled/B/LATEST.pt": {
+      "bytes": 61961845,
+      "sha256": "3cc78971dc28369e0718906c011e19b2090f7fd3f69211d2a2b19e09b1f1c267"
+    },
+    "main_comparison/pooled/B/RUN_LOG.json": {
+      "bytes": 282566,
+      "sha256": "463bde9cb3ecde7770f7a20dc603ede1d6806b6277bccd6942a56c414dcfab5c"
+    },
+    "main_comparison/pooled/C/CHECKPOINT_RECEIPT.json": {
+      "bytes": 195,
+      "sha256": "d64a4d8eb2f45807bef71d284021aa3d8b23850e3039545973d47693a47bce48"
+    },
+    "main_comparison/pooled/C/GENERATED_PRIVATE.npz": {
+      "bytes": 13962473,
+      "sha256": "6ccfd9c581fa0fb12e26c2e082be62fe07df5807835abf5e8874fe7ce473ef81"
+    },
+    "main_comparison/pooled/C/LATEST.pt": {
+      "bytes": 61961845,
+      "sha256": "db5cd3309ad6348dd14858f475ea9c73f036868f0aae39c7c30019929bfb6395"
+    },
+    "main_comparison/pooled/C/RUN_LOG.json": {
+      "bytes": 282812,
+      "sha256": "36e6abf1b0d935a6b76bdcfd95a9fb2069aa5654b7d0cd24a1ccf3418f1da743"
+    },
+    "main_comparison/pooled/D/CHECKPOINT_RECEIPT.json": {
+      "bytes": 195,
+      "sha256": "fcb39d9fd5143fe1422800bfd1e1809f897056753e17546d32664964a92ab261"
+    },
+    "main_comparison/pooled/D/GENERATED_PRIVATE.npz": {
+      "bytes": 13339171,
+      "sha256": "a47e10acf08c1483c8f0f3c6e8a613fddbf02d1fc780f871fde2963ba0a95354"
+    },
+    "main_comparison/pooled/D/LATEST.pt": {
+      "bytes": 61958261,
+      "sha256": "52fafa4ae545dd9c62a0e641bc9ea8f8399a2d4cc45bca26606e62f97e94ece4"
+    },
+    "main_comparison/pooled/D/RUN_LOG.json": {
+      "bytes": 282733,
+      "sha256": "c3d76208a09055bbef1f40c95c15aac65b655e5b8be6dcce42b6d8964d08da35"
+    },
+    "main_comparison/pooled_METRICS.json": {
+      "bytes": 13649,
+      "sha256": "b81959b0a341547ebda2824b8b8616cc6d308fc33a4d16ee5221997ac68712f7"
+    },
+    "main_comparison/primary/A/CHECKPOINT_RECEIPT.json": {
+      "bytes": 195,
+      "sha256": "696222b92d29781c64741b9e533e00e9d72d7b517a1683bac3af65b0ca2b7a0c"
+    },
+    "main_comparison/primary/A/GENERATED_PRIVATE.npz": {
+      "bytes": 13300427,
+      "sha256": "e594867324bcddd9a758484beb91e46895bbd6c804a8ca2a1237b8335cd4d1a5"
+    },
+    "main_comparison/primary/A/LATEST.pt": {
+      "bytes": 61961525,
+      "sha256": "90e607e61b7585d78d9276022e203a669987735e04b93646538df57930e6d677"
+    },
+    "main_comparison/primary/A/RUN_LOG.json": {
+      "bytes": 282495,
+      "sha256": "05898a658e4a2476660a09db3d8d30c6d5688b1b25ca3da09c890de2450d8a8c"
+    },
+    "main_comparison/primary/B/CHECKPOINT_RECEIPT.json": {
+      "bytes": 195,
+      "sha256": "72a72afecfa4769839f5f79f5df9430abc9307c6af0be4e0ba458737a24cc790"
+    },
+    "main_comparison/primary/B/GENERATED_PRIVATE.npz": {
+      "bytes": 13148797,
+      "sha256": "a4feb03087565f92a36df78edd4b1fc6814f38f71726126507ae114959ce702b"
+    },
+    "main_comparison/primary/B/LATEST.pt": {
+      "bytes": 61961525,
+      "sha256": "37c45ffcd0af1ddbd134a14aac6c59cbb68e8e492092b03ee417df09ec8d3d9c"
+    },
+    "main_comparison/primary/B/RUN_LOG.json": {
+      "bytes": 282366,
+      "sha256": "64b5783f21523ee93f54e4dc38023fa5660a3381a5cbe1fd67b446b5239749aa"
+    },
+    "main_comparison/primary/C/CHECKPOINT_RECEIPT.json": {
+      "bytes": 195,
+      "sha256": "8de4c21a389c880a5079a13a920922337c0b8719dd59b7373c1a5594bd9d71ab"
+    },
+    "main_comparison/primary/C/GENERATED_PRIVATE.npz": {
+      "bytes": 13637943,
+      "sha256": "90a6a5bd7b2d973038971c3d4aba6e402f2a0b70fa96cc66448f21f03e76855d"
+    },
+    "main_comparison/primary/C/LATEST.pt": {
+      "bytes": 61961525,
+      "sha256": "7fe022253c5a463f2245426697dae96be78438c391c73accd94ed2eddafd48d1"
+    },
+    "main_comparison/primary/C/RUN_LOG.json": {
+      "bytes": 282597,
+      "sha256": "a6c7986202e04a11ed089f324b13f01a1548597e79ba27bd415a17748cd62ca5"
+    },
+    "main_comparison/primary/D/CHECKPOINT_RECEIPT.json": {
+      "bytes": 195,
+      "sha256": "898e3df394c99f774a87ef668f3fc63fcb6dbc4689e5cda9ea834f933f2fa001"
+    },
+    "main_comparison/primary/D/GENERATED_PRIVATE.npz": {
+      "bytes": 13321288,
+      "sha256": "b6630a7cbe5f94593b8a91f7676590a0cb020eb28f42d106cd943225c6ee8016"
+    },
+    "main_comparison/primary/D/LATEST.pt": {
+      "bytes": 61957941,
+      "sha256": "d8bcb1ca109cea90a82760dd77ecc897570d0364910eeaaf6859bf4b4cb5b571"
+    },
+    "main_comparison/primary/D/RUN_LOG.json": {
+      "bytes": 282691,
+      "sha256": "baf83be981c2900b3f2ee679ab5c45b45c067b8389aa880abfad744458d13723"
+    },
+    "main_comparison/primary_METRICS.json": {
+      "bytes": 13668,
+      "sha256": "81ea0d2e3330c82f47341320607d93e11c79286cd7512850ffc08e5045c6c14d"
+    }
+  },
+  "checkpoints_and_npz_verified": 16
+}

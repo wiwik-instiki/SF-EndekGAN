@@ -1,9 +1,14 @@
 {
-  "status": "REMOTE_COMPLETE_NUMERIC_OUTPUTS_SAVED",
+  "status": "ALL_OUTPUTS_SAVED_AND_TECHNICAL_METRICS_REPRODUCED",
   "runs": 8,
   "updates": 9600,
-  "generated_images_reported": 2368,
-  "numeric_logs_verified": 8,
-  "binary_download_verification": "PENDING",
-  "limitations": "Binary outputs not yet verified; results from Kaggle receipt only. Full checkpoints and arrays remain in private Kaggle and local download destination. No mixing with local GPU results."
+  "remote_files": 36,
+  "remote_bytes": 605183830,
+  "checkpoint_sha_verified": 8,
+  "npz_sha_verified": 8,
+  "png_extracted": 2368,
+  "max_metric_recalculation_abs_diff": 0,
+  "test_accessed": false,
+  "optimizer_steps": 0,
+  "limitations": "Single seed, technical metrics only. Checkpoint digests verified, not independently loaded. No independent semantic claim."
 }
